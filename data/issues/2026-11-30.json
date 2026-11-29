@@ -67,9 +67,13 @@
         }
       ],
       "image": {
-        "query": "metal movable type",
         "file": "File:Metal movable type.jpg",
-        "alt": "인쇄에 쓰던 금속 활자들"
+        "alt": "인쇄에 쓰던 금속 활자들",
+        "src": "assets/img/2026-11-30/hum-reading-exhibition.jpg",
+        "credit": "Willi Heidelbach",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg"
       },
       "curriculum": [
         {
@@ -215,8 +219,13 @@
         }
       ],
       "image": {
-        "query": "silicon wafer semiconductor",
-        "alt": "반도체를 만드는 실리콘 웨이퍼"
+        "alt": "반도체를 만드는 실리콘 웨이퍼",
+        "file": "File:A semiconductor wafer being removed from processing equipment.jpg",
+        "src": "assets/img/2026-11-30/biz-us-overcapacity-tariff.jpg",
+        "credit": "YouTube — Purdue Engineering",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg"
       },
       "curriculum": [
         {
@@ -371,9 +380,13 @@
         }
       ],
       "image": {
-        "query": "Riemann zeta critical line",
         "file": "File:Criticalline.png",
-        "alt": "리만 제타 함수의 임계선을 나타낸 그래프"
+        "alt": "리만 제타 함수의 임계선을 나타낸 그래프",
+        "src": "assets/img/2026-11-30/sci-riemann-ai-proof.jpg",
+        "credit": "작자 미상",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Criticalline.png"
       },
       "curriculum": [
         {
@@ -512,9 +525,13 @@
         }
       ],
       "image": {
-        "query": "data center server racks",
         "file": "File:Datacenter Server Racks (22370909788).jpg",
-        "alt": "데이터센터에 늘어선 서버 랙"
+        "alt": "데이터센터에 늘어선 서버 랙",
+        "src": "assets/img/2026-11-30/eng-donghae-ai-datacenter.jpg",
+        "credit": "Carl Lender from Sunrise, USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
       },
       "curriculum": [
         {
@@ -662,8 +679,13 @@
         }
       ],
       "image": {
-        "query": "hospital bed at home care",
-        "alt": "집 안에 놓인 돌봄용 침대"
+        "alt": "집 안에 놓인 돌봄용 침대",
+        "file": "File:Home Care Hospital Bed Positions.png",
+        "src": "assets/img/2026-11-30/med-home-death-care.jpg",
+        "credit": "BruceBlaus",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Home_Care_Hospital_Bed_Positions.png"
       },
       "curriculum": [
         {
@@ -802,8 +824,13 @@
         }
       ],
       "image": {
-        "query": "empty classroom desks school",
-        "alt": "책상이 놓인 빈 교실"
+        "alt": "책상이 놓인 빈 교실",
+        "file": "File:Classroom 142604.jpg",
+        "src": "assets/img/2026-11-30/edu-high-school-credit.jpg",
+        "credit": "Bart Everson",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_142604.jpg"
       },
       "curriculum": [
         {
@@ -943,8 +970,13 @@
         }
       ],
       "image": {
-        "query": "recording studio microphone",
-        "alt": "녹음실의 마이크"
+        "alt": "녹음실의 마이크",
+        "file": "File:EMI RM-1B microphone (1930s), Abbey Road Studios.jpg",
+        "src": "assets/img/2026-11-30/art-ai-song-melon.jpg",
+        "credit": "Josephenus P. Riley",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg"
       },
       "curriculum": [
         {
@@ -1083,9 +1115,13 @@
         }
       ],
       "image": {
-        "query": "subway ticket gate Korea",
         "file": "File:SIheung Neunggok Stn. ticket gate.jpg",
-        "alt": "지하철역의 교통카드 개찰구"
+        "alt": "지하철역의 교통카드 개찰구",
+        "src": "assets/img/2026-11-30/common-youth-transit-refund.jpg",
+        "credit": "Subwaymaster1994",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SIheung_Neunggok_Stn._ticket_gate.jpg"
       },
       "curriculum": [
         {
