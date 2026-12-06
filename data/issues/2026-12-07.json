@@ -68,7 +68,12 @@
       ],
       "image": {
         "file": "File:Korean paper-Hanji-02.jpg",
-        "alt": "색색의 한지"
+        "alt": "색색의 한지",
+        "src": "assets/img/2026-12-07/hum-hanji-unesco.jpg",
+        "credit": "Isaac Crumm at English Wikipedia",
+        "license": "Public domain",
+        "license_url": "",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Korean_paper-Hanji-02.jpg"
       },
       "curriculum": [
         {
@@ -201,7 +206,12 @@
       ],
       "image": {
         "file": "File:Desks in an open office space (Unsplash).jpg",
-        "alt": "컴퓨터 책상이 놓인 사무실"
+        "alt": "컴퓨터 책상이 놓인 사무실",
+        "src": "assets/img/2026-12-07/biz-ai-entry-hiring.jpg",
+        "credit": "Crew crew",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg"
       },
       "curriculum": [
         {
@@ -365,7 +375,12 @@
       ],
       "image": {
         "file": "File:Macropus agilis.jpg",
-        "alt": "아길리스왈라비"
+        "alt": "아길리스왈라비",
+        "src": "assets/img/2026-12-07/sci-wallaby-seafaring.jpg",
+        "credit": "Glen Fergus",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Macropus_agilis.jpg"
       },
       "curriculum": [
         {
@@ -519,7 +534,12 @@
       ],
       "image": {
         "file": "File:Gallium crystals.jpg",
-        "alt": "은빛으로 빛나는 갈륨 결정"
+        "alt": "은빛으로 빛나는 갈륨 결정",
+        "src": "assets/img/2026-12-07/eng-liquid-metal-fingerprint.jpg",
+        "credit": "en:user:foobar",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gallium_crystals.jpg"
       },
       "curriculum": [
         {
@@ -659,7 +679,12 @@
       ],
       "image": {
         "file": "File:Vitoria-University-Library-food-science-journals-4490.jpg",
-        "alt": "대학 도서관 서가에 꽂힌 학술지"
+        "alt": "대학 도서관 서가에 꽂힌 학술지",
+        "src": "assets/img/2026-12-07/sci-paper-output-productivity.jpg",
+        "credit": "Vmenkov",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vitoria-University-Library-food-science-journals-4490.jpg"
       },
       "curriculum": [
         {
@@ -808,7 +833,12 @@
       ],
       "image": {
         "file": "File:Medical stethoscope.jpg",
-        "alt": "청진기"
+        "alt": "청진기",
+        "src": "assets/img/2026-12-07/med-resident-specialty-gap.jpg",
+        "credit": "Tachypnoe",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Medical_stethoscope.jpg"
       },
       "curriculum": [
         {
@@ -957,7 +987,12 @@
       ],
       "image": {
         "file": "File:Pencil shavings on a notebook (Unsplash).jpg",
-        "alt": "공책 위의 연필과 연필 깎은 부스러기"
+        "alt": "공책 위의 연필과 연필 깎은 부스러기",
+        "src": "assets/img/2026-12-07/edu-third-try-freshmen.jpg",
+        "credit": "Angelina Litvin linalitvina",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pencil_shavings_on_a_notebook_(Unsplash).jpg"
       },
       "curriculum": [
         {
@@ -1106,7 +1141,12 @@
       ],
       "image": {
         "file": "File:Seoul-National.Assembly-01.jpg",
-        "alt": "여의도 국회의사당"
+        "alt": "여의도 국회의사당",
+        "src": "assets/img/2026-12-07/common-2027-budget.jpg",
+        "credit": "frakorea",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seoul-National.Assembly-01.jpg"
       },
       "curriculum": [
         {
@@ -1251,7 +1291,12 @@
       ],
       "image": {
         "file": "File:Instant noodles.jpg",
-        "alt": "인스턴트 라면"
+        "alt": "인스턴트 라면",
+        "src": "assets/img/2026-12-07/med-ultraprocessed-meta.jpg",
+        "credit": "Gaurav Dhwaj Khadka",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Instant_noodles.jpg"
       },
       "curriculum": [
         {
