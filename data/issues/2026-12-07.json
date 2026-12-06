@@ -206,7 +206,12 @@
       ],
       "image": {
         "file": "File:An office table and computers (Unsplash).jpg",
-        "alt": "컴퓨터가 놓인 사무실 책상"
+        "alt": "컴퓨터가 놓인 사무실 책상",
+        "src": "assets/img/2026-12-07/biz-ai-entry-hiring.jpg",
+        "credit": "Patryk Sobczak patryksobczak",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:An_office_table_and_computers_(Unsplash).jpg"
       },
       "curriculum": [
         {
