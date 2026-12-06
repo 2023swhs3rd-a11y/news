@@ -68,7 +68,7 @@
       ],
       "image": {
         "file": "File:Korean paper-Hanji-02.jpg",
-        "alt": "색색의 한지",
+        "alt": "한지로 만든 공예 작품(초가집이 있는 마을 풍경)",
         "src": "assets/img/2026-12-07/hum-hanji-unesco.jpg",
         "credit": "Isaac Crumm at English Wikipedia",
         "license": "Public domain",
@@ -205,13 +205,8 @@
         }
       ],
       "image": {
-        "file": "File:Desks in an open office space (Unsplash).jpg",
-        "alt": "컴퓨터 책상이 놓인 사무실",
-        "src": "assets/img/2026-12-07/biz-ai-entry-hiring.jpg",
-        "credit": "Crew crew",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg"
+        "file": "File:An office table and computers (Unsplash).jpg",
+        "alt": "컴퓨터가 놓인 사무실 책상"
       },
       "curriculum": [
         {
@@ -1291,7 +1286,7 @@
       ],
       "image": {
         "file": "File:Instant noodles.jpg",
-        "alt": "인스턴트 라면",
+        "alt": "냄비에 끓인 인스턴트 라면",
         "src": "assets/img/2026-12-07/med-ultraprocessed-meta.jpg",
         "credit": "Gaurav Dhwaj Khadka",
         "license": "CC BY-SA 4.0",
