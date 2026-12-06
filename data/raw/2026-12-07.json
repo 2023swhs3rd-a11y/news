@@ -1,8 +1,80 @@
 {
  "issue_date": "2026-12-07",
- "collected_at": "2026-12-06T10:12:36+00:00",
+ "collected_at": "2026-12-06T12:14:17+00:00",
  "since": "2026-11-29",
  "items": [
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "'쌍둥이 피겨 자매' 김유성·김유재, 랭킹 대회 '금·은 합창'",
+   "url": "https://www.yna.co.kr/view/AKR20261206050800007",
+   "published": "2026-12-06T21:01:54+09:00",
+   "summary": "(서울=연합뉴스) 이영호 기자 = 고난도 트리플 악셀(공중 3회전반)을 앞세운 '쌍둥이 자매' 김유성-김유재(이상 수리고)가 2026 전국남녀 ..."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "김은지·스미레, 오청원배 세계여자바둑 4강서 패배",
+   "url": "https://www.yna.co.kr/view/AKR20261206049800007",
+   "published": "2026-12-06T20:36:36+09:00",
+   "summary": "(서울=연합뉴스) 천병혁 기자 = 오청원배에서 한국의 7번째 우승이 무산됐다."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "울주군청 김무호, 이만기 이후 42년 만에 한라급 출신 천하장사",
+   "url": "https://www.yna.co.kr/view/AKR20261206049300007",
+   "published": "2026-12-06T20:23:28+09:00",
+   "summary": "(서울=연합뉴스) 설하은 기자 = 울주군청 김무호가 한라급(105㎏ 이하)으로는 1984년 이만기 이후 42년 만에 천하장사를 차지했다."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "강금실, 국보법 폐지 반대입장…\"안보지형상 현명한 선택 아냐\"(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261206045051001",
+   "published": "2026-12-06T20:20:12+09:00",
+   "summary": "(서울=연합뉴스) 박수윤 기자 = 강금실 국가정보원장 후보자는 6일 \"국가보안법을 폐지하는 것은 우리 안보 지형상 현명한 선택이 아니라고 생각한..."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "[날씨] 월요일 전국 흐리고 비…강원 산지엔 눈 오는 곳도",
+   "url": "https://www.yna.co.kr/view/AKR20261206043300004",
+   "published": "2026-12-06T20:00:00+09:00",
+   "summary": "(서울=연합뉴스) 이의진 기자 = 월요일인 7일은 전국이 흐리고 대부분 지역에 비가 내리겠다."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "LG家 장녀부부, 미공개정보 주식의혹 무죄확정…공소청 상고 안해",
+   "url": "https://www.yna.co.kr/view/AKR20261206047800004",
+   "published": "2026-12-06T19:46:07+09:00",
+   "summary": "(서울=연합뉴스) 이의진 기자 = 미공개 정보를 이용해 주식을 취득한 혐의로 기소됐던 고(故) 구본무 LG그룹 선대 회장의 맏딸 구연경 LG복지..."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "청주서 중앙선 넘은 BMW, 차량 2대 들이받고 불…2명 부상",
+   "url": "https://www.yna.co.kr/view/AKR20261206046200064",
+   "published": "2026-12-06T19:22:02+09:00",
+   "summary": "(청주=연합뉴스) 김형우 기자 = 6일 낮 12시 30분께 청주시 흥덕구 복대동의 한 도로에서 30대 A씨가 몰던 BMW 승용차가 중앙선을 넘어..."
+  },
+  {
+   "source": "연합뉴스",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "최민정, 월드투어 5차 대회 혼성계주 '금빛 합작'…남자 계주 金(종합)",
+   "url": "https://www.yna.co.kr/view/AKR20261206035951007",
+   "published": "2026-12-06T19:11:02+09:00",
+   "summary": "(서울=연합뉴스) 이영호 기자 = 한국 여자 쇼트트랙 '간판' 최민정이 2026-2027 국제빙상경기연맹(ISU) 쇼트트랙 월드 투어 5차 대회..."
+  },
   {
    "source": "연합뉴스",
    "kind": "국내 언론",
@@ -11,78 +83,6 @@
    "url": "https://www.yna.co.kr/view/AKR20261206045600082",
    "published": "2026-12-06T19:07:58+09:00",
    "summary": "(베를린=연합뉴스) 김계연 특파원 = 독일에서 전후 처음으로 극우 정당 소속 주총리가 집권할 가능성이 커지고 있다. 국내 정보기관의 극단주의 세..."
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "강금실 \"국가보안법 폐지, 안보 지형상 현명한 선택 아냐\"",
-   "url": "https://www.yna.co.kr/view/AKR20261206045000001",
-   "published": "2026-12-06T18:56:32+09:00",
-   "summary": "(서울=연합뉴스) 박수윤 기자 = 강금실 국가정보원장 후보자는 6일 \"국가보안법을 폐지하는 것은 우리 안보 지형상 현명한 선택이 아니라고 생각한..."
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "SK호크스, 핸드볼 H리그 개막전서 챔피언 인천도시공사 제압(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261206039051007",
-   "published": "2026-12-06T18:45:24+09:00",
-   "summary": "(서울=연합뉴스) 장현구 기자 = SK호크스가 핸드볼 H리그 새 시즌 개막전에서 지난 시즌 통합 우승팀 인천도시공사를 제압했다."
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "[프로농구 중간순위] 6일",
-   "url": "https://www.yna.co.kr/view/AKR20261205048251007",
-   "published": "2026-12-06T18:38:39+09:00",
-   "summary": "◇ 2026-2027 KCC 프로농구 정규시즌 중간순위(6일)"
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "[프로배구 중간순위] 6일",
-   "url": "https://www.yna.co.kr/view/AKR20261203196253007",
-   "published": "2026-12-06T18:37:28+09:00",
-   "summary": "◇ 남자부"
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "'유럽 밀착' 카니 캐나다 총리, 샤를마뉴상 수상자로 선정",
-   "url": "https://www.yna.co.kr/view/AKR20261206044800098",
-   "published": "2026-12-06T18:37:02+09:00",
-   "summary": "(브뤼셀=연합뉴스) 현윤경 특파원 = 미국과의 갈등 속에 유럽과 관계 강화를 꾀하고 있는 마크 카니(61) 캐나다 총리가 유럽 통합과 결속에 기..."
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "[여자농구 중간순위] 6일",
-   "url": "https://www.yna.co.kr/view/AKR20261205046351007",
-   "published": "2026-12-06T18:35:41+09:00",
-   "summary": "◇ KB스타뱅킹 2026-2027 여자프로농구 정규리그 중간순위(6일)"
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "프로농구 가스공사, 선두 삼성 잡고 2연승…신인 이주영 18점(종합2보)",
-   "url": "https://www.yna.co.kr/view/AKR20261206037852007",
-   "published": "2026-12-06T18:35:27+09:00",
-   "summary": "(서울·수원=연합뉴스) 오명언 최송아 기자 = 프로농구 대구 한국가스공사가 데뷔전에서 맹활약한 신인 이주영을 앞세워 선두 서울 삼성을 꺾고 2연..."
-  },
-  {
-   "source": "연합뉴스",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "남자 배구 현대캐피탈, 대한항공전 4연패 끊고 선두 도약(종합)",
-   "url": "https://www.yna.co.kr/view/AKR20261206036351007",
-   "published": "2026-12-06T18:30:20+09:00",
-   "summary": "(서울=연합뉴스) 장현구 기자 = 남자 프로배구 현대캐피탈이 '대한항공 징크스'를 떨쳐 내고 중간 순위 선두로 올라섰다."
   },
   {
    "source": "연합뉴스",
@@ -232,6 +232,16 @@
    "source": "KBS",
    "kind": "국내 언론",
    "lang": "ko",
+   "title": "국내 최초 비오톱 이식 공법 시연",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=6585228",
+   "published": "2026-12-06T09:22:10+00:00",
+   "summary": "국내 최초 비오톱 이식 공법 시연 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBheFVvMVBMRjA2Q1ZOc2wxMnM4OFZqdWlDeUpxZXZwQU16aGNJbjFkcW82NDJYbWJWQS1Wdmd2Tzk0eHVraDNlaFg5aXA1VlBNNFdTVi1UNF9CVjlHbG9Gakx1QlJTUQ?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
    "title": "내란 특수본, ‘YTN 민영화 부당 개입 의혹’ 추경호 소환 조사",
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731217",
    "published": "2026-12-06T08:26:00+00:00",
@@ -252,6 +262,16 @@
    "source": "KBS",
    "kind": "국내 언론",
    "lang": "ko",
+   "title": "비트코인, 암호체계 무력화 우려에 급락",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731213",
+   "published": "2026-12-06T08:06:00+00:00",
+   "summary": "비트코인, 암호체계 무력화 우려에 급락 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TT0RtY1BSaGo1dVBzWFRDRkF2Ny1XdEgzc3BRTy1tRmVoM2Y0N0NCbGdDTjB6UUJ2S0dqNVh0akF5R0dyUFJ4a3BxX2x1YkJ3YkhQQTZiQnRtNHdOeGJIRnE0NmtPZw?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
    "title": "60여 년 연기 외길 인생…원로배우 이호재 별세",
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8731210",
    "published": "2026-12-06T08:03:00+00:00",
@@ -267,16 +287,6 @@
    "published": "2026-12-06T08:02:00+00:00",
    "summary": "정청래 “민주당에 민주주의 사라져”…김민석 “당의 단결이 대원칙” KBS 뉴스",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8ya0ZVUDQwM1ozbXN6S1U1U3pJTlhCUjZaVDR2WjFWbUZvQmJxMXozUUo4ZWRNY3QzdTBnbmdCa202aTB5RzRLUUZadmxWb3hrb0FfTE92SzlYTUlpSmdiWDJDSHI5QQ?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "‘인종차별 논란’ 한준호, 외신 AFP 통해 “경솔한 표현 사과”",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731204&ref=A",
-   "published": "2026-12-06T07:18:00+00:00",
-   "summary": "‘인종차별 논란’ 한준호, 외신 AFP 통해 “경솔한 표현 사과” KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jTWxqazFiYUZudzcxYmJ0RnQ4eDRscll4dmJiSWZsSGtlU0RzQW5OZFJkekM0T3JZa2d2cV9UX2Znal9IcEczZTdOMERneC1ZTVprYnVKbFRrLWNIaXZ1blJFY1JaRzduaW9OV0F3?oc=5"
   },
   {
    "source": "KBS",
@@ -342,41 +352,41 @@
    "source": "KBS",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "미 고용 예상 밖 감소…“다음 주 금리인상 전망 유지”",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730879",
-   "published": "2026-12-04T22:25:00+00:00",
-   "summary": "미 고용 예상 밖 감소…“다음 주 금리인상 전망 유지” KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlUTVQRGI4RmRhcldONlpiZ21rRUtEX3gxNDFJUkt1ZmMybmltWHBtU2ttWnFUd0ZrSF84QVE1bmlUVUxLOGRZYVcxVnZVeXk3SmI4cjNMbTdXd0JtelhtV2FHbFRXZw?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "트럼프, ‘북중 정상회담’ 물음에 단답… “우린 만날 것”",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730829",
-   "published": "2026-12-04T21:05:00+00:00",
-   "summary": "트럼프, ‘북중 정상회담’ 물음에 단답… “우린 만날 것” KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kQW9zeFdLUGp6b1pJZG9abEcwNEhvUmtTc0E5STJIeFBTNWRidHRrZV9lUTF5XzlPdTdpbWhmR0xHckhad1p1djB4SG43Mnpvd2l4aTlqVGktakM5UFppMDA4b2xCUQ?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "광복로 트리축제 개막…빛 조형물 다채",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730744",
-   "published": "2026-12-04T13:15:00+00:00",
-   "summary": "광복로 트리축제 개막…빛 조형물 다채 KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QNHNrUkgxYnYxemtMdW1OQURjTUVnTDBpLURhcXZGRG9VY1FXUmVDR08xRFZVM3p3UkY3UmJUNWdmWUhnS0FyT2o1d3VNWVZuVUxfNm9hVmdWUlgxWUFHOUp6SG9Vdw?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "[뉴스9 대구·경북 클로징]",
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730731",
    "published": "2026-12-04T13:08:00+00:00",
    "summary": "[뉴스9 대구·경북 클로징] KBS 뉴스",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZS1dBX2lfUFdPamp2WTZ2c3Y0MVNaM1NNQ3JqZV9mcGRCT1ZyMHUxVnBwZG92Zk9oTkFwZGd3amplWHlWclJwTXdQWmtLQmR5YURhNFlZSEpSWW5rZWlLZ19kWWV1UQ?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "KBS전주 ‘불평등 무더위 쉼터’ 조사보도상 수상",
+   "url": "https://news.kbs.co.kr/news/view.do?ncd=8730713",
+   "published": "2026-12-04T13:03:00+00:00",
+   "summary": "KBS전주 ‘불평등 무더위 쉼터’ 조사보도상 수상 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5peFBOMnQ2N0hEQlJIWlZqNWZmektaNE1XVHBKXzhBY3c3QVI4bjc3eHRPcVpybWVOLThCUEhUR05BTTRETWp2V3Y3aHJ0WHRiRkxWMkZ2QmxpX3M?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "민형배 시장·백승주 부시장, 시의회에 사과",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730685",
+   "published": "2026-12-04T12:57:00+00:00",
+   "summary": "민형배 시장·백승주 부시장, 시의회에 사과 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KMGVuc3ZyN2Z2R0Q0OE9IcnJzbnpucVBuTUdVVWhSckd1X0dPYTBpV1FBX2hNejYxQm5nNFMwb2U3bTNSVDVBN01rX0ZZNVR3TFlpVlo5aGRoYldZZFJmblF2RE93Zw?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "축구협회장 선거 개선 실마리 찾았다…FIFA와 ‘공동 TF’ 구성",
+   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730668",
+   "published": "2026-12-04T12:51:00+00:00",
+   "summary": "축구협회장 선거 개선 실마리 찾았다…FIFA와 ‘공동 TF’ 구성 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83RzhXR1J2RFo3Smtyd0ZDTkRsZWhTNVhjS3MtZXhMSm5DbHdVQm00QmF5cC02SVdUOVVLdjV5WUo1bXFrMk5odzdLMU1XRkZabDFNaU9udHhGQlM4WHhfWUUycjdvdw?oc=5"
   },
   {
    "source": "KBS",
@@ -392,16 +402,6 @@
    "source": "KBS",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "국회 막판 증액 탄력…강원 국비 확보 ‘역대 최대’",
-   "url": "https://news.kbs.co.kr/news/view.do?ncd=8729932",
-   "published": "2026-12-03T22:36:00+00:00",
-   "summary": "국회 막판 증액 탄력…강원 국비 확보 ‘역대 최대’ KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfODFLZlpmZEpkajMtV0xZem1oT29vMmZhZlZvR0M1NVJZZnNUT2pWU3hzdHdFdWNOenZic25LWmxXUkxkQlJRZzByVFJvMDYzOGVaeFZQOE9KQ3M?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "[안전지킴이 119브리핑] 병원급 의료기관 ‘화재 주의’",
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8716519",
    "published": "2026-12-03T06:28:00+00:00",
@@ -412,21 +412,31 @@
    "source": "KBS",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "12·3 비상계엄 2년…‘국민주권의 날’ 기념식",
-   "url": "https://news.kbs.co.kr/news/view.do?ncd=8729151",
-   "published": "2026-12-03T01:41:00+00:00",
-   "summary": "12·3 비상계엄 2년…‘국민주권의 날’ 기념식 KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzaU9HcGlWVlg5WE51am40bGE5OV9nNGkyX1Q5OTR2TlhrVXlBZklhVHZtRVAzUXQyR0RKWGlOX1JqT1FmZ2JpMWp6bWJRNTFqdmNTWFVmQTVUY00?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "부산청년미래센터, 가족돌봄·고립 청년 지원",
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8729115",
    "published": "2026-12-03T01:25:00+00:00",
    "summary": "부산청년미래센터, 가족돌봄·고립 청년 지원 KBS 뉴스",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5aUhzQnNCZTVqZGR2ZXduY1FhS3VmemZzYk9za01QcnJhR2tPTlFjaWxOdVg1QW5fR09yR1E0NXJGbHFNbU5KTDVjOVFIcUwzNlpMTERnU2VGLXc?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "부산 노인 인구 비율 25%…전국 5번째",
+   "url": "https://news.kbs.co.kr/news/view.do?ncd=8729049",
+   "published": "2026-12-03T01:15:00+00:00",
+   "summary": "부산 노인 인구 비율 25%…전국 5번째 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtbU5IM28tSlFKOVRadG41TnJlcEUxNGk3Y3RyZFcyN1F6RDJ1WGpHZzdDS2dDcTl5NjlXY082RVM0ZThaSWVxWElmX2IwSUw1N2NSNERlazlSSmM?oc=5"
+  },
+  {
+   "source": "KBS",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "수액 제거하다 손끝 살점 절단…사후 대처 논란",
+   "url": "https://news.kbs.co.kr/news/view.do?ncd=8729042",
+   "published": "2026-12-03T00:27:00+00:00",
+   "summary": "수액 제거하다 손끝 살점 절단…사후 대처 논란 KBS 뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ic00tdjREaXk3YXFvaTNzWUVWYjFlUTQzVXRaYVJKUDROZFVEUXZnT2NQTV9oVEpxcmtNenBJcjZPVVJkcDZkS0pOdlFodHlHWl84UlNENWExbVE?oc=5"
   },
   {
    "source": "KBS",
@@ -452,16 +462,6 @@
    "source": "KBS",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "전북체육회장 선거운영위 “금권·부정선거 원천 차단”",
-   "url": "https://news.kbs.co.kr/news/view.do?ncd=8727254",
-   "published": "2026-12-01T10:11:00+00:00",
-   "summary": "전북체육회장 선거운영위 “금권·부정선거 원천 차단” KBS 뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13d1hacEc3WUZFZjJGeW5CRWQwSjFPUkRVN2tDOUVpanZtRXUyS2E5RmhfMkY5cHlZbWZGMUdjNTNGN3BLR25XRFFrRDJxRUctb3JyV0o2ZktNeGs?oc=5"
-  },
-  {
-   "source": "KBS",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "[친절한 변호사K] 재혼했다고 양육비 중단?…밀린 양육비 받는 법",
    "url": "https://news.kbs.co.kr/news/view.do?ncd=8726363",
    "published": "2026-11-30T10:45:00+00:00",
@@ -482,226 +482,226 @@
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "[사설]학력·인종차별 논란 한준호 후보자, 진솔하게 소명하고 사과하길",
-   "url": "https://www.khan.co.kr/article/202612061856001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T18:56:00+09:00",
-   "summary": "한준호 행정안전부 장관 후보자가 지난 3월 유튜브 한준호TV에 출연해 고교 졸업 뒤 대학에 가지 않고 군대를 먼저 갔다는 취지의 발언을 하고 있다. 한준호TV 영상 갈무리한준호 행정안전부 장관 후보자가 국회 인사청문요청안에 일부 학력을 누락하고 ‘인생 서사’를 과장했다는 의혹을 받고 있다. ‘싱가포르는 제일 더러운 인종들이 모여 있는 나라’라는 취지의 인종"
+   "title": "‘학력 누락’으로 고발당한 한준호에…법조계 “범죄 혐의 성립 쉽지 않아”",
+   "url": "https://www.khan.co.kr/article/202612062106015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T21:06:01+09:00",
+   "summary": "문서 위·변조 등 적극 행위 없어허위공문서 혐의 등 적용 어려워한준호 행정안전부 장관 후보자가 국회에 낸 인사청문요청안에 일부 학력을 누락한 혐의로 중대범죄수사청에 고발됐지만 법조계에선 범죄 혐의 성립 가능성은 높지 않다는 관측이 나온다.다만 한 후보자가 임명되면 행안부 지휘를 받는 중수청이 장관을 수사하는 상황이 생길 수 있다.이종배 전 국민의힘 서울시의"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "구자욱·페덱 떠났지만 원태인은 달랐다···‘더 큰 돈’ 뿌리치고 삼성과 4년 195억 도장찍은 이유는",
-   "url": "https://www.khan.co.kr/article/202612061823001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T18:23:00+09:00",
-   "summary": "삼성 원태인이 지난 8일 대구 라이온즈파크에서 열린 한국시리즈 5차전 실점 위기를 막은 뒤 기뻐하고 있다. 삼성 라이온즈 제공NC 등 ‘4년 195억’ 웃도는 조건 제시했지만원 “다른 팀 생각 안했다” 고향팀과 의리 지켜‘AAV’는 48억7500만원…투수 역대 최고 대우여섯살에 삼성 유니폼 입고 시구했던 ‘삼린이’푸른 피 에이스로 왕조 재건 ‘더 큰 낭만’"
+   "title": "이 대통령 부부, 관저 이사…청와대 기능 1672일 만에 원상 복구",
+   "url": "https://www.khan.co.kr/article/202612062106005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T21:06:00+09:00",
+   "summary": "청와대 복귀 시설 정비 사업 마무리한남동 관저는 활용 방안 논의 예정윤 정부 관저 의혹 재판 3개 진행 중용산 관저도 청산 이재명 대통령과 김혜경 여사가 6일 청와대 관저에 들어서고 있다. 서울 한남동 관저에서 청와대로의 복귀는 2022년 5월9일 이후 1672일 만이다. 청와대 제공이재명 대통령과 김혜경 여사가 6일 서울 한남동 관저에서 청와대 관저로 ·"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "[여적] 조희대 대법원장의 ‘헌법 넥타이’",
-   "url": "https://www.khan.co.kr/article/202612061821001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T18:21:00+09:00",
-   "summary": "조희대 대법원장(오른쪽)이 지난 4일 서울 서초구 대법원에서 열린 전국법원장회의에서 눈을 감고 앉아 있다. 조 대법원장과 천대엽 대법관(왼쪽)은 같은 디자인에 색상만 다른 ‘헌법 넥타이’를 맸다. 공동취재사진미국 최초의 여성 국무장관 매들린 올브라이트는 ‘핀(브로치) 외교’로 유명했다. 사담 후세인 전 이라크 대통령이 “사악한 뱀 같은 여자”라 비난하자 뱀"
+   "title": "7일 서울중앙지법 판사회의…‘탄핵 반대’ 전국 확산 분수령",
+   "url": "https://www.khan.co.kr/article/202612062104005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T21:04:00+09:00",
+   "summary": "반대 입장 표명 땐 전국 각급 법원들도 공동 입장 잇따라 낼 가능성법원, 사상 초유의 ‘외부 압박’에 위기감…강경 대응 단일대오 형성여권의 조희대 대법원장 탄핵 추진에 맞서 일선 법관에 이어 법원장들까지 ‘탄핵 반대’ 공동 입장문을 냈다. 7일 서울중앙지법을 시작으로 지법별로 판사회의가 예정돼 있어 사법부 내 탄핵 반대 선언이 계속될 것으로 전망된다.6일 "
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "[사설]AI발 암호 해독 위협 현실화, 디지털 보안체계 개편 서둘러야",
-   "url": "https://www.khan.co.kr/article/202612061810011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T18:10:01+09:00",
-   "summary": "인공지능(AI) 발전으로 암호 체계가 무력화할 것이라는 공포감에 비트코인 가격이 폭락하고 있다. 미국 가상화폐 거래소 코인베이스에 따르면 비트코인 가격은 미 동부시간 5일 낮 12시 기준 24시간 전보다 14.74% 급락한 4만3041달러를 기록하면서 한때 4만 달러 붕괴 직전까지 몰리기도 했다. 연합뉴스인공지능(AI)이 디지털 암호체계를 무력화할 수 ··"
+   "title": "법원장들 ‘집단행동’ 비판한 민주당에…국힘 “자기혐오하나”",
+   "url": "https://www.khan.co.kr/article/202612062103005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T21:03:00+09:00",
+   "summary": "여, 조희대 탄핵 반대 성명에“정치 행위는 법복 벗고 해야”9일 탄핵안 의총 보고하기로야 “탄핵 중독에 빠진 민주당,탈옥특검 집단행동의 당사자”구미 찾은 국민의힘 “탈옥특검 규탄” 장동혁 대표 등 국민의힘 관계자들이 6일 경북 구미에서 열린 ‘이재명 탈옥법 규탄대회 및 당원연수’에서 팻말을 들고 구호를 외치고 있다. 연합뉴스더불어민주당은 6일 조희대 대법원"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "[사설]대통령·중진 회동 하루 전 깃발 든 정청래, 당 통합 도움 되겠나",
-   "url": "https://www.khan.co.kr/article/202612061810001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T18:10:00+09:00",
-   "summary": "정청래 더불어민주당 전 대표가 6일 국회 소통관에서 현안 관련 기자회견을 하기 위해 회견장으로 입장하고 있다. 문재원 기자정청래 더불어민주당 의원이 6일 기자회견을 열고 “최근의 민주당은 무책임하고, 무능하고, 무기력에 빠져 있다. 무결정, 무결단, 무단결의 무능한 정당이 되어버렸다”며 “하는 것도 없고, 되는 것도 없다. 생기를 잃었다”고 했다. 김민석 "
+   "title": "상위 20% 자산, ‘비거주 부동산·금융 투자’가 70% 늘렸다",
+   "url": "https://www.khan.co.kr/article/202612062059005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:59:00+09:00",
+   "summary": "가계금융복지조사 분석그래픽 | 변희슬 기자비거주 부동산 가격 상승폭 커 2022년보다 비중 3.8% 늘고 주식·채권 평균 보유액 98% ↑ “불평등 완화, 세제 정비 필요”지난 4년 동안 자산가치가 회복하는 과정에서 계층 간 격차가 커진 배경에는 ‘거주주택 이외 부동산’(비거주 부동산)과 주식·채권·펀드 같은 금융자산이 있다.전체 가구를 순자산 규모에 ··"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "한준호 학력 의혹 엄호 나선 민주당, “방어 어려워” 당혹감도…‘지명 철회·강행 다 나쁘지 않다’는 국힘",
-   "url": "https://www.khan.co.kr/article/202612061746001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:46:00+09:00",
-   "summary": "한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하고 있다. 연합뉴스한준호 행정안전부 장관 후보자의 학력·경력 논란이 6일 확산하고 있다. 원광보건대 졸업 사실을 누락한 데 이어 군 복무 전후 행적과 관련해서도 과거 인터뷰 내용이 실제 기록과 다르거나 일부 과장됐다는 지적이 나온다. 야당에서는 "
+   "title": "불장 타고…‘한국 부자’ 54만명 시대",
+   "url": "https://www.khan.co.kr/article/202612062058005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:58:00+09:00",
+   "summary": "1년 전보다 7만명 ↑, 인구 1% 돌파주가 상승 덕…“내년도 주식 유망”지난해 주식시장 강세에 힘입어 금융자산 10억원 이상인 부자가 처음으로 전체 국내 인구의 1%를 넘어선 것으로 나타났다. 부자들은 내년 가장 유망한 투자처로 주식을 꼽았다.KB금융지주 경영연구소가 6일 발간한 ‘2026 한국 부자 보고서’에 따르면 2025년 말 기준 금융자산이 10억"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "비거주 부동산 가격이 상위 20% 자산 더 키웠다",
-   "url": "https://www.khan.co.kr/article/202612061731001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:31:00+09:00",
-   "summary": "11일 서울 영등포구 63빌딩 전망대에서 바라본 강남 아파트 단지. 2026.11.11. 정효진 기자지난 4년동안 자산가치가 회복하는 과정에서 계층 간 격차가 커진 배경에는 거주주택 이외의 부동산(비거주 부동산)과 주식·채권·펀드 같은 금융자산이 있었다. 전체 가구를 순자산 규모에 따라 5개 분위로 나눴을 때 5분위(상위 20%) 가구의 지난 4년간 총자산"
+   "title": "부모가 자식들에 재산 물려줬는데 ‘치매 요양 비용’ 내기를 거부하면…",
+   "url": "https://www.khan.co.kr/article/202612062053035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:53:03+09:00",
+   "summary": "보사연, 고령자 자산관리 연구‘지속적대리권 제도’ 도입 제안A씨는 요양원에서 11년6개월을 지냈다. 비용은 A씨 소유 집을 팔아 마련했다. 은행에서 일하다 퇴직한 사위에게 재산 관리를 맡길 때부터 돈은 요양비로 쓰기로 미리 정해뒀다. 긴 세월 A씨는 가족과 돈 문제로 얼굴 붉힐 일이 없었다. B씨는 직접 은행 일을 볼 수 있을 때 두 딸에게 예금을 나눠줬다"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "비트코인 흔든 ‘양자 공포’ 뭐길래…AI 암호 경고 사흘 만에 4만달러대로",
-   "url": "https://www.khan.co.kr/article/202612061730001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:30:00+09:00",
-   "summary": "로이터연합뉴스인공지능(AI)과 양자컴퓨터의 발전으로 기존의 암호 체계가 무력화할 것이라는 공포감이 퍼지면서 가상화폐 시장이 급락했다. 비트코인 가격은 2년여 만에 5만달러 아래로 떨어졌으며 그 외 가상자산들도 유례없는 급락을 겪었다.가상화폐 거래소 코인베이스에서 비트코인은 미국 동부시간 기준 5일 4만3021달러에 마감했다. 이날 비트코인 가격은 장중 최저"
+   "title": "“직장 상사에 불만” 부산 지하철서 ‘방화 미수’ 20대 검거",
+   "url": "https://www.khan.co.kr/article/202612062053025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:53:02+09:00",
+   "summary": "운전실 침입 시도 등 사건 잇따라운행 중인 부산 도시철도 객실에 불을 지르려다 승객에게 제지당한 20대 남성이 직장 상사의 괴롭힘에 불만을 품고 범행했다고 경찰에 진술했다.6일 부산 동래경찰서에 따르면 지난 5일 현존전차방화미수 혐의로 검거된 A씨는 “직장에서 상급자에게 질책을 받아 불만이 있었다”는 취지로 진술했다.A씨는 지난 4일 오후 8시24분쯤 부산"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "청와대 만찬 D-1 ‘깃발’ 든 정청래 “당대표 1인 정당 돼선 안돼”…김민석 “원칙있게 정리하겠다”",
-   "url": "https://www.khan.co.kr/article/202612061728001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:28:00+09:00",
-   "summary": "정청래 전 더불어민주당 대표가 6일 국회 소통관에서 현안 관련 기자회견을 하기 위해 회견장으로 입장하고 있다. 이성윤 최고위원(오른쪽)과 권향엽 의원(왼쪽)이 회견에 참석했다. 최민희·한민수 최고위원 등 다른 친청계 인사들은 참석하지 않았다. 문재원 기자정청래 전 더불어민주당 대표가 6일 “당대표 1인 중심 정당이 아니라 당원 중심 당원주권정당으로 일신우일"
+   "title": "[포토뉴스]‘휴~ 끝났다’ 수시 논술 마친 수험생들",
+   "url": "https://www.khan.co.kr/article/202612062053015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:53:01+09:00",
+   "summary": "6일 서울 성북구 국민대학교에서 2027학년도 수시모집 논술고사를 마친 수험생들이 학교를 나서고 있다."
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "파키스탄 광산서 무장단체 공격으로 호주인 등 8명 사망···파키스탄 “인도가 배후”",
-   "url": "https://www.khan.co.kr/article/202612061726001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:26:00+09:00",
-   "summary": "파키스탄 남서부에 있는 레코 디크 광산 캠프가 습격받은 이후 발루치스탄해방전선(BLF)이 5일(현지시간) 공개한 영상. 광산 근무복으로 추정되는 옷을 입은 사람들이 한 장소에 모여 있다. BLF 제공·로이터연합뉴스파키스탄 최대 규모의 구리 광산 캠프가 무장단체의 습격을 받아 호주인과 남아프리카공화국인을 비롯해 8명이 숨졌다. 파키스탄으로부터의 독립을 요구하"
+   "title": "세종 흉기 난동범, 범행 전 3차례 학교 답사했다",
+   "url": "https://www.khan.co.kr/article/202612062053005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:53:00+09:00",
+   "summary": "휴대폰엔 학교 건물 배치도 저장치밀하게 준비·계획 가능성 방증세종의 한 중학교에서 흉기난동으로 살인을 한 김건학(35)이 범행 전 3차례나 학교를 찾아 답사했던 것으로 드러났다. 김씨 휴대전화에는 학교 건물 배치도도 저장돼 있었다. 김씨가 사전에 범행을 치밀하게 계획하고 준비했을 가능성을 보여준다.6일 세종남부경찰서에 따르면, 살인 및 살인미수 혐의로 구속"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "‘싱가포르 비하 발언’ 한준호, 외신 통해 사과 “신중하지 못했다”",
-   "url": "https://www.khan.co.kr/article/202612061712001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:12:00+09:00",
-   "summary": "한준호 행정안전부 장관 후보자가 3일 인사청문회 준비 사무실이 마련된 서울 종로구 광화문 플래티넘 빌딩으로 출근하며 발언하고 있다. 연합뉴스한준호 행정안전부 장관 후보자가 과거 싱가포르 비하 발언을 한 데 대해 외신을 통해 사과했다.AFP통신은 한 후보자 측이 “인터뷰 당시 신중하지 못한 표현을 사용한 데 대해 사과드린다”는 내용의 짧은 입장문을 보내왔다고"
+   "title": "“외부인 확인 강제 못해”…지위 불안한 ‘배움터지킴이’",
+   "url": "https://www.khan.co.kr/article/202612062052005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:52:00+09:00",
+   "summary": "교육부, 세종 사건 후 안전 강화 대책…‘지킴이’는 자원봉사자로 한계“법적 지위부터 명확히 해야”…학교보안관과 처우 격차 해소도 필요지난 2일 오전 9시 서울 용산구 한 중학교 경비실. 이 학교의 배움터지킴이인 엄모씨(62)가 반쯤 열린 창문 밖을 응시했다. 외투를 턱끝까지 여민 사람이 철제 교문을 바삐 통과하자 엄씨의 시선이 그를 따라갔다. 외부인으로 의"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "마크롱·버넘 ‘가짜 통화록’ 유포 파문에···영국 정보기관 “러 AI 인지전, 재앙적 위험 초래”",
-   "url": "https://www.khan.co.kr/article/202612061709001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:09:00+09:00",
-   "summary": "블레이즈 메트러웰리 영국 해외정보국(MI6) 수장이 5일(현지시간) 카타르 도하에서 열린 도하 포럼에서 연설하고 있다. AP연합뉴스영국 정보기관 수장이 러시아가 인공지능(AI)을 활용해 허위정보를 퍼뜨리고 유럽 각국을 상대로 사보타주(파괴 공작)와 사이버 공격을 벌이고 있다고 경고했다. 에마뉘엘 마크롱 프랑스 대통령과 앤디 버넘 영국 총리의 가짜 통화록이 "
+   "title": "[2026년 12월 07일 날씨]오늘 대설, 눈 대신 전국에 겨울비…기온은 ‘포근’",
+   "url": "https://www.khan.co.kr/article/202612062048015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:48:01+09:00",
+   "summary": ""
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "‘법원장들 탄핵반대 성명’에 민주당 “집단적 정치행위”…국민의힘 “집단행동 민주당의 자기혐오”",
-   "url": "https://www.khan.co.kr/article/202612061700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T17:00:00+09:00",
-   "summary": "정점식 국민의힘 원내대표가 6일 국회에서 현안 관련 기자간담회를 하고 있다. 연합뉴스더불어민주당은 6일 조희대 대법원장 탄핵 반대 공동 성명을 낸 전국 법원장들을 향해 “집단적 정치 행위”라고 비판했다. 국민의힘은 민주당을 향해 “대법원장을 탄핵하려는 집단행동의 당사자가 바로 민주당”이라며 “사실상 자아비판이자 자기혐오”라고 맞받았다. 민주당은 오는 9일 "
+   "title": "대학생 AI 구독료, 정부·대학이 내준다",
+   "url": "https://www.khan.co.kr/article/202612062048005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:48:00+09:00",
+   "summary": "내년 1학기부터…교육불평등 해소 차원 미래대응기금서 200억 지원내년 1학기부터 대학생들이 생성형 인공지능(AI) 서비스를 구독료 부담 없이 이용할 수 있게 된다. 정부는 이를 위해 미래대응기금에서 200억원을 지원한다.교육부는 내년 3월부터 ‘대학생 AI 공동구독 지원 사업’을 추진한다고 6일 밝혔다. AI 활용 능력이 학업과 연구는 물론 취업에도 영향을"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "‘우크라이나 우군’ 폴란드 총리·독일 외교장관 같은 날 중국 방문…미·중·러 정상회담 후 올라간 중국의 외교 위상",
-   "url": "https://www.khan.co.kr/article/202612061656001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:56:00+09:00",
-   "summary": "폴란드 총리 7~9일, 독일 장관 7일 방중무역 현안과 우크라이나 문제 논의 예상미·중·러 정상회담 이은 방문에 주목도날트 투스크 폴란드 총리. 2026년 4월 13일 한국 방문 당시 사진. 투스크 총리가 13일 청와대에서 열린 한국-폴란드 확대회담에서 발언하고 있다. 이준헌 기자폴란드 총리와 독일 외교장관이 7일 중국을 방문한다. 러시아·우크라이나의 전쟁"
+   "title": "제주 여행지, 눈 대신 귀로도 고른다",
+   "url": "https://www.khan.co.kr/article/202612062044045/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:44:04+09:00",
+   "summary": "자연의 소리 담은 가이드북 발간제주 자연의 다양한 소리를 듣고 여행지를 고를 수 있는 이색 여행 안내서가 등장했다.제주도와 제주관광공사는 ‘2026 J-스타트업 협력사업’ 중 하나로 도내 사운드 관광 전문기업인 (주)더사운드벙커와 함께 제주 소리를 담은 여행 안내서 ‘사운드벙커 가이드’를 공개했다고 6일 밝혔다.사운드벙커 가이드는 현장에서 녹음한 소리를 들"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "이번엔 부산 도시철도서 방화 미수···교통공사 “연말 승객 안전 대책 마련할 것”",
-   "url": "https://www.khan.co.kr/article/202612061655001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:55:00+09:00",
-   "summary": "부산 도시철도 4호선 객실에서 지난 4일 오후 8시 24분쯤 한 승객이 의자에 불을 붙이려는 A씨를 제지하고 있다. 부산교통공사 제공 동영상 캡쳐운행 중인 부산 도시철도 객실에 불을 지르려다 승객에게 제지당한 20대 남성이 직장 상사의 괴롭힘에 불만을 품고 범행했다고 경찰에 진술했다.6일 부산 동래경찰서에 따르면 지난 5일 현존전차방화미수 혐의로 검거된 A"
+   "title": "대구 ‘극한 호우’ 피해 최소화…침수 알림·차단 시설 등 구축",
+   "url": "https://www.khan.co.kr/article/202612062044035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:44:03+09:00",
+   "summary": "5년간 국비 126억 들여 대응 강화대구시는 ‘극한 호우’로 인한 피해를 최소화하기 위해 대응책을 강화한다고 6일 밝혔다.대구시는 재난 취약 분야를 정비하고 하천변 자동차단시설 구축 등을 위해 국비 83억3000만원을 투입할 계획이다. 집중호우로 인한 침수와 피해 양상을 분석해 산사태·지하공간 침수·하천 재해 등 3대 분야를 중심으로 대책을 마련한 것이다."
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "미국 수출통제의 역설?…한국 낸드 증설 제동걸린 사이 중국 ‘맹추격’",
-   "url": "https://www.khan.co.kr/article/202612061647011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:47:01+09:00",
-   "summary": "경기 이천 SK하이닉스 본사 모습. 연합뉴스SK하이닉스 자회사 솔리다임이 미국 뉴욕주 신규 낸드 공장 건설 계획을 접었다. 중국을 겨냥한 미국의 수출통제가 미국 투자에도 제약을 주는 사이 중국 낸드 업체들은 생산능력과 점유율을 빠르게 높이고 있어 한국 반도체 업계가 풀어가야 할 투자 환경은 갈수록 복잡한 고차방정식이 되고 있다.로이터통신에 따르면 솔리다임은"
+   "title": "60세 넘어서도 일터에서 능력 발휘…서울시 ‘시니어 동행기업’ 30곳 첫 인증",
+   "url": "https://www.khan.co.kr/article/202612062044025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:44:02+09:00",
+   "summary": "경력·전문성 살려 정년 무관 고용내년부터 취업 지원 때 우선 연계시니어 채용, 인건비 지원 사업도서울시가 60세 이상 시니어의 경력과 전문성을 살리고 오래 일할 수 있는 근무 환경을 갖춘 기업 30곳을 ‘시니어 동행기업’으로 처음 인증했다고 6일 밝혔다.인증기업에서는 시니어 471명이 근로계약, 프리랜서, 프로젝트 참여 등 다양한 형태로 일하고 있다. 전체"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "공소청 직원 1.3만명 개인정보 털렸다…“검사 사칭 보이스피싱 주의”",
-   "url": "https://www.khan.co.kr/article/202612061647001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:47:00+09:00",
-   "summary": "서울 서초구 공소청 본청. 한수빈 기자공소청 직원들이 이용하는 전용 인터넷 사이트에서 검사를 비롯한 직원 1만3900여명의 개인정보가 유출됐다.공소청은 6일 입장문을 내고 “지난 4일 ‘복지징검다리’라는 공소청 직원 전용 사이트에 대한 외부의 비정상 접근으로 개인정보가 유출된 사실을 확인했다”며 “전·현직 공소청 직원 1만3927명의 개인정보가 유출됐다”고"
+   "title": "청주동물원에 멸종위기 ‘한국표범’ 온다",
+   "url": "https://www.khan.co.kr/article/202612062044015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:44:01+09:00",
+   "summary": "한반도 서식종과 유전자 같은 ‘아무르표범’…내년 초 도착, 종 복원 나서청주동물원에 들여오는 아무르표범과 같은 종인 서울대공원의 표범 ‘레오’. 서울대공원 제공충북 청주동물원이 ‘한국표범’으로 불리는 국제 멸종위기종인 아무르표범을 들여온다.청주동물원은 유럽동물원수족관협회(EAZA) 서식지 외 보전 프로그램(EEP)을 통해 수컷 아무르표범 1마리를 무상으로 "
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "트럼프의 ‘새 입’은 특수부대 출신 외교관이자 ‘시그널 게이트’의 주인공",
-   "url": "https://www.khan.co.kr/article/202612061645001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:45:00+09:00",
-   "summary": "도널드 트럼프 미국 대통령이 신임 백악관 대변인으로 임명한 마이크 왈츠 주유엔 미국대사. 로이터연합뉴스도널드 트럼프 미국 대통령이 마이크 왈츠 주유엔 미국대사를 신임 백악관 대변인으로 발탁했다. 지난해 외교·안보 수뇌부가 언론인이 포함된 채팅방에서 기밀 군사작전을 논의한 이른바 ‘시그널 게이트’로 백악관을 떠난 지 약 1년6개월 만이다. 언론·홍보 경험이 "
+   "title": "폐기물이 자원으로…환생 과정 보며 ‘지구 사랑’ 배운다",
+   "url": "https://www.khan.co.kr/article/202612062044005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:44:00+09:00",
+   "summary": "처리시설과 재활용 가치 체험 공간 결합 ‘은평광역자원순환센터’서울 은평구 진관동에 자원순환을 상징하는 유리병 모양의 은평광역자원순환센터가 문을 열었다. 은평구 제공주민 의견 반영, 처리 시설 완전 지하화…교육 위한 ‘홍보관’ 마련 건물 지상부엔 카페·제로웨이스트 매장, 마당엔 축구장 등 조성서울 은평구에 재활용폐기물 처리시설과 함께 자원순환 가치를 배우고·"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "[뉴스분석]연말까지 각 지법에서 “여권의 탄핵 추진 반대” 선언 들끓을까",
-   "url": "https://www.khan.co.kr/article/202612061644001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:44:00+09:00",
-   "summary": "6일 서울 서초구 대법원 앞에 근조 화환이 놓여 있다. 연합뉴스여권의 조희대 대법원장 탄핵 추진에 맞서 일선 법관들에 이어 법원장들까지 ‘탄핵 반대’ 공동 입장문을 냈다. 오는 7일 서울중앙지법을 시작으로 각 지법별 판사회의가 연달아 예정돼있어 사법부 내 탄핵 반대 선언이 연말까지 들끓을 가능성이 있다.6일 경향신문 취재를 종합하면 전국 최대 규모 지법인 "
+   "title": "성탄 트리에 꽂힌 러 폭탄 드론",
+   "url": "https://www.khan.co.kr/article/202612062042015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:42:01+09:00",
+   "summary": "우크라 자포리자 내 광장에서 폭발아기 등 5명 부상…“민간인 표적”러는 ‘영·프 녹취록’ 띄우며 신경전무인기 충돌 순간 우크라이나 자포리자의 광장에 설치된 크리스마스트리에 5일(현지시간) 무인기가 충돌한 뒤 연기가 피어오르고 있다. 로이터연합뉴스러시아의 공격형 무인기(드론)가 우크라이나 광장에 선 크리스마스트리 근처 등에 떨어져 시민 5명이 다쳤다. 우크라"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "“비둘기 좋아하는 사람이 이렇게 많았어?” 숨은 비둘기 사랑단 1800명, 상수동에 모였다",
-   "url": "https://www.khan.co.kr/article/202612061641001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:41:00+09:00",
-   "summary": "지난달 28일과 29일, 서울 마포구에서 ‘비둘기낭만클럽’의 첫 번째 마켓이 열렸다. 치치-칫·비둘기낭만클럽 제공.지난달 28~29일 서울 마포구 상수동 한 골목이 인파로 북적였다. 비둘기를 주제로 한 팝업 스토어 ‘비둘기낭만클럽’을 찾은 사람들로 긴 줄이 늘어섰다.행사를 주최한 생활 탐조 브랜드 ‘치치-칫’에 따르면 이틀간 1800여명이 이곳을 찾았다. "
+   "title": "백악관, 젠슨 황에 “발언 신중히” 청문회 출석 전에 이메일 보냈다",
+   "url": "https://www.khan.co.kr/article/202612062042005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:42:00+09:00",
+   "summary": "부인하던 황, 변호인단 실토에 인정정부와 수수료 직통 거래도 밝혀져안보 등 다른 질문엔 260회 답 회피젠슨 황 엔비디아 최고경영자(CEO·사진)가 미국 하원 비공개 청문회 출석 전 “신중히 발언하라”는 백악관 지침을 받은 것으로 나타났다. 이 지침은 “(백악관 지시를 받은 사실이) 전혀 없다”는 황 CEO 답변에서 이어진 진실 공방 끝에 공개됐다. 황 ·"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "때아닌 강풍 동반 ‘겨울 폭우’에····캠핑카 고립되고, 간판 떨어지고",
-   "url": "https://www.khan.co.kr/article/202612061640001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:40:00+09:00",
-   "summary": "6일 오전 3시7분쯤 경북 포항시 남구 장흥동 한 도로 위에 돌이 떨어져 있다. 경북소방본부 제공12월 첫 주말 전국 곳곳에 강풍을 동반한 이례적인 ‘겨울 폭우’가 쏟아지면서 피해가 속출했다.6일 각 지역에 따르면 이날 오전 1시16분쯤 경북 청도군 매전면 한 캠핑장에서 불어난 강물에 캠핑카 3대에 타고 있던 시민 3명(50대 2명·30대 1명)이 고립됐다"
+   "title": "미군, 81년 만에 총살형 집행…단죄의 극단화 ‘트럼프식 정의’",
+   "url": "https://www.khan.co.kr/article/202612062041015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:41:01+09:00",
+   "summary": "교정 자원병 14명 투입 ‘2009년 총기 난사’ 하산 처형피해자·유족 등 55명 참석 속 진행 기지 밖선 사형 반대 시위 “문명 모욕” 트럼프, 처형 후 SNS에 “정의 실현” 테러 억지력보다 극단주의 선전 우려미군이 2009년 텍사스주 포트후드 기지에서 총기 난사 사건을 일으킨 니달 하산(56)을 총살형으로 처형했다. 미군이 총살형을 집행한 것은 1··"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672일 만에 ‘완전체’ 청와대”",
-   "url": "https://www.khan.co.kr/article/202612061634001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:34:00+09:00",
-   "summary": "이재명 대통령과 김혜경 여사는 6일 오후 청와대 관저로 입주했다. 청와대 관저 복귀는 문재인 전 대통령이 퇴임한 2022년 5월 9일 이후 1672일 만이다. 청와대 제공이재명 대통령과 김혜경 여사가 6일 서울 한남동 관저에서 청와대 관저로 이사했다. 청와대 관저는 2022년 5월9일 윤석열 전 대통령 취임과 함께 대통령 가족 주거시설 기능을 상실한 이후·"
+   "title": "[시스루피플]“침묵 못해 감옥에” 오늘도 시를 쓴다, 전쟁을 멈추라고",
+   "url": "https://www.khan.co.kr/article/202612062041005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:41:00+09:00",
+   "summary": "러 저항시인·연출가 베르코비치러시아 반전 예술의 상징으로 불리는 예브게니야 베르코비치(41)는 3년7개월째 감옥에 갇혀 있다. 러시아 법원은 테러 옹호 혐의로 유죄를 선고했지만 그가 자조를 섞어 말한 투옥 사유는 다르다.“길고 자세하게 답하는 건 불가능해요. 여러 이유가 있거든요. ‘나도 궁금하다’에서부터 ‘이야기하지 않는 편이 낫겠다’까지요. 간단히는 이"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "부자만 회복한 자산, 중산층은 오히려 4년 전보다 줄었다",
-   "url": "https://www.khan.co.kr/article/202612061625011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:25:01+09:00",
-   "summary": "내년 전세 세입자들의 전세가 부담이 증가할 것으로 예상되는 가운데 22일 서울의 한 공인중개사 사무실에 아파트 전세 매물 정보가 부착되어 있다. 2026.11.22 권도현 기자국내 가구의 평균 순자산이 2023년 감소했다가 회복하는 과정에서 부자와 중산층의 격차가 더 벌어진 것으로 나타났다. 올해 10분위(상위 10%) 가구의 평균 순자산은 4년 전에 비해"
+   "title": "[알아두면 쓸모있는 한의과학]아토피 피부염 증상, ‘빛’으로 읽고 진단한다",
+   "url": "https://www.khan.co.kr/article/202612062033025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:33:02+09:00",
+   "summary": "아토피 피부염은 가려움과 염증이 반복되는 흔한 피부 질환이다. 그런데 “이 약이 정말 듣는가”를 판정하는 일은 여전히 까다롭다. 지금까지는 환자의 피부를 눈으로 보고 점수를 매기거나 쥐에게 인위적으로 아토피를 일으켜 관찰하는 방식에 의존해왔다. 쥐의 경우 사람 피부와 구조가 다르고, 시간과 비용이 많이 들며, 결과를 깔끔한 숫자로 환산하기 어렵다는 한계가 "
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "치매 부모 돈, 한집에선 요양비로 다른 집에선 자식 몫으로···무엇이 두 집을 갈랐나",
-   "url": "https://www.khan.co.kr/article/202612061625001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:25:00+09:00",
-   "summary": "강원 등 일부 내륙 지역은 기온이 영하로 떨어지는 등 추운 날씨를 보인 지난 10월22일 한 노인이 서울 종로구 탑골공원 근처를 지나고 있다. 정효진 기자A씨는 요양원에서 11년 6개월을 지냈다. 비용은 A씨 소유 집을 팔아 마련했다. 은행에서 일하다 퇴직한 사위에게 재산 관리를 맡길 때부터 돈은 요양비로 쓰기로 미리 정해 뒀다. 긴 세월 A씨는 가족과 돈"
+   "title": "세계 최초 수소연료전지 크루즈선 운항…‘완전 무공해’ 해운 시대 향한 첫 ‘항해’",
+   "url": "https://www.khan.co.kr/article/202612062033015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:33:01+09:00",
+   "summary": "내년 지중해·북유럽 일대에 투입풍력발전기 1~2기 출력과 맞먹어‘탄소제로’로 가는 징검다리 역할13시간 이상 중장거리 아직 ‘한계’세계 첫 수소연료전지 탑재 크루즈선 ‘바이킹 리브라’가 시험 운항을 하고 있다. 바이킹 제공수소연료전지에서 동력을 얻는 세계 첫 크루즈선이 내년부터 본격 운항에 들어간다. 탑재된 수소연료전지의 출력은 세계 최대급이다. 향후 운항"
   },
   {
    "source": "경향신문",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "한·메르코수르 무역협상 5년 만에 재개…남미 시장 공략",
-   "url": "https://www.khan.co.kr/article/202612061615001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "published": "2026-12-06T16:15:00+09:00",
-   "summary": "박정성 산업통상부 통상교섭본부장은 3일(현지시간) 우루과이 몬테비데오에서 열린 ‘제69차 메르코수르 정상회의’ 참석을 계기로 마우로 비에이라(Mauro Vieira) 브라질 외교부 장관과 면담을 갖고, 한-메르코수르 TA 재개 방안을 논의했다. 산업통상부 제공한국과 남미 최대 경제권 메르코수르의 무역협정(TA) 협상이 5년 만에 재개된다.산업통상부는 지난 "
+   "title": "엘니뇨, 수백년 전에도 유럽 식탁 위협했다",
+   "url": "https://www.khan.co.kr/article/202612062033005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "published": "2026-12-06T20:33:00+09:00",
+   "summary": "미·아일랜드 공동 연구진, 분석 결과 발표지난달 8~14일 측정된 세계 바닷물 온도가 평년보다 높으면 붉은색, 낮으면 파란색으로 표시돼 있다. 엘니뇨 측정 해역인 동태평양 일대는 평년 수온보다 3.1도가 높아 짙은 붉은색으로 물들어 있다. 기상청 제공1500~1800년 유럽의 식량난 소빙하기·태양 활동 감소 외에 또 다른 원인으로 엘니뇨 지목 동태평양 일대"
   },
   {
    "source": "동아사이언스",
@@ -777,6 +777,16 @@
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
+   "title": "무심한 줄 알았는데…고양이는 집사를 기억한다",
+   "url": "https://www.dongascience.com/ko/news/81202",
+   "published": "2026-12-05T09:00:00+00:00",
+   "summary": "무심한 줄 알았는데…고양이는 집사를 기억한다 DongA Science",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hang5bUJ5ekpIVGdwdHRfRGlURC1QbXdXZ3VoZE02ekVDT3J0azVpSTloaU9jSUI2Z1FhdUlpV3BZUTd1N3VKdUstYk55b0xXMElXQw?oc=5"
+  },
+  {
+   "source": "동아사이언스",
+   "kind": "과학 매체",
+   "lang": "ko",
    "title": "미토콘드리아 DNA는 왜 엄마에게서만 물려받을까",
    "url": "https://www.dongascience.com/ko/news/81263",
    "published": "2026-12-04T23:00:00+00:00",
@@ -787,21 +797,21 @@
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
-   "title": "[표지로 읽는 과학] 새끼 에뮤가 단단한 알 깨고 나오는 법",
-   "url": "https://www.dongascience.com/ko/news/81261",
+   "title": "피부 뚫고 혈관 찾기까지 30초…모기의 5단계 흡혈 작전",
+   "url": "https://www.dongascience.com/ko/news/81243",
    "published": "2026-12-04T23:00:00+00:00",
-   "summary": "[표지로 읽는 과학] 새끼 에뮤가 단단한 알 깨고 나오는 법 DongA Science",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFT3dZeldtYjFvbEFuSlkzRjV4R1owWmpjM0ZDMWQ4RWxjMXlFVjUyN1NadW9vSUswTkt1OERiVTUwVTRvc2dQUGxwUGlGVUNITnNUYQ?oc=5"
+   "summary": "피부 뚫고 혈관 찾기까지 30초…모기의 5단계 흡혈 작전 DongA Science",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0UW1sTmdybzBXbEkxUWk2dUlSa0NyNXdYc2EtNXIzakR4TE8ybWtjMHVKYUpSaDBQdWI5dlc3SEw4TFFYNjJjTV9lcDI0b0ZRamllZg?oc=5"
   },
   {
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
-   "title": "[사이언스영상] 끓는 물에도 김서림 없다…투명함 유지하는 코팅",
-   "url": "https://www.dongascience.com/ko/news/81248",
+   "title": "[표지로 읽는 과학] 새끼 에뮤가 단단한 알 깨고 나오는 법",
+   "url": "https://www.dongascience.com/ko/news/81261",
    "published": "2026-12-04T23:00:00+00:00",
-   "summary": "[사이언스영상] 끓는 물에도 김서림 없다…투명함 유지하는 코팅 DongA Science",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50Tk81U1ppdnltRE1DVDJJRDdhUmxyZUdQVG4xZEJSM2lHdUZDRWY0TGd6bndPYlFvam9uazBOZGsxdlNaREZ3Smxldjh0Q1JGeVpDSQ?oc=5"
+   "summary": "[표지로 읽는 과학] 새끼 에뮤가 단단한 알 깨고 나오는 법 DongA Science",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFT3dZeldtYjFvbEFuSlkzRjV4R1owWmpjM0ZDMWQ4RWxjMXlFVjUyN1NadW9vSUswTkt1OERiVTUwVTRvc2dQUGxwUGlGVUNITnNUYQ?oc=5"
   },
   {
    "source": "동아사이언스",
@@ -837,16 +847,6 @@
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
-   "title": "밖에서 누르면 단단, 안에서 쪼면 '쩍'…새 알껍데기의 비밀",
-   "url": "https://www.dongascience.com/ko/news/81213",
-   "published": "2026-12-02T16:00:00+00:00",
-   "summary": "밖에서 누르면 단단, 안에서 쪼면 '쩍'…새 알껍데기의 비밀 DongA Science",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwSWdjNTNxcHNtUDJ6Q1NjbkVYVGRCSHFUR1QwTjA1UVdscXlLTWd5TlVBdVZ6TUJnakVlLWE2RmVnZ0hkOERnX3pMYmpCVk9ONlpGaA?oc=5"
-  },
-  {
-   "source": "동아사이언스",
-   "kind": "과학 매체",
-   "lang": "ko",
    "title": "초가공식품 섭취 비중 높을수록 허벅지 근육 부실해진다",
    "url": "https://www.dongascience.com/ko/news/81187",
    "published": "2026-12-02T10:00:00+00:00",
@@ -867,6 +867,16 @@
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
+   "title": "[사이언스게시판] 전국민 AI 서비스 ‘모두의 AI’로 확정 外",
+   "url": "https://www.dongascience.com/ko/news/81214",
+   "published": "2026-12-02T08:58:00+00:00",
+   "summary": "[사이언스게시판] 전국민 AI 서비스 ‘모두의 AI’로 확정 外 DongA Science",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MTEdzeDhrNU5TVEp4MERjaThZeExzTjdna3EwQzNxZDkyV1NkZ2R4LURlMWhIYmpPeHgyMTQtdS1hX2toWTB0NUJ3WjUzS0FzV2xWeg?oc=5"
+  },
+  {
+   "source": "동아사이언스",
+   "kind": "과학 매체",
+   "lang": "ko",
    "title": "무알코올 맥주서 부족한 '술맛' AI 도움받아 살렸다",
    "url": "https://www.dongascience.com/ko/news/81166",
    "published": "2026-12-01T20:00:00+00:00",
@@ -877,21 +887,21 @@
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
-   "title": "아이두 두툼한 샌드위치 말랑이 슬랑이 스트레스볼",
-   "url": "https://dsstore.dongascience.com/product/NpjqTJsO",
-   "published": "2026-12-01T12:39:16+00:00",
-   "summary": "아이두 두툼한 샌드위치 말랑이 슬랑이 스트레스볼 DS스토어",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRjQ1bGVWX19kR05aY1NOam16WFRWZHdLcFBxTmlLSi1JYzZyR0laZG9JOFY0MUVlT1o5dFQyWWJLZEdod2ZuYjFCamF1V3d4N2ZheHVOWmdCYXdoaFE?oc=5"
+   "title": "아이두 쫀득 푸드 말랑이 스퀴시 미니 파우치 키링 6종",
+   "url": "https://dsstore.dongascience.com/product/pJTnruOr",
+   "published": "2026-12-01T15:21:43+00:00",
+   "summary": "아이두 쫀득 푸드 말랑이 스퀴시 미니 파우치 키링 6종 DS스토어",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jZUJDQW1EQUNWc3AtMlFqS1V2QXZfZTVPN1ZHbURMZlZYbnN6SGx1Y20xclBKQmpGYTViVnA5VmdnSFJwbE5OWnozSGFTU1FBUEZUVmExZ1FaZm5xZFE?oc=5"
   },
   {
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
-   "title": "[사이언스게시판] KIST, '마음 한 포기 김장행사' 개최 外",
-   "url": "https://www.dongascience.com/ko/news/81163",
-   "published": "2026-12-01T09:14:00+00:00",
-   "summary": "[사이언스게시판] KIST, '마음 한 포기 김장행사' 개최 外 DongA Science",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41Q0RqYVVnLWZpMExQVnpSaWtnMkJ2TEg1YkpvQ0ZkQnJ4UTVXTS0xUi0zV1FVR3ZsRHg1RlcxQWp5dFpGTktFaFF4dnhrS01VMEZJMg?oc=5"
+   "title": "아이두 두툼한 샌드위치 말랑이 슬랑이 스트레스볼",
+   "url": "https://dsstore.dongascience.com/product/NpjqTJsO",
+   "published": "2026-12-01T12:39:16+00:00",
+   "summary": "아이두 두툼한 샌드위치 말랑이 슬랑이 스트레스볼 DS스토어",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRjQ1bGVWX19kR05aY1NOam16WFRWZHdLcFBxTmlLSi1JYzZyR0laZG9JOFY0MUVlT1o5dFQyWWJLZEdod2ZuYjFCamF1V3d4N2ZheHVOWmdCYXdoaFE?oc=5"
   },
   {
    "source": "동아사이언스",
@@ -917,11 +927,11 @@
    "source": "동아사이언스",
    "kind": "과학 매체",
    "lang": "ko",
-   "title": "아마추어 천문학자 \"클로드로 왜소행성 후보 발견\"",
-   "url": "https://www.dongascience.com/ko/news/81142",
-   "published": "2026-11-30T08:45:00+00:00",
-   "summary": "아마추어 천문학자 \"클로드로 왜소행성 후보 발견\" DongA Science",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14a242VWRKa2t5M1B6YXJUVXJPNzdTa09pcm1aOUplMlZwM0tQU2loMkZ2d29YZzNFeGd6Rk5HbUphc2NtX0JxSWk2VkMxdy13enFBUA?oc=5"
+   "title": "삼성전자 공개 예정 휴머노이드, '정밀한 손동작' 구현에 초점",
+   "url": "https://www.dongascience.com/ko/news/81141",
+   "published": "2026-11-30T06:45:00+00:00",
+   "summary": "삼성전자 공개 예정 휴머노이드, '정밀한 손동작' 구현에 초점 DongA Science",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01V284akdyMC1XS1ZNM0pacnA4ak9BQVlyYlRtalVmTXdjUGlxQ2ZIa0tXV05wUmR3dGV0VmRGbGxPSjdSUzEtM1U3T0xfZDlvV1M3QQ?oc=5"
   },
   {
    "source": "동아사이언스",
@@ -944,14 +954,49 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhTWp5a1hrdXhVTmZxS3U3T1B0VmdKRjJpSG1vSnNLY2VEQmg2eUJIRi0wVFlfSzdRVG5tRDBwWm1lb1lFbUdQdHNZd1ZfSTRLaTdrYg?oc=5"
   },
   {
-   "source": "동아사이언스",
-   "kind": "과학 매체",
-   "lang": "ko",
-   "title": "뇌 보호막 통과하는 뇌종양 치료용 나노로봇",
-   "url": "https://www.dongascience.com/ko/news/81052",
-   "published": "2026-11-29T22:00:00+00:00",
-   "summary": "뇌 보호막 통과하는 뇌종양 치료용 나노로봇 DongA Science",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TcVZRZWYzVDV3d25ZVGpfVlF1TDhOU25lclZQRXhmMG10UDdqRmNvVUh4cVJQalplTlg5V2x1UUFyV0d5ejMyVlF5NndCQ2RpMy03Wg?oc=5"
+   "source": "Korea Herald",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "K-beauty M&A stays hot even years into export boom",
+   "url": "https://www.koreaherald.com/article/10960582",
+   "published": "2026-12-06T21:02:53+00:00",
+   "summary": "Even after years of record exports, the Korean cosmetics industry still dazzles players across the board, and they keep bulking up through takeovers in a market they believe has yet to plateau. Most r"
+  },
+  {
+   "source": "Korea Herald",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "Toss scraps series featuring former Ador CEO Min, putting Hybe business ties under scrutiny",
+   "url": "https://www.koreaherald.com/article/10960577",
+   "published": "2026-12-06T20:23:52+00:00",
+   "summary": "Korean fintech giant Toss abruptly scrapped an entire new web series featuring former Ador CEO Min Hee-jin on Saturday, citing business relationships. The series was produced for Moneygraphy, a popula"
+  },
+  {
+   "source": "Korea Herald",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "Late LG chair’s daughter, husband cleared of insider trading charges",
+   "url": "https://www.koreaherald.com/article/10960568",
+   "published": "2026-12-06T20:05:09+00:00",
+   "summary": "The acquittal of Koo Yeon-kyung, the eldest daughter of late LG Chair Koo Bon-moo, and her husband Yoon Kwan on insider trading charges is now final after prosecutors decided not to take the case to t"
+  },
+  {
+   "source": "Korea Herald",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "Korea to offer free AI subscriptions to university students from March",
+   "url": "https://www.koreaherald.com/article/10960565",
+   "published": "2026-12-06T20:02:01+00:00",
+   "summary": "The Ministry of Education said Sunday it will launch a program next year to give university students free access to generative artificial intelligence tools for academic work and research. The ministr"
+  },
+  {
+   "source": "Korea Herald",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "LG Energy Solution shuts down global IT systems after cyberattack",
+   "url": "https://www.koreaherald.com/article/10960562",
+   "published": "2026-12-06T19:30:47+00:00",
+   "summary": "LG Energy Solution shut down its IT systems worldwide Sunday following a suspected ransomware attack. The battery-maker’s internal systems were attacked early Sunday, according to industry sources. Th"
   },
   {
    "source": "Korea Herald",
@@ -1134,51 +1179,6 @@
    "summary": "At Noryangjin Fisheries Wholesale Market near Seoul's financial center of Yeouido, the journey from the fish tank to the dining table can take less than five minutes. Pick your fish, watch a merchant "
   },
   {
-   "source": "Korea Herald",
-   "kind": "영자신문",
-   "lang": "en",
-   "title": "The snowy mountains are calling: Skiing in Korea",
-   "url": "https://www.koreaherald.com/article/10958528",
-   "published": "2026-12-05T16:00:00+00:00",
-   "summary": "With the 2026-27 skiing season underway, resorts across Gangwon Province and the greater Seoul area are rolling out new pricing, programs and attractions, including new runs for families, late-night s"
-  },
-  {
-   "source": "Korea Herald",
-   "kind": "영자신문",
-   "lang": "en",
-   "title": "What can art teach us in times of uncertainty?",
-   "url": "https://www.koreaherald.com/article/10958521",
-   "published": "2026-12-05T16:00:00+00:00",
-   "summary": "In times of uncertainty, art can offer something increasingly difficult to find: perspective. Political instability, deepening social divisions and rapid technological change may make the present feel"
-  },
-  {
-   "source": "Korea Herald",
-   "kind": "영자신문",
-   "lang": "en",
-   "title": "Who is the chief behind Korea's capital market reform drive?",
-   "url": "https://www.koreaherald.com/article/10958333",
-   "published": "2026-12-05T16:00:00+00:00",
-   "summary": "The capital market reform committee launched Thursday, turning attention to how Kim Meritz Financial Group Vice Chairman and CEO Yong-beom will help steer the reform drive. Kim met with President Lee "
-  },
-  {
-   "source": "Korea Herald",
-   "kind": "영자신문",
-   "lang": "en",
-   "title": "Korean Series champions Lions lose ace Paddack to NPB club",
-   "url": "https://www.koreaherald.com/article/10960087",
-   "published": "2026-12-05T15:17:29+00:00",
-   "summary": "The reigning South Korean baseball champions Samsung Lions lost their American ace Chris Paddack to Japan, the latest key member of their title run to depart this offseason. The Chiba Lotte Marines of"
-  },
-  {
-   "source": "Korea Herald",
-   "kind": "영자신문",
-   "lang": "en",
-   "title": "S. Korean football chief election expected by June 2027: official",
-   "url": "https://www.koreaherald.com/article/10960069",
-   "published": "2026-12-05T14:32:59+00:00",
-   "summary": "The election for the new South Korean football chief should be held before the end of the second quarter next year after the stakeholders have further discussions in the coming weeks, a senior contine"
-  },
-  {
    "source": "Korea Times",
    "kind": "영자신문",
    "lang": "en",
@@ -1252,11 +1252,11 @@
    "source": "Korea Times",
    "kind": "영자신문",
    "lang": "en",
-   "title": "[COVER STORY] Laos serves as lesser-known hub for North Korea's illicit cyber operations",
-   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261205/cover-story-laos-serves-as-lesser-known-hub-for-north-koreas-illicit-cyber-operations",
-   "published": "2026-12-04T22:00:00+00:00",
-   "summary": "[COVER STORY] Laos serves as lesser-known hub for North Korea's illicit cyber operations The Korea Times",
-   "gnews_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdnpORTZvSkhsT2Y4VjVsY3M1YWp6OFpZSnpSQm5PNFVCaDYzbnJPb1lKa2RIem5XTkpwMmIzd0tyN0Mtd1dDaHMwOHR5eGxSc3VLMnNIR3Q3M2ExajZoSmt3cm5BU3lPZEhJM0ZYSHVMaERldWczU3pQWE1yeFhCZGhPS01ES3I2Tk1vRWotTWs3YjNKNHVBU3EzMjRCT3E1ZzFzU2Fta3U4RnVQQWpQb2hSTmFVd005YXlqSlZENE9xQ3p2cGlFSWJReW1xeGhyU3lpNXZ6YXpuSHJYOTFpcnVHMNIB6AFBVV95cUxQdW4wX0FDREhfM0NsdXNhSG5Sa0VDeW1fMHF1X09CTVU1M3B1RjlFVkE3eWFVY1Q4WE1KUnZKdlFZNWpsaUVuVVpnLWVzMW1SQklBc3FJenV0OVE0ckVDWU5HekR3LUNfZVUxVHBHUk9CamVpTmpSa21uUTg3Vk4ybGdjdEZRc1RmR0QyNGJpYUdjNnd3NkNlSHFPSDhGaEJIbU1WQklIb3hGRHExVmw5UWFNTkxQMTBldW1HOXJoaE9lSU1RR1gtanRkdXVGZmV0eUxta2UwWkhVTU9ENFlpQ2JEY0NTU2Nu?oc=5"
+   "title": "Rain sparks health concerns after hospital visit on concert day",
+   "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261205/rain-sparks-health-concerns-after-hospital-visit-on-concert-day",
+   "published": "2026-12-05T07:34:03+00:00",
+   "summary": "Rain sparks health concerns after hospital visit on concert day The Korea Times",
+   "gnews_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDJpT0lGTktXQjFWX3pETERNVlVHZmxlSEhOa1NKYkM0eFRrWk1JUkYteGZGeDZYbjQza1RWd2lZeVR1Y2hFRkJiM2taYTRSNndJVE92N2dKZEstRG5lY0dmcjQyRnNSdjlnS2g5SWh1SEFIdGxyOXhEUy1XSDJwc1pIMDZGb2xQNGpjaW1zNGJrNDJRM04yV1VoOTlvcGJsZEJ2U1cxQjZsZkx5cHNUalNjZ2o2bWZ3bVVRNFVR0gHDAUFVX3lxTFBQY1RWOEZXYWJRQWpBTTRIanY5SGZuN0IzMmxtdXVzeE0yVVZwTXlhY0pDUTE0RnY2a0VoWF80N1hucDdKQkZMamtwWS0zWGJzVmZxeUlYX1E3X0s4amFtT3E0NWE4WXRabzhKVUM3QWhWeGJHQmZ4aU9ONnpNNHhPZkgxZFc2MXVyX3RNTGJfb1Yzb1VaUXp5ZFgwVWJtUEFHVmdoaXFlYzVSbEVSV1prNDZYRFQ1YkhlOFkxTmRmZnlDcw?oc=5"
   },
   {
    "source": "Korea Times",
@@ -1267,6 +1267,16 @@
    "published": "2026-12-04T22:00:00+00:00",
    "summary": "[REPORTERSNOTEBOOK] In role reversal, president steps in to mend ruling party rift over dinner The Korea Times",
    "gnews_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNXhpUkZUVmVGQlVQSGplbi1oMkRaVjN0S2QyRl9GSG1BTGt1R2owYjh5djByNlNaNlRuQjlFd3FTQUwtc2d6b05uaWFRZEd5ckR6azJxTWs1cUlaWW0xQzF1dmpxdXh5YzJsemdOVFBUcXhLekJHR3dkTEFVbjB0WXlIanY4cHhSb3h2Z1dVMkJKV2doQUNTNzJIUS1rMjVBYkd2YVRkR3VSeGZFV0tVTlhRU0d1dFpHa0pvUlVObTBhZXg5cHMzQ3BIQ1l2Nkk5N1BPLXhLNkJnZHEwOTVwdC1wR2zSAeoBQVVfeXFMUFpkZkVQTGJGdFZ3UVYwZUk0ekVGSlBwQURxMkQ0S2V5MGVFNFVNRWVjYlRrSWZWMlNVelhELVF2VXVCR05TRTR1Rkl5OWFPcGxsV2NJcFc3SFc2N0N4dWIwTG9tRWN1bEZwVV9BbmFlZ05WODJ0YWxlMHUtbG5QaEwtaVJjYlF4aC1FSFRqUjNVSUhFby1OVHlDVlFqYjJqY2FCdEllTTNxX1g1QjV0bUJIczZYV0ZleHF1VUZMUkp2U3JfWVd5eFhka19IX3JLc2J0ZUU5TmFJdkEwbFJnRmdfMmtWeFVvSzd3?oc=5"
+  },
+  {
+   "source": "Korea Times",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "[COVER STORY] Laos serves as lesser-known hub for North Korea's illicit cyber operations",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261205/cover-story-laos-serves-as-lesser-known-hub-for-north-koreas-illicit-cyber-operations",
+   "published": "2026-12-04T22:00:00+00:00",
+   "summary": "[COVER STORY] Laos serves as lesser-known hub for North Korea's illicit cyber operations The Korea Times",
+   "gnews_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdnpORTZvSkhsT2Y4VjVsY3M1YWp6OFpZSnpSQm5PNFVCaDYzbnJPb1lKa2RIem5XTkpwMmIzd0tyN0Mtd1dDaHMwOHR5eGxSc3VLMnNIR3Q3M2ExajZoSmt3cm5BU3lPZEhJM0ZYSHVMaERldWczU3pQWE1yeFhCZGhPS01ES3I2Tk1vRWotTWs3YjNKNHVBU3EzMjRCT3E1ZzFzU2Fta3U4RnVQQWpQb2hSTmFVd005YXlqSlZENE9xQ3p2cGlFSWJReW1xeGhyU3lpNXZ6YXpuSHJYOTFpcnVHMNIB6AFBVV95cUxQdW4wX0FDREhfM0NsdXNhSG5Sa0VDeW1fMHF1X09CTVU1M3B1RjlFVkE3eWFVY1Q4WE1KUnZKdlFZNWpsaUVuVVpnLWVzMW1SQklBc3FJenV0OVE0ckVDWU5HekR3LUNfZVUxVHBHUk9CamVpTmpSa21uUTg3Vk4ybGdjdEZRc1RmR0QyNGJpYUdjNnd3NkNlSHFPSDhGaEJIbU1WQklIb3hGRHExVmw5UWFNTkxQMTBldW1HOXJoaE9lSU1RR1gtanRkdXVGZmV0eUxta2UwWkhVTU9ENFlpQ2JEY0NTU2Nu?oc=5"
   },
   {
    "source": "Korea Times",
@@ -1352,21 +1362,21 @@
    "source": "Korea Times",
    "kind": "영자신문",
    "lang": "en",
-   "title": "National Assembly passes record $621.4 bil. budget for 2027",
-   "url": "https://www.koreatimes.co.kr/southkorea/20261203/national-assembly-passes-record-6214-bil-budget-for-2027",
-   "published": "2026-12-02T16:05:00+00:00",
-   "summary": "National Assembly passes record $621.4 bil. budget for 2027 The Korea Times",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1BVX0lla3pJTFNRdGx5RjB5NnF3VFMxUG9talR3Qi1hN3dRazBSZDg4V1ZtWmJ2VVk3UmYzdmJDbF9pX1JMTlBjUVVTdHVoWXR1VVZSWVlUVlByZHBMNmlFM0F2N19QTk1ROGk0MzRrWDEwemRWcVNmbmwyQkVObUhEcVU1RWJwMVJ3Tm1CZHN4T19wMEpOQlU1d1EwYUIyQ2tCVFVCOGbSAa4BQVVfeXFMTTFXc0tHWWgwUC1waUFGR2tjQkJjR2NpMDh6R1VETVQtaV9tYW1BX3FjMlExckR2RmNGeWRxZ0RsdXFoX2NBbF9yZERFNGRDZ3FrZWJtcTkzSWE1VzdiMkZqY2VnY1lzZVVSb0FoaW8xRURydDlPQTg0d2QzUmEzWDBpV2Nwd1ZnQ2MyZWhfejR0SU45YkRiQXdaSmVmRXUyd1FoalZkREFsSE1Jc0VR?oc=5"
-  },
-  {
-   "source": "Korea Times",
-   "kind": "영자신문",
-   "lang": "en",
    "title": "National Assembly passes record 825 trillion won budget for 2027",
    "url": "https://www.koreatimes.co.kr/southkorea/20261203/national-assembly-passes-record-825-trillion-won-budget-for-2027",
    "published": "2026-12-02T16:05:00+00:00",
    "summary": "National Assembly passes record 825 trillion won budget for 2027 The Korea Times",
    "gnews_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbV9Rczg5d0FJVEJHbG14REEzbnpBajJ2SWI4YTNFZUFPdWw4UXIwNWtHcmtwX3FlS2pLRVh6TnZDVTE5aGNsR0VsZjM4aTdDdGF1SWVYdlZYZGpvNWt6bnNhaG02OTZyTjM1TFlRMWFoRVdXTS1QbUlINXZOTE1pZUFMSVVGRW9WdHRlZVdlSkllYnBPMVJLLWIzQm1NTFhuQ2NrQjR1QlQ0Q2ZkWnVvNW5wSdIBuAFBVV95cUxQRHNfSldMVUQ2Z0twZnlJb1NfSDZJRGpBYUJBVEV5aWZzMDlZZE9QN2VoZmdxWXktbWdpMG5SeGgweTBwb1BpTHBNWkhwSGRUX21SR2dwUVhnR0I4N01LUVhhNjgyVEJkX2w3Ulh2cTBxUWI0V1p6YTZBOTIwYlBhX0xJRHFuZHVUYmFPbWhhSVZTa1ZxZVE3TEdTVmtlQXFWdnFhOGQ0TG5hVG5NbmgzNHZPc3FITXJl?oc=5"
+  },
+  {
+   "source": "Korea Times",
+   "kind": "영자신문",
+   "lang": "en",
+   "title": "Korea's housing crisis emerge as subject of latest horror films",
+   "url": "https://www.koreatimes.co.kr/entertainment/20261203/koreas-housing-crisis-emerge-as-subject-of-latest-horror-films",
+   "published": "2026-12-02T15:10:00+00:00",
+   "summary": "Korea's housing crisis emerge as subject of latest horror films The Korea Times",
+   "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0U4Ul90amdsV093QnFVZ0pVWGhzYXFfUjBzQkhHcmR1YkJwRDc4VUpqcFRpSzI5NFExWmsteUFBVk84a3RrOHlGSnNSOVY5dS1wVmM4dmJmcDZ1UEVOYkNzLXlCUXZ3NkFqX0FfZ3d3LWQtVGtuNDV3MGtxa19HVDBGOHkxQms0MXpOWWRVNEdyRHFmZUZWS1QydE1ZR2lJOWFoZG1MZ0M2OVl1ZG14RjdodWLSAboBQVVfeXFMUHdhMzBFWWdCRHRpR2VwMHREcUQyN19GVEUwR0owaU1VUXhsOHptWWNvTVNaQlpxM1NKblBPRWh5VjZJckVjRENfRWxaVnpuZjMyTjNjSV9BZGpCQVBHaF94RVF3NzJXdGxGa3ZmVmRmblQzZFBzVDhSX0dHT3BDSE9yYVVNZkJGYVlhUnJuZHhxOFRhcEd0cXY3OHI2Nm5RdEZseDR0OXJidklGT0g4Sm9QeTJBOVVOejBn?oc=5"
   },
   {
    "source": "Korea Times",
@@ -1407,16 +1417,6 @@
    "published": "2026-12-01T13:06:03+00:00",
    "summary": "Kim Jong-un calls China ties North Korea's 'top foreign policy priority' The Korea Times",
    "gnews_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1pIcm1PUDNaRDBqLTBvalhmR2xnMzU5UUQ3NU9yNU41d2FscEJIQVpfOGZzTVYyUlFKVzJ3RWJWV3pRQ0hOcWNyanJPY0ViT0lWV3lxdXh1cE5NM0hDcG9rUTRwMjEtTWs4cWQyTVBtNVZuTjZDZDJqa3RJSktMVVFIcXVxSlJsNHoyUTFQWEU1X3psa2xzdkFrajNhTFBCOEN6dnZsc3JlTEhQRlh3cDRZdWRIelRuMnBYRXA5ZXN5TUNmb1FsdGhWbnNBZ9IB0wFBVV95cUxNbDl1VVd1UnFrOWRieFJZZ2h1M2JXeFpHRVgwZmw5SGtaQjhHMEVTdUZBWGVWM2NVaDN6c1NXWk05SlFNNVNjVXlteUl5WnVHLW9rMWJ4TzRXVF9uakdWQ3VuMzJaaUIweWRRUXZJeTBhMlRCTnA1TFVxRzhuT3pXai04T2hac0tIdUtyRklKcG41bU4xNTh0c3RmTzMwclVJNTRnLWlEZmZVeWV3eDVKRlVCTDYybjZ4MEZtWG43UmRuc3RCM0hUcUxtclBuRVZkdHdR?oc=5"
-  },
-  {
-   "source": "Korea Times",
-   "kind": "영자신문",
-   "lang": "en",
-   "title": "No hoodies or iPhones: 'Young 40' ban list sparks debate",
-   "url": "https://www.koreatimes.co.kr/southkorea/20261201/no-hoodies-or-iphones-young-40-ban-list-sparks-debate",
-   "published": "2026-11-30T15:40:00+00:00",
-   "summary": "No hoodies or iPhones: 'Young 40' ban list sparks debate The Korea Times",
-   "gnews_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWU0xUzg3c1BUYkszczJFUGM1X1B1TGpvSU54anppUmlHc2lLOEEzZkdONGNoTFE1dWxyMHFiclRlcHU2QkxiTUpCTzdISkpSTFhrQkd2ZENYdUdSRTVGem1FZ3dRWnNubUNvR2xXLUQ5NXNCa0EwSGJPY20zX0k1N3RpOWZpSU5XZEl5WGtqaVVtZElhOFNkTUhSR1lBdGJrR3pCbdIBqgFBVV95cUxNNDVYMTByMG5ZTFZGZUcybGl6dDZCWlVfSF92QW9iRDFWOFo2TFBzZXl2aWl6VEhGNXpwb252S1VTVEpQU1V3OTFOcWwtRWtoTHpHeWRXV0p0enRYMWhQeE1SRkVLdkpWZ0h4VWNKdDh2cGc3SFpSZm1EYUVrN00taWNZLXlnZ2tLQVdVVEJuMGpSZ1A4SDVILTJOQVBscGJlYnl3ZmNOcGVFdw?oc=5"
   },
   {
    "source": "Korea Times",
@@ -2108,20 +2108,18 @@
    "kind": "싱크탱크",
    "lang": "en",
    "title": "USTR’s Overcapacity Findings: What They Are and What They Mean",
-   "url": "https://www.csis.org/analysis/ustrs-overcapacity-findings-what-they-are-and-what-they-mean",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXpmS1QwS04yNFBOYXdrajNVRUpnUWtqWXlLTWZqeG9XZmdrekY3Y3lUREIybTQxcjc3UUI2VWdGbFhGM0g2NWc2YXRWLXpRSjN3dkNXUEt4LVQxSlZRV0pnMlN4ODFWVXlickx4alFnTGNYRmppOTVVcWVDc3VENHFSemoxYjFQWGxRUW56bXZFT2l2?oc=5",
    "published": "2026-12-02T21:03:10+00:00",
-   "summary": "USTR’s Overcapacity Findings: What They Are and What They Mean CSIS | Center for Strategic and International Studies",
-   "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdXpmS1QwS04yNFBOYXdrajNVRUpnUWtqWXlLTWZqeG9XZmdrekY3Y3lUREIybTQxcjc3UUI2VWdGbFhGM0g2NWc2YXRWLXpRSjN3dkNXUEt4LVQxSlZRV0pnMlN4ODFWVXlickx4alFnTGNYRmppOTVVcWVDc3VENHFSemoxYjFQWGxRUW56bXZFT2l2?oc=5"
+   "summary": "USTR’s Overcapacity Findings: What They Are and What They Mean CSIS | Center for Strategic and International Studies"
   },
   {
    "source": "CSIS",
    "kind": "싱크탱크",
    "lang": "en",
    "title": "Why Would an Adversary Steal OSINT?",
-   "url": "https://www.csis.org/analysis/why-would-adversary-steal-osint",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YZno0bGI5YkI3c2FGUXhsb2pSbFQ2ODRGcUVLT3k1c0docUpnV2pOMG5UTUlUU2cyYk1jX1ZoSEJzRy1zQk1wSXVtbnFON1ZiVFc4bW15YVI4M0luazFGeE9mWEdRaGRvMC15QWJB?oc=5",
    "published": "2026-12-02T20:23:10+00:00",
-   "summary": "Why Would an Adversary Steal OSINT? CSIS | Center for Strategic and International Studies",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YZno0bGI5YkI3c2FGUXhsb2pSbFQ2ODRGcUVLT3k1c0docUpnV2pOMG5UTUlUU2cyYk1jX1ZoSEJzRy1zQk1wSXVtbnFON1ZiVFc4bW15YVI4M0luazFGeE9mWEdRaGRvMC15QWJB?oc=5"
+   "summary": "Why Would an Adversary Steal OSINT? CSIS | Center for Strategic and International Studies"
   },
   {
    "source": "CSIS",
@@ -2148,10 +2146,9 @@
    "kind": "싱크탱크",
    "lang": "en",
    "title": "Yemen’s Trajectory and the Need for a New Strategy",
-   "url": "https://www.csis.org/analysis/yemens-trajectory-and-need-new-strategy",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5",
    "published": "2026-12-01T17:49:42+00:00",
-   "summary": "Yemen’s Trajectory and the Need for a New Strategy CSIS | Center for Strategic and International Studies",
-   "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5"
+   "summary": "Yemen’s Trajectory and the Need for a New Strategy CSIS | Center for Strategic and International Studies"
   },
   {
    "source": "CSIS",
@@ -2178,10 +2175,9 @@
    "kind": "싱크탱크",
    "lang": "en",
    "title": "Reauthorizing EXIM to Build Jobs in the United States and Africa",
-   "url": "https://www.csis.org/analysis/reauthorizing-exim-build-jobs-united-states-and-africa",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTlhmQi1qSEQ1cVp3Z0hfTTZJVWgxWUp5cmpENTN1cXdxbzhJSkJaREJfV1QzYWJmRlhqdzBFNGlJVW5FNmVQbVpaQm1DRnlHMHNNWXZsT2QtVkFLRjZTeWthbkRiUWlnMHN5and4Z280NmJzRzdZdVJvVHZZclZxOWRJRVNTcGZaQ2lnbg?oc=5",
    "published": "2026-11-30T18:30:40+00:00",
-   "summary": "Reauthorizing EXIM to Build Jobs in the United States and Africa CSIS | Center for Strategic and International Studies",
-   "gnews_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTlhmQi1qSEQ1cVp3Z0hfTTZJVWgxWUp5cmpENTN1cXdxbzhJSkJaREJfV1QzYWJmRlhqdzBFNGlJVW5FNmVQbVpaQm1DRnlHMHNNWXZsT2QtVkFLRjZTeWthbkRiUWlnMHN5and4Z280NmJzRzdZdVJvVHZZclZxOWRJRVNTcGZaQ2lnbg?oc=5"
+   "summary": "Reauthorizing EXIM to Build Jobs in the United States and Africa CSIS | Center for Strategic and International Studies"
   },
   {
    "source": "CSIS",
@@ -2207,11 +2203,21 @@
    "source": "중앙일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "李대통령 부부, 청와대 관저 입주…1672일만 ‘완전한 복귀’",
-   "url": "https://www.joongang.co.kr/article/25485000",
-   "published": "2026-12-06T08:01:31+00:00",
-   "summary": "李대통령 부부, 청와대 관저 입주…1672일만 ‘완전한 복귀’ 중앙일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JcVpmVEVmVlc0SlVVaEM2QkhSZzJyOGtCVmQ3RUo0RUNfRWFQdVVqaUpzd1BHYm5hZnNzRGRodXlKRndoZTBqcXFwdGYwdWtacmd4R2l3?oc=5"
+   "title": "패키지여행 중 갈등…얼굴 물어뜯고 머리 내리친 20대 실형",
+   "url": "https://www.joongang.co.kr/article/25485023",
+   "published": "2026-12-06T08:27:33+00:00",
+   "summary": "패키지여행 중 갈등…얼굴 물어뜯고 머리 내리친 20대 실형 중앙일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XYngxS0JNNFFHbGRwWFhmZzZQV2JoMFk4bDlGZ0wzWElDSnlGaUEtZDF4Vy1RUGZsLVlOQXJsNkswTjVyTlU1dlhWY3Q4X2FTR0NnWU9R?oc=5"
+  },
+  {
+   "source": "중앙일보",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "조종사, 애널리스트, 위성 알고리즘 연구까지...한준호 이력 논란 일파만파",
+   "url": "https://www.joongang.co.kr/article/25485021",
+   "published": "2026-12-06T08:10:54+00:00",
+   "summary": "조종사, 애널리스트, 위성 알고리즘 연구까지...한준호 이력 논란 일파만파 중앙일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kdjN0aUN0SXowWWwySVNLcTdFR0d6aDgtX1pNYVNfZTRkSW9CNTV4Vi10OG03dHNFakFaTGJNcVBFZ244MFdvNExQdDlXRWRDWHh5QWJB?oc=5"
   },
   {
    "source": "중앙일보",
@@ -2237,20 +2243,10 @@
    "source": "중앙일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "“귤 만한 얼음덩이가”...제주에 쏟아진 우박에 피해 잇따라",
-   "url": "https://www.joongang.co.kr/article/25485012",
-   "published": "2026-12-06T07:41:51+00:00",
-   "summary": "“귤 만한 얼음덩이가”...제주에 쏟아진 우박에 피해 잇따라 중앙일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QnVVREs4QnJxejhqcEJnblEtRF83b2RmQUllckVGR2RZN2lka19Ba1c1LUpoSUhGOW5HMGxVSGhxQ2tocUVLdHJNX0VWYU9KT1ByQjJB?oc=5"
-  },
-  {
-   "source": "중앙일보",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "마지막 순간까지 무대 지켰다…‘60여년 연기 외길’ 이호재 별세",
+   "title": "전날까지 연극 무대 지킨 배우 이호재 별세…60여년 연기 외길",
    "url": "https://www.joongang.co.kr/article/25484934",
    "published": "2026-12-05T23:28:23+00:00",
-   "summary": "마지막 순간까지 무대 지켰다…‘60여년 연기 외길’ 이호재 별세 중앙일보",
+   "summary": "전날까지 연극 무대 지킨 배우 이호재 별세…60여년 연기 외길 중앙일보",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tZXZDZzNydUVBMElZZlNCQmFfdE1tU19DaVYtbkdPWXpObFgxT2IzdGtlTEhMZkU4QkU4WUFVUXBHZEhxakNfcFJOZ2hIZDVGbHJXMVVR?oc=5"
   },
   {
@@ -2277,10 +2273,10 @@
    "source": "중앙일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "李 밑창 떨어진 등산화, 文 닳은 구두…낡은 신발에 숨은 정치학",
+   "title": "이 대통령 밑창 떨어진 등산화, 문 닳은 구두…낡은 신발에 숨은 정치학",
    "url": "https://www.joongang.co.kr/article/25484868",
    "published": "2026-12-04T23:00:00+00:00",
-   "summary": "李 밑창 떨어진 등산화, 文 닳은 구두…낡은 신발에 숨은 정치학 중앙일보",
+   "summary": "이 대통령 밑창 떨어진 등산화, 문 닳은 구두…낡은 신발에 숨은 정치학 중앙일보",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZFUySjVVcnZSQmpjdHphSzZONmFVWEllRWRMVTJyMHR2dTFvWU1uWm1WZU5CNDk4RXlra09HUlZnRkU2ckY4WnN6LTRPTS1IWGwxaXRB?oc=5"
   },
   {
@@ -2288,10 +2284,9 @@
    "kind": "국내 언론",
    "lang": "ko",
    "title": "李 사건 들여다 보는 조작기소 특검…공소취소 가능한 건?",
-   "url": "https://www.joongang.co.kr/article/25484861",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nbzdJaDFOS1JwTk5wMnJZakNMNTJJYU44UmFDbHB2d2llTTlKTUFXcnlDd0ZidlJXUXlkVnJBSWZ5X0tha2NLMTlqZE1UdFo4WGk3c0dB?oc=5",
    "published": "2026-12-04T22:00:01+00:00",
-   "summary": "李 사건 들여다 보는 조작기소 특검…공소취소 가능한 건? 중앙일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nbzdJaDFOS1JwTk5wMnJZakNMNTJJYU44UmFDbHB2d2llTTlKTUFXcnlDd0ZidlJXUXlkVnJBSWZ5X0tha2NLMTlqZE1UdFo4WGk3c0dB?oc=5"
+   "summary": "李 사건 들여다 보는 조작기소 특검…공소취소 가능한 건? 중앙일보"
   },
   {
    "source": "중앙일보",
@@ -2558,10 +2553,9 @@
    "kind": "국내 언론",
    "lang": "ko",
    "title": "독자와의 대화",
-   "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58928",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mVGlrUnFXSzd6blFxbVRtUkNPZGU0aHNrMElZOF9pT0dDbmY2bkdzWmJDVjNlQXBVTnJianppcUV2NUIxQmxtSi1VQ3BPYThuZjZMWFYzSTlQLXpudUp0UzBicFlIUnZGcnc?oc=5",
    "published": "2026-12-03T23:44:59+00:00",
-   "summary": "독자와의 대화 시사IN",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mVGlrUnFXSzd6blFxbVRtUkNPZGU0aHNrMElZOF9pT0dDbmY2bkdzWmJDVjNlQXBVTnJianppcUV2NUIxQmxtSi1VQ3BPYThuZjZMWFYzSTlQLXpudUp0UzBicFlIUnZGcnc?oc=5"
+   "summary": "독자와의 대화 시사IN"
   },
   {
    "source": "시사IN",
@@ -2627,16 +2621,6 @@
    "source": "시사IN",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "민주주의에서 극단주의가 싹 틀 때 [새로 나온 책]",
-   "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58905",
-   "published": "2026-12-01T21:36:04+00:00",
-   "summary": "민주주의에서 극단주의가 싹 틀 때 [새로 나온 책] 시사IN",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjQ1dZSjVUMEY3UEY1dTVJMDNQa1hZNXMzS21hcmZYbmpMZnZzNi00VTlfS0lDWGhDb2ppR2hDcUUxbkVoVXRNY0FMbW94U3lOcndjblFLc2k5aklsY3NIMXV0Z1ZuSGI2VUE?oc=5"
-  },
-  {
-   "source": "시사IN",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "김기영 전 재판관, “장기적으로 대법원장 제청권 없애야” [12·3 계엄 2년을 돌아보다]",
    "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58860",
    "published": "2026-12-01T08:00:00+00:00",
@@ -2662,6 +2646,16 @@
    "published": "2026-12-01T08:00:00+00:00",
    "summary": "지금도 이 정당은 내란과 작별하지 못하고 있다 [12·3 계엄 2년을 돌아보다] 시사IN",
    "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OT1MzM2VvdEFrNU1GTmhBZDJTLVdKVWduM245ZDBRV3NXZW5OS2xtelQ5U1p5YmJobnZ0c2pZQUZBamo5QUVoUkxFUThJeXBYdXdnWWhYV2oyUjdmVllmWENqWUVLVlpnTXc?oc=5"
+  },
+  {
+   "source": "시사IN",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "논란의 종합특검, 내란 단죄 서툴렀나? [12·3 계엄 2년을 돌아보다]",
+   "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58858",
+   "published": "2026-12-01T08:00:00+00:00",
+   "summary": "논란의 종합특검, 내란 단죄 서툴렀나? [12·3 계엄 2년을 돌아보다] 시사IN",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PV3M5djNtUnozWkpSLXY5M3hyeVg0dVNqckRfdk1kSUcwQmtIdGh2My15el9QaUhSZzRUOVpBOF9zaDZ4YmRBTVpLaVdkMWZKRXp3WVBEU2VVejViZ25PQTNsdkE0LWNuckE?oc=5"
   },
   {
    "source": "시사IN",
@@ -2712,6 +2706,16 @@
    "published": "2026-12-06T07:24:00+00:00",
    "summary": "대기업 절반 \"AI 확산에 청년·신입 채용 줄어들 것\" 한국일보",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzREZJSXIwM3gzTU5RSlNnclQ1d18zRWx5dUlYTG9Ud2RLbkozNGN6cHVxZjVqZEhsdENnRDVkZnA2bndBZk9MeFJ1N045aUV1NVVtOEhwZXRaM09xYUlQcm5kQ0hRUVZOWTlsVkV30gFzQVVfeXFMUFBUcnk3a0RQSkV4OV9qZDhKTmtIWWtJVWdTYXFJaHZ6US05RkRCcGc2aUd4YTJsMkZBYUFRTDFJLTJINEFhSGtsejktYjJPSXJ3TjFXN05mYzBaS3VRUmg3cER4bTBJZ0FIY1JQX1k5NFpQaw?oc=5"
+  },
+  {
+   "source": "한국일보",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "'1300만 뷰' 이삭토스트 화제의 알바생, 500만 원 포상금 받았다",
+   "url": "https://www.hankookilbo.com/news/article/A2026120609430005838",
+   "published": "2026-12-06T01:07:00+00:00",
+   "summary": "'1300만 뷰' 이삭토스트 화제의 알바생, 500만 원 포상금 받았다 한국일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GMk13U0FpVS1zUDhfS3BTSmN3azAySlZOd1cyQXdvQUZ4di1NU0NRbk9OUGgtT240MjVQUk9TczdwczlOZ1BVUGdqVUs1ajJTMVZmQzY0TFdNRGxLUlNOVWhmcE85WWhSSDVYZDZn0gFzQVVfeXFMTmVSc1ZjRXFSYkFGS1REczNEbklaS0JRV0VDMERBNmZwNFUwOWRZOGY1UUs1ajlxb3MyR2Z5UWR6NWlvVGlfb2tEdmJjdDZ1N1dkZW9KZVdxZGRXVmQyWUpaSUtYZnFtWHREUm1RWTFPOUhsUQ?oc=5"
   },
   {
    "source": "한국일보",
@@ -2917,16 +2921,6 @@
    "source": "한국일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "사과 대신 '징계 불복' 택한 최민희... 최저치 찍은 민주당 지지율",
-   "url": "https://www.hankookilbo.com/news/article/A2026113014480003287",
-   "published": "2026-11-30T19:30:00+00:00",
-   "summary": "사과 대신 '징계 불복' 택한 최민희... 최저치 찍은 민주당 지지율 한국일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVcjlOT003bGVTVFpZR1JVMmZFcFVncmNsLWhublhLMkNXMEUtbzluZDBYU2s4a3dmdGE3ZUxMQzVxb1hFT1J6WGxhUnpSY3IxdGlwZ3k2b2c5MG81MDVUV2VySGJ3cEdIdC0zZG9n0gFzQVVfeXFMUDI3a3Q0TlExNy1JMjk2ZXNOelN1bEQ3OTJRUElZNklVeUJXYU52NC1vSUhBWG5WcXd1QTRaUy15Uk5lNWt0T3FKMWlseXVmX3ZZVlpqTkVmT0lJZ0xnTGxzVjZ0WkRkelhYd0ZKNGlVRUlaZw?oc=5"
-  },
-  {
-   "source": "한국일보",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "10월 생산·소비·투자 2개월 만 '트리플 감소'",
    "url": "https://www.hankookilbo.com/news/article/A2026113007480000835",
    "published": "2026-11-29T23:00:00+00:00",
@@ -2977,11 +2971,11 @@
    "source": "문화일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "갱단 조직원 징역 95년 선고한 나라?",
-   "url": "https://www.munhwa.com/article/11636529",
-   "published": "2026-12-05T22:54:08+00:00",
-   "summary": "갱단 조직원 징역 95년 선고한 나라? 문화일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iUVBBLVB4U2JQUXl1Y1NBNkN5TWx6WWFlT0lSZFpweDVrdzlUSXBtdmNaN1YwdXYxT2dNQUtTWVM2WG54Nk4zanNtcVB2djBX?oc=5"
+   "title": "[속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파”",
+   "url": "https://www.munhwa.com/article/11636507",
+   "published": "2026-12-05T12:03:51+00:00",
+   "summary": "[속보]이준석 “지금 싱가포르 와있는데, 한준호 ‘더러운 인종’ 발언 일파만파” 문화일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOEhIRWNadWVPaktVRU5hMTZ4ZVhjcWlzSEpPZnMxZEZuam1fRlJOUlVCOExiSWp4X201bFlJWWZHRVZmOW1maVNHWHJLelZH?oc=5"
   },
   {
    "source": "문화일보",
@@ -2992,16 +2986,6 @@
    "published": "2026-12-05T10:01:56+00:00",
    "summary": "李 “尹정부, 태권도 공동등재 활동 안해”...국힘 “또 前정부 책임론” 문화일보",
    "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDczdmQzJUMU8zeGF0SWhHZVdTNTFUaDJLU0hZWVRWbm16UkhFejdNZHBLbzlXTFNHVTB4NHFCdXdLNFhpcEtIQjZCQmJLQ3Fh?oc=5"
-  },
-  {
-   "source": "문화일보",
-   "kind": "국내 언론",
-   "lang": "ko",
-   "title": "뉴욕 지하철 ‘10대 집단폭행’...동양인 남성 숨져",
-   "url": "https://www.munhwa.com/article/11636496",
-   "published": "2026-12-05T08:52:00+00:00",
-   "summary": "뉴욕 지하철 ‘10대 집단폭행’...동양인 남성 숨져 문화일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40UHJWY0xDMkhBQ01rNjZRc1RHVmlaaHFQYU9XWXpuRWcxWVZuaXhydnBfMXlidjdRZnZ0enlWbmFrX0FlM0ZzUDZjT0VQTnF3?oc=5"
   },
   {
    "source": "문화일보",
@@ -3027,16 +3011,6 @@
    "source": "문화일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "“퀵 배달이요”…문 열자 모르는 여성 폭행한 30대",
-   "url": "https://www.munhwa.com/article/11636423",
-   "published": "2026-12-04T15:22:36+00:00",
-   "summary": "“퀵 배달이요”…문 열자 모르는 여성 폭행한 30대 문화일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PSXpNSENjbmlGOXRIUXpCZU9mYzNNMjM4Nkg1dEZhbDFRWUxTZzYyZnpuRVFzWmJVUHpxZTJOaTJtTzM0Vm84U2wxM2d5b0xB?oc=5"
-  },
-  {
-   "source": "문화일보",
-   "kind": "국내 언론",
-   "lang": "ko",
    "title": "골목서 처음보는 80대 폭행한 20대男…“취해서 기억 안나”",
    "url": "https://www.munhwa.com/article/11636414",
    "published": "2026-12-04T12:01:03+00:00",
@@ -3052,6 +3026,16 @@
    "published": "2026-12-04T04:50:57+00:00",
    "summary": "한동훈 “허언증인 사람이…” 한준호 측, 멘사 공문 공개 문화일보",
    "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45WGdHQ0h5SGNkaEdSSWtLNENjOHE5NjhyUEJad3U5TlJ0STM5N1h1WHVLbi12RWkwZVVPSzYxU2tQYlktbHZhaHk1cHVuTlBn?oc=5"
+  },
+  {
+   "source": "문화일보",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "“싱가포르, 더러운 인종 모여”… 한준호 ‘과거 발언’ 파장",
+   "url": "https://www.munhwa.com/article/11636378",
+   "published": "2026-12-04T03:16:00+00:00",
+   "summary": "“싱가포르, 더러운 인종 모여”… 한준호 ‘과거 발언’ 파장 문화일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fUEM0VkMxdGhTT0pQX2s0Q2ZTY3FyR1ZMYk5sVlI0RWxLMDZtbl9LLUxhV0tCdnpVczlpalhzUnI5QjhkYVVYSGx2SXUtX0JR?oc=5"
   },
   {
    "source": "문화일보",
@@ -3077,11 +3061,21 @@
    "source": "문화일보",
    "kind": "국내 언론",
    "lang": "ko",
-   "title": "구로디지털단지서 거리구직 나선 20대女개발자 화제",
-   "url": "https://www.munhwa.com/article/11636106",
-   "published": "2026-12-03T08:39:45+00:00",
-   "summary": "구로디지털단지서 거리구직 나선 20대女개발자 화제 문화일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmeUQxRHExcGlnVWwzeWs3TDhHUGluT1VMODdmdGU1b1FGSGZEUnhsNVVGaUJFUndOVW1hTXd0MzRGSndEaWpZaXF6VXdlVU9z?oc=5"
+   "title": "[속보]“내일 총선?” 국힘 47.3%·민주 31.1%-코리아정보리서치",
+   "url": "https://www.munhwa.com/article/11636116",
+   "published": "2026-12-03T10:51:35+00:00",
+   "summary": "[속보]“내일 총선?” 국힘 47.3%·민주 31.1%-코리아정보리서치 문화일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YY09BRjZvUWRKRlZrMEdZZFlQcmxVQVFHODJtSTNDNDNQSUdDTk1LbkFqa2RvRFRGU2hmSTFGU3RWTGtoYVdoREFfRzMzelZa?oc=5"
+  },
+  {
+   "source": "문화일보",
+   "kind": "국내 언론",
+   "lang": "ko",
+   "title": "“렘브란트 등 거장 작품 복원, 한지라 가능”",
+   "url": "https://www.munhwa.com/article/11635982",
+   "published": "2026-12-03T04:01:00+00:00",
+   "summary": "“렘브란트 등 거장 작품 복원, 한지라 가능” 문화일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PbVptdS13NDlvTGNlZTdncWFUVGM3by1xVnlqRW1odlJ2LWtCbUx6U0l2SVcyakJGdnN4eWd6MDM2ZFIzeGRsdXl2eWdYWHRr?oc=5"
   },
   {
    "source": "문화일보",
@@ -3208,16 +3202,6 @@
    "kind": "교육 매체",
    "lang": "ko",
    "title": "지면신문보기",
-   "url": "http://www.hangyo.com/news/pdf.html?s=&s_year=1961&s_month=1&e_year=2026&e_month=1&page=77",
-   "published": "2026-12-06T03:21:46+00:00",
-   "summary": "지면신문보기 한국교육신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjdDMkxrdDctcDg1QV84ZW9xS1F6RE80Y0RKaERZcmNLRW53NTJqVzZPQ3hZTy03S0pWT216M21xcjFRd1VMTlBEaHBlUlNLN3hjaEFjM2hfOG0zNUpjOEpybEFISjBxbE9ZYXdrMWVnb1dDcTdWZjRmbUpzMDEwQlNoaHFZcDRMQVZfckU5X05ad3FZ?oc=5"
-  },
-  {
-   "source": "한국교육신문",
-   "kind": "교육 매체",
-   "lang": "ko",
-   "title": "지면신문보기",
    "url": "http://www.hangyo.com/news/pdf.html?s=&s_year=1961&s_month=1&e_year=2025&e_month=7&page=1370",
    "published": "2026-12-06T03:21:22+00:00",
    "summary": "지면신문보기 한국교육신문",
@@ -3238,10 +3222,30 @@
    "kind": "교육 매체",
    "lang": "ko",
    "title": "지면신문보기",
-   "url": "http://www.hangyo.com/news/pdf.html?s=&s_year=1961&s_month=1&e_year=2024&e_month=1&page=1285",
-   "published": "2026-12-06T02:31:57+00:00",
+   "url": "http://www.hangyo.com/news/pdf.html?s=&s_year=1961&s_month=1&e_year=2021&e_month=5&page=964",
+   "published": "2026-12-06T02:57:08+00:00",
    "summary": "지면신문보기 한국교육신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZWtaV0Q0ZWF4Tmd1bElBUjlnY25FclBJdVBRQWRUODRYekFGaTl0SlV5dDBZaGtVdUNnTG92c2ZSdDFxUjJ6NWdFYmZiUVItazdVRmlKZlkyb3VTY3l4MnVtRFpwTEIzemhEdl9PMmRNTGJzUEFlWWpnd0RHZ2U1dVNyMVo5aDVMejV6OHFFN2ZpWXdmeW53?oc=5"
+   "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTlozS3JZdXNJOEt5ai1GdjNfRnBuYzdWRjZyOHBLTUNqWVdiT3VWb0hmci1lWUVOMDJ5NlIxX2o1TWlJMng4NVVIUzNMN1Nla1JaeWgyUUw0UVFfZG1oS1lIRUFEMlJmZDBpYWZBOGF0S1hzQmFLaTBXRU9oMV9tSXdrdDR3Q0tmRkpUUXpUYUpiYjRna3c?oc=5"
+  },
+  {
+   "source": "한국교육신문",
+   "kind": "교육 매체",
+   "lang": "ko",
+   "title": "한국교육신문",
+   "url": "http://www.hangyo.com/news/section_month.html?year=1282&month=2",
+   "published": "2026-12-06T02:18:01+00:00",
+   "summary": "한국교육신문 한국교육신문",
+   "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLSHlwdGJCUUx0c0JOeTltUk92SEJoRWxTd1ZoZmo2SXNSdlBEc2g4cDBpd2tfMUVjTWZlUnlNUHVOdnBTOFVTT3RKeDZTV3puMWF6X3hLc1lwTDl6c2ZOT0pXb3BGYlpRckJFMEpkRTY?oc=5"
+  },
+  {
+   "source": "한국교육신문",
+   "kind": "교육 매체",
+   "lang": "ko",
+   "title": "한국교육신문",
+   "url": "http://www.hangyo.com/news/section_month.html?year=10709&month=1",
+   "published": "2026-12-05T23:15:57+00:00",
+   "summary": "한국교육신문 한국교육신문",
+   "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTZ0ZUNzFrRkRlcm0zYjkxTGJ3dng4R3NhdEl2MTdmaU9wZlFyNzNISFdWSmlpbFRGdWNZbHNXV2h4bEd5eG1oTFhheFFSZm5QT3ozbVI4c012dlV4UFA5NXhIV3ZfbjRTV0wzUVZZX2cxUQ?oc=5"
   },
   {
    "source": "한국교육신문",
@@ -3262,16 +3266,6 @@
    "published": "2026-12-05T20:09:04+00:00",
    "summary": "한국교육신문 한국교육신문",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QRWZRb2hHSzRCb3NMU0J5U2VtSTgweGxQOXpqVGswd3ZfR0xEZ3cxZ2c3eXpabS00Mlg1bmF6NlJ1TC1MdTIzZ196REFyQ01BVllBTDBEbXRWWnhjNG8wb01hWE5ET2hxYjdOTGNhTQ?oc=5"
-  },
-  {
-   "source": "한국교육신문",
-   "kind": "교육 매체",
-   "lang": "ko",
-   "title": "지면신문보기",
-   "url": "http://www.hangyo.com/news/pdf.html?s=&s_year=1961&s_month=1&e_year=2021&e_month=7&page=984",
-   "published": "2026-12-05T19:55:03+00:00",
-   "summary": "지면신문보기 한국교육신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXdnN2RCSTdNSGswby1KUXRiZ1QyNU5xRnNlX3pkbFpzLTl3dGhKOVd5YUVYWWxyTDFOc1EzTkJ4dW9NYmpyc2xZRjA0alRKSzFyRjNRamh6TW9LdFhPSVh3SFU1RFFyMUlkT3R0bXJLemdkN21fcU9xcDUxdkFBTWNWN0lOME9YRnJDaEFtZHRFZGhaeFE?oc=5"
   },
   {
    "source": "한국교육신문",
@@ -3918,10 +3912,10 @@
    "kind": "의약·보건 매체",
    "lang": "ko",
    "title": "가천대 길병원, 감염관리 시설 평가 우수기관 선정…질병관리청장 표창",
-   "url": "https://www.medigatenews.com/news/791608331",
+   "url": "https://medigatenews.com/news/791608331",
    "published": "2026-12-05T23:34:00+00:00",
    "summary": "가천대 길병원, 감염관리 시설 평가 우수기관 선정…질병관리청장 표창 MEDI:GATE NEWS",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UVWRJd2FEMDc0cUpNN0tCZEJOZ1hZd3BoS1o2Sk13VHg0S0x2YXh6Vm8ySjhOZVItcTRHdXZxdDlOSXV2WGxqcUg4eWU1Y3RadXF1RXJn?oc=5"
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKSXl3Nl91TW5zRDRicnVxa2FCYWY1Ymphc253TTc0Sy1yaTB0M0kzMjMycXhobDFON0NlQnp6QWVhTlByQ1Y3RWhBYUUtNE9r?oc=5"
   },
   {
    "source": "메디게이트뉴스",
@@ -3969,7 +3963,7 @@
    "lang": "ko",
    "title": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소",
    "url": "https://www.medigatenews.com/news/866731859",
-   "published": "2026-12-04T10:20:00+00:00",
+   "published": "2026-12-04T13:34:57+00:00",
    "summary": "빅5 전공의 모집 성적표…가톨릭 지원율 1위, 삼성서울 미달과 최소 MEDI:GATE NEWS",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zaGVsZXlqQU1RazU3U2JQQTRrWnRuUU5zWGp5M19LcElBM3FCT3RCRVJZRVZ4emNUUmxPTTRjdVV1a2UwRGRtYVhLQnZCdWtZZ0k2NTVn?oc=5"
   },
@@ -4007,6 +4001,16 @@
    "source": "메디게이트뉴스",
    "kind": "의약·보건 매체",
    "lang": "ko",
+   "title": "분당서울대병원, 바터팽대부 종양 내시경 판독 AI 보조 연구 발표",
+   "url": "https://m.medigatenews.com/news/1372007123",
+   "published": "2026-12-03T13:19:00+00:00",
+   "summary": "분당서울대병원, 바터팽대부 종양 내시경 판독 AI 보조 연구 발표 MEDI:GATE NEWS",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94aUlDbklTOGlPVXlkSWZVYVo0aVBZOWoxdFJhWms4SGwtSUM0UkhxTmg0aDU1TUNVT2ItNlFna1hEYXBZR3M2ZkxMTTBsc1BaQ0RCWQ?oc=5"
+  },
+  {
+   "source": "메디게이트뉴스",
+   "kind": "의약·보건 매체",
+   "lang": "ko",
    "title": "아주대학교요양병원, 12월 4일 치과 진료 개시",
    "url": "https://www.medigatenews.com/news/3645487100",
    "published": "2026-12-03T12:34:01+00:00",
@@ -4022,16 +4026,6 @@
    "published": "2026-12-03T12:14:20+00:00",
    "summary": "순천향대 부천병원, 주한 카자흐스탄 대사관 협력병원 지정 MEDI:GATE NEWS",
    "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02LUF3Vk5STzV5YlppMmpzTE9IZlgyaGw0dlJrTjJCSmJTaldTT3pwbUg0VGoxSElsNFEyTW1ycUtOQ2FFQWZxbDJvX3BBTkFqMjJuaVdEbw?oc=5"
-  },
-  {
-   "source": "메디게이트뉴스",
-   "kind": "의약·보건 매체",
-   "lang": "ko",
-   "title": "미국임상종양학회, ‘ASCO 브레이크스루 2027’ 초록 모집 개시",
-   "url": "https://www.medigatenews.com/news/1695725933",
-   "published": "2026-12-03T12:14:10+00:00",
-   "summary": "미국임상종양학회, ‘ASCO 브레이크스루 2027’ 초록 모집 개시 MEDI:GATE NEWS",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92ckJwOTJHMGh2YndOckEtRF9JNUtUYThIajhpZHBUalVfRjdmbGRSemxpNkZZUS1JcVU4VjJEcVpzbmVGaGFibzQxb2xyZWkwYzBDYklvUQ?oc=5"
   },
   {
    "source": "메디게이트뉴스",
@@ -4078,10 +4072,10 @@
    "kind": "의약·보건 매체",
    "lang": "ko",
    "title": "이대서울병원 정은진 교수, SICOM 2026 최우수 구연상 수상",
-   "url": "https://www.medigatenews.com/news/2598907670",
+   "url": "https://m.medigatenews.com/news/2598907670",
    "published": "2026-12-01T23:24:00+00:00",
    "summary": "이대서울병원 정은진 교수, SICOM 2026 최우수 구연상 수상 MEDI:GATE NEWS",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yR0JRSkhNdTRXdUVJQ2RfRlY1TGFTSmgyaGpLQm4xN0JJV1lmLVc5ZElLU0VNTVpVZ1RVdG9nT1JkRm1oV25CNVlxaGpianB2MmZfWWp6WQ?oc=5"
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42QzZXVVgyWTZzR0F6bjhRR3dXSjBXRW9XYTBBNm5fcUpaVWJ0TDlUN0UySjBteXpDWDBKOU5sOUdnWklXTVdiT1p3SWFsVERXTUdYWQ?oc=5"
   },
   {
    "source": "메디게이트뉴스",
@@ -4127,11 +4121,11 @@
    "source": "메디게이트뉴스",
    "kind": "의약·보건 매체",
    "lang": "ko",
-   "title": "딥노이드, 의료영상 분할 AI 'DReAM-SAM' 개발",
-   "url": "https://www.medigatenews.com/news/3550256237",
-   "published": "2026-11-30T18:29:00+00:00",
-   "summary": "딥노이드, 의료영상 분할 AI 'DReAM-SAM' 개발 MEDI:GATE NEWS",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44bG5nZEFrNWVySENQVzBWd3lHNnV5X2lfTnU4bk1nSkJPN1FZSUJqdFRTZHJLWnlheWJGcEdYUG1KTHg2SXVCd0tfNGl0NF9icERnRHVpaw?oc=5"
+   "title": "고영테크놀러지, 미국뇌전증학회 참가…뇌수술 로봇 '지니언트 크래니얼' 선보여",
+   "url": "https://m.medigatenews.com/news/2325489416",
+   "published": "2026-11-30T18:27:00+00:00",
+   "summary": "고영테크놀러지, 미국뇌전증학회 참가…뇌수술 로봇 '지니언트 크래니얼' 선보여 MEDI:GATE NEWS",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qcEtvWm9Kc0ZCRXJlcC0tUkdKVmxrTVVrNG9qRUFDdG9iOVVvREZXN0NrczdJcS1YM1g0aUJCQTRyNHpOQ0szUUVEdG9JbUZaUlVzbw?oc=5"
   },
   {
    "source": "메디게이트뉴스",
@@ -4152,6 +4146,16 @@
    "published": "2026-11-29T20:42:00+00:00",
    "summary": "\"의사가 검진서 폐암 의심 소견 못 찾아\"…법원, 3억5000만원 배상 판결 MEDI:GATE NEWS",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xRTRzdW9ucllzQVFMWXBXX3RTZEJVclNKUVgyUlJMQUxueVloVzFCTURVQTNCQ3JCaGtIVFVUSEMyQmZaRW9CdWtOcFhyMUMyYjkwbA?oc=5"
+  },
+  {
+   "source": "약사공론",
+   "kind": "의약·보건 매체",
+   "lang": "ko",
+   "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788",
+   "published": "2026-12-06T09:45:00+00:00",
+   "summary": "AI시대 변화하는 약국…약사의 새로운 역할 모색 약사공론",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXb05HMVRyN3U4N0ljdm1Bc0dlQTJueVpfM2hjVkNDemVOQjlvTXVhelQwTk1SS01PYjhrUmhtZUlFMHA0Y1U5bDRYbHhiWDd2bUxMMGRwbGNtQjJrVzVmeWVHbW5QLVNqd2VlTw?oc=5"
   },
   {
    "source": "약사공론",
@@ -4192,16 +4196,6 @@
    "published": "2026-12-04T20:50:00+00:00",
    "summary": "[약국에서 바로 쓰는 AI] 관광객이 찾는 'K-뷰티 약국 제품' AI로 예습하기 약사공론",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zakVlbWQtMUJCTEFZcGNmdWtqLS1CMEJGSzNRcGV0OXZvRm9vX0hqUkhuYzR1NWwxRlJBYjdKLXk4dV8yUFFtM3p5ZVRqZngyZnloSllLYmtvV0ZUSlY3b0FBaXF4ajVBdlJWaA?oc=5"
-  },
-  {
-   "source": "약사공론",
-   "kind": "의약·보건 매체",
-   "lang": "ko",
-   "title": "J&J, 방광 내 투여 '발베사' 3상서 항암화학요법 대비 우위 입증",
-   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550733",
-   "published": "2026-12-04T20:49:00+00:00",
-   "summary": "J&J, 방광 내 투여 '발베사' 3상서 항암화학요법 대비 우위 입증 약사공론",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QQ05uTGFQYy1Bd0xGX1psYXM2enI5eDVxSEZYTWVvbmdDZ2dVLXJKZG5SRWVGWUJnX0NLQ3V3c3VpT182QW1VNUJjS2pxVFJGa25Qak8zQURNejZtUC1RNlFrQU4wdXlIZUNSRQ?oc=5"
   },
   {
    "source": "약사공론",
@@ -4377,16 +4371,6 @@
    "source": "약사공론",
    "kind": "의약·보건 매체",
    "lang": "ko",
-   "title": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\"",
-   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550248",
-   "published": "2026-11-29T20:50:00+00:00",
-   "summary": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\" 약사공론",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adVlqaFdiaE16TmtpTXI4NXhta19WOExRdkRTempYQlMwdEZMOWhLcnBnVHlqUjU0WGU2MEloRzR6NGNKYVhMSld5czRyMFk5U0h6VkxRenVyU2hLbXpvWGVkMDExSXNEQVIxSQ?oc=5"
-  },
-  {
-   "source": "약사공론",
-   "kind": "의약·보건 매체",
-   "lang": "ko",
    "title": "최경숙 병원약사회장 당선인 \"할 일이 많아 가슴 뛴다\"",
    "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550200",
    "published": "2026-11-29T20:50:00+00:00",
@@ -4402,6 +4386,26 @@
    "published": "2026-11-29T20:50:00+00:00",
    "summary": "[영상] AX 시대, 의료의 미래와 기회를 조망하다 약사공론",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UdnJROG01RzNLR2l3bGYyWWh5WlZOalZ2Q2l5VzViSGpHX0RNa2dmQkVKRjU2bE56WUxIMEhTRVlqRU44bnBnbWNjVDR6bEdJejVMUmFLa1ZtalcyYlZCRDU5cmtfWnRzSjRvTA?oc=5"
+  },
+  {
+   "source": "약사공론",
+   "kind": "의약·보건 매체",
+   "lang": "ko",
+   "title": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\"",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550248",
+   "published": "2026-11-29T20:50:00+00:00",
+   "summary": "대마도 '마운자로 원정 처방' 논란…일본 정부 \"장기 처방 부적절\" 약사공론",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1adVlqaFdiaE16TmtpTXI4NXhta19WOExRdkRTempYQlMwdEZMOWhLcnBnVHlqUjU0WGU2MEloRzR6NGNKYVhMSld5czRyMFk5U0h6VkxRenVyU2hLbXpvWGVkMDExSXNEQVIxSQ?oc=5"
+  },
+  {
+   "source": "전자신문",
+   "kind": "공학·IT 매체",
+   "lang": "ko",
+   "title": "[영풍·MBK-고려아연 경영권분쟁 새국면]주총 직전 지분 샀다…영풍·MBK, 이사회 정상화 '반격'",
+   "url": "https://www.etnews.com/20261204000235",
+   "published": "2026-12-06T08:00:00+00:00",
+   "summary": "[영풍·MBK-고려아연 경영권분쟁 새국면]주총 직전 지분 샀다…영풍·MBK, 이사회 정상화 '반격' 전자신문",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ObG1HNnFSalpPbmtiVHdtSWZKQXBYcGFuTURhNjZFWEpPQ3pEOFdMeHRFRzkzNkRhLVFMRS1uMFVyZ1Y2OUxsQ2dmYjB6Zw?oc=5"
   },
   {
    "source": "전자신문",
@@ -4432,16 +4436,6 @@
    "published": "2026-12-06T02:25:06+00:00",
    "summary": "현대그린푸드, 한식부터 멕시코 요리까지…간편식 최대 15% 할인 전자신문",
    "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5yRFZzQkIwWEJRbGhjYlNwTEFUUDFUczNwRl9pbTZvNWQyV3FLa2dWcGxNY0p3RzlqNE0zTEJkUTFIYVNaVkFXNElaeVhKZw?oc=5"
-  },
-  {
-   "source": "전자신문",
-   "kind": "공학·IT 매체",
-   "lang": "ko",
-   "title": "KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 '10% 미만'",
-   "url": "https://www.etnews.com/20261206000016",
-   "published": "2026-12-06T01:07:26+00:00",
-   "summary": "KAIST, AI 속이는 보안 지문 구현...AI 복제 정확도 '10% 미만' 전자신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1NjF1Ykh4aFpfN0cwaGF0M0s5RElRekN3YldNOXEzaVp1YlpLZGhYbUllV1NoSU1LZWNBZkZ5c1lzMFVSRDc3bE1mT2tPQQ?oc=5"
   },
   {
    "source": "전자신문",
@@ -4657,6 +4651,16 @@
    "source": "ZDNet Korea",
    "kind": "공학·IT 매체",
    "lang": "ko",
+   "title": "ADFW, 운용 자산 71조 달러 이상을 대표하는 글로벌 금융 리더들과 함께 역대 최대 규모 일정 공개",
+   "url": "https://zdnet.co.kr/view/?no=20261206181003",
+   "published": "2026-12-06T09:10:03+00:00",
+   "summary": "ADFW, 운용 자산 71조 달러 이상을 대표하는 글로벌 금융 리더들과 함께 역대 최대 규모 일정 공개 지디넷코리아",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84a0xXUmNlc1dDZ3RpUDFLUHBsRno3Mkx6MHo4NEFXYUM3aExjQ3B2RHF0bEx1WUdOT0g0cWVPSkU4ZHdoTGQ5RzMxY0NaTUt3SEtDdll3?oc=5"
+  },
+  {
+   "source": "ZDNet Korea",
+   "kind": "공학·IT 매체",
+   "lang": "ko",
    "title": "지희정 그룹장 \"AI가 미디어아트 제작 생산성 10배↑\"",
    "url": "https://zdnet.co.kr/view/?no=20261206142942",
    "published": "2026-12-06T05:29:42+00:00",
@@ -4677,21 +4681,11 @@
    "source": "ZDNet Korea",
    "kind": "공학·IT 매체",
    "lang": "ko",
-   "title": "넥슨 '파레이돌리아', 목소리로 교감하는 이세계…캐릭터와 함께 사는 재미",
-   "url": "https://zdnet.co.kr/view/?no=20261205001045",
-   "published": "2026-12-06T01:11:44+00:00",
-   "summary": "넥슨 '파레이돌리아', 목소리로 교감하는 이세계…캐릭터와 함께 사는 재미 지디넷코리아",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQaDhxaUw3NVNSQ0ExME8zaW9hRXJxcnEyUndQOVZjcExDUHk5djdES3V0dXlZNVg0OFk0bWQxSHdsOWpyNWdnRTZNeXd2NS1NVkFsU2R3?oc=5"
-  },
-  {
-   "source": "ZDNet Korea",
-   "kind": "공학·IT 매체",
-   "lang": "ko",
-   "title": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려",
-   "url": "https://zdnet.co.kr/view/?no=20261206084636",
-   "published": "2026-12-06T00:42:58+00:00",
-   "summary": "호주 최대 슈퍼마켓 울워스 해킹…1400만명 고객 정보 유출 우려 지디넷코리아",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KOEtweUpqa2FuVGp6NnAtempaY0s4UEljVGxyZ01HMVJPY0lObDVUYkVBbVNvc21zMjU2c0ZtMnIxYUN0LXFoeDBMQ0ZRRW94blRPQlR3?oc=5"
+   "title": "대만서 10만석 매진된 'AAA'...디즈니+로 글로벌 생중계",
+   "url": "https://zdnet.co.kr/view/?no=20261206105116",
+   "published": "2026-12-06T01:51:16+00:00",
+   "summary": "대만서 10만석 매진된 'AAA'...디즈니+로 글로벌 생중계 지디넷코리아",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jXzZibEFtckNSOHBxR1JNbWRnZDFBV3RUUUJIZzdKOUI2cHdqS29oMVhTblgta3JiSDd6RkhfLU9oRng1YmRGWEs5R3I5TElUb3RsM0R3?oc=5"
   },
   {
    "source": "ZDNet Korea",
@@ -5027,16 +5021,6 @@
    "source": "씨네21",
    "kind": "문화·예술 매체",
    "lang": "ko",
-   "title": "[리뷰] 우하하! 어린 시절 한번은 꿈꿨던 그 맛난 여름방학,",
-   "url": "https://cine21.com/news/view/?mag_id=111378",
-   "published": "2026-12-02T07:05:00+00:00",
-   "summary": "[리뷰] 우하하! 어린 시절 한번은 꿈꿨던 그 맛난 여름방학, 씨네21",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5COUw3VGp2dG4xNVlPTlBDUU5oRUlXSUZFWDRqaGtNakFFN3A3Z1ZjYTRYU293MFNWWkF1THMyVFgzY1BUdTVsSlpSV0VGWDJGZHFWcTh3?oc=5"
-  },
-  {
-   "source": "씨네21",
-   "kind": "문화·예술 매체",
-   "lang": "ko",
    "title": "[리뷰] 두 남자 사이에서 시작해 나 자신을 찾는 여정으로,",
    "url": "https://cine21.com/news/view/?mag_id=111379",
    "published": "2026-12-02T07:05:00+00:00",
@@ -5048,9 +5032,20 @@
    "kind": "문화·예술 매체",
    "lang": "ko",
    "title": "[리뷰] 타인의 삶을 탐하는 허구의 자기증식,",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpSlhIcmZUSXNCeVhLVXYxNUl5eDVfUHVIeThvOGNNblo4YktUN3M1Z2NkSGxNVWxMRzVIbFhGYnVWeHV5NFN5Y0RzYmFLYk5rTW5JVW1n?oc=5",
+   "url": "https://cine21.com/news/view/?mag_id=111381",
    "published": "2026-12-02T07:05:00+00:00",
-   "summary": "[리뷰] 타인의 삶을 탐하는 허구의 자기증식, 씨네21"
+   "summary": "[리뷰] 타인의 삶을 탐하는 허구의 자기증식, 씨네21",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpSlhIcmZUSXNCeVhLVXYxNUl5eDVfUHVIeThvOGNNblo4YktUN3M1Z2NkSGxNVWxMRzVIbFhGYnVWeHV5NFN5Y0RzYmFLYk5rTW5JVW1n?oc=5"
+  },
+  {
+   "source": "씨네21",
+   "kind": "문화·예술 매체",
+   "lang": "ko",
+   "title": "[리뷰] 대사를 통해 넘치는 눈물의 고백들,",
+   "url": "https://cine21.com/news/view/?mag_id=111383",
+   "published": "2026-12-02T07:05:00+00:00",
+   "summary": "[리뷰] 대사를 통해 넘치는 눈물의 고백들, 씨네21",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Gb0hKQVNjOUhvVFVNdlNhckxVQ2tUVENCQk5nYi00d2k4ODJUbTIxWUg5VWtkcGhIZXBDLURfU3FOdWVwLWVjLTZyNkNMTHNWVUQ2ek1n?oc=5"
   },
   {
    "source": "씨네21",
@@ -5117,18 +5112,20 @@
    "kind": "문화·예술 매체",
    "lang": "ko",
    "title": "[ADVERTORIAL] 얼굴이라는 풍경을 찍다, 김지용 촬영감독이 DJI 오즈모 포켓 4P 한대로 완성한 단편영화",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKYkE2emc1TC1uSVMxV1BFVHZnX2V3bE01Wm9vS3ZfeHRIbk1CY3FmdVRZWXVacklBeFhkODA3QU1laUFDSXIzUllyV1MtSHBlTHktbEdB?oc=5",
+   "url": "https://cine21.com/news/view/?mag_id=111366",
    "published": "2026-11-30T02:05:00+00:00",
-   "summary": "[ADVERTORIAL] 얼굴이라는 풍경을 찍다, 김지용 촬영감독이 DJI 오즈모 포켓 4P 한대로 완성한 단편영화 씨네21"
+   "summary": "[ADVERTORIAL] 얼굴이라는 풍경을 찍다, 김지용 촬영감독이 DJI 오즈모 포켓 4P 한대로 완성한 단편영화 씨네21",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKYkE2emc1TC1uSVMxV1BFVHZnX2V3bE01Wm9vS3ZfeHRIbk1CY3FmdVRZWXVacklBeFhkODA3QU1laUFDSXIzUllyV1MtSHBlTHktbEdB?oc=5"
   },
   {
    "source": "씨네21",
    "kind": "문화·예술 매체",
    "lang": "ko",
    "title": "[인터뷰] 현장의 문제를 해결하는 AI부동산 전문가를 키우다, 신일진 AI부동산학과 학과장",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nc1ZRODk4MmhiVW5QRHl0UThlc2tYeFB0MUI5OHlFSWdEYTVKRm8wTENXX29ReF9jNE1fWjNTUlB5dnhvT0hjRDI4d09DYm1CRlpIa2dR?oc=5",
+   "url": "https://cine21.com/news/view/?mag_id=111360",
    "published": "2026-11-30T01:05:00+00:00",
-   "summary": "[인터뷰] 현장의 문제를 해결하는 AI부동산 전문가를 키우다, 신일진 AI부동산학과 학과장 씨네21"
+   "summary": "[인터뷰] 현장의 문제를 해결하는 AI부동산 전문가를 키우다, 신일진 AI부동산학과 학과장 씨네21",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Nc1ZRODk4MmhiVW5QRHl0UThlc2tYeFB0MUI5OHlFSWdEYTVKRm8wTENXX29ReF9jNE1fWjNTUlB5dnhvT0hjRDI4d09DYm1CRlpIa2dR?oc=5"
   },
   {
    "source": "씨네21",
@@ -5154,6 +5151,16 @@
    "source": "국립현대미술관",
    "kind": "문화·예술 기관",
    "lang": "ko",
+   "title": "조각가 박승모 개인전…우손갤러리 서울·대구 동시 전시",
+   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567434",
+   "published": "2026-12-06T12:08:56+00:00",
+   "summary": "조각가 박승모 개인전…우손갤러리 서울·대구 동시 전시 대구신문",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1objFGX09ocEFLLTBDVkFfdDdlX05wYjg4REFQSDRrRzhkcHlRMkxzXzBkT2dRVDFjaC1vYl8wdkxzZl84TS0wSms0emVkTEhBYmdrZGpIUV9hbXBXUU5EOHZzRGNtbXcxbU5B?oc=5"
+  },
+  {
+   "source": "국립현대미술관",
+   "kind": "문화·예술 기관",
+   "lang": "ko",
    "title": "체크인 없이 아트인…미술감상하러 호텔 가는 시대",
    "url": "https://www.hani.co.kr/arti/culture/travel/1290679.html",
    "published": "2026-12-05T23:45:00+00:00",
@@ -5165,9 +5172,10 @@
    "kind": "문화·예술 기관",
    "lang": "ko",
    "title": "[전시 소개] 미술교육자 소임을 다하고 창작의 불꽃을 이어간다- 허진 작가",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uY09ueFZTS2tWLWlodFdScmtabXU0SDV3UHJYcmhjZVlNY3gtWEZ6VGt1ckMwRWlEV1lzbXlWZ1Bza3lubHdLNU9HLWhVemtkTWxDTmt2eEMtSVFlZVk3VkIwU1ZfajhWU2fSAW5BVV95cUxNV2Q2YkpISlBZNUpBYjRkbXhzRldxWXFSNjk0S182X0oxYng0MVJKSkZOejVvVW9IZzVaR3lHVXVLeHJFZ0FidHdZb0ZfVTBuWEtsUUk5SWhUY2xPeVhtYzloMUFGcjk0YUtORnFYdw?oc=5",
+   "url": "https://www.newsverse.kr/news/articleView.html?idxno=12148",
    "published": "2026-12-05T17:31:03+00:00",
-   "summary": "[전시 소개] 미술교육자 소임을 다하고 창작의 불꽃을 이어간다- 허진 작가 뉴스버스"
+   "summary": "[전시 소개] 미술교육자 소임을 다하고 창작의 불꽃을 이어간다- 허진 작가 뉴스버스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uY09ueFZTS2tWLWlodFdScmtabXU0SDV3UHJYcmhjZVlNY3gtWEZ6VGt1ckMwRWlEV1lzbXlWZ1Bza3lubHdLNU9HLWhVemtkTWxDTmt2eEMtSVFlZVk3VkIwU1ZfajhWU2fSAW5BVV95cUxNV2Q2YkpISlBZNUpBYjRkbXhzRldxWXFSNjk0S182X0oxYng0MVJKSkZOejVvVW9IZzVaR3lHVXVLeHJFZ0FidHdZb0ZfVTBuWEtsUUk5SWhUY2xPeVhtYzloMUFGcjk0YUtORnFYdw?oc=5"
   },
   {
    "source": "국립현대미술관",
@@ -5343,16 +5351,6 @@
    "source": "국립현대미술관",
    "kind": "문화·예술 기관",
    "lang": "ko",
-   "title": "마리 전 국립현대미술관장이 주목한 박승모…서울·대구 개인전",
-   "url": "https://www.newsis.com/view/NISX20261201_0003890753",
-   "published": "2026-12-01T05:42:00+00:00",
-   "summary": "마리 전 국립현대미술관장이 주목한 박승모…서울·대구 개인전 뉴시스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CbzB3TzRSVFpaS1VRamxqb2w5bFgyNVNYRF91OG1laEtyRHh4aW5JWjlDc285a1JpOUpnbW1ROG0yZFBtcVNvd2hVRUFadUVvLUZmcVBZbkhZSUJOTVlVdNIBeEFVX3lxTE1ZMjZsbnNaMF9GMV9ZcE1LUUtFMXYzWnpDY2tDMDJEVzJVbVh4dkhhMXJvNVdTbUlEV0dhSDdoVjFzQUJSVHpjcDcwRGNOME90dkRia1NKZnE1ZW80Q1BjMFJ3TkdPUC11dDhuZWF0bDFlTE1YZmlnbQ?oc=5"
-  },
-  {
-   "source": "국립현대미술관",
-   "kind": "문화·예술 기관",
-   "lang": "ko",
    "title": "12월 미술 전시회 추천",
    "url": "https://brunch.co.kr/@whyart/319",
    "published": "2026-11-30T21:28:10+00:00",
@@ -5403,11 +5401,31 @@
    "source": "문화체육관광부",
    "kind": "정부 보도자료",
    "lang": "ko",
+   "title": "검증된 보건 데이터로 건강 상담해드려요!",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148975151",
+   "published": "2026-12-06T01:52:30+00:00",
+   "summary": "검증된 보건 데이터로 건강 상담해드려요! 대한민국 정책브리핑",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lNWZKME96cUkxN3ZiZFJUU2NUU0w5ZGdCdEhsWHNnTzVRaHFPZGEydU0tek4yd082WGhhNF9STGdxTWhlXzlxS0pnelVGYkh0NlNiQUl6MjFZMkUxX3I4Mk9ZSWREQm9pa0xPZQ?oc=5"
+  },
+  {
+   "source": "문화체육관광부",
+   "kind": "정부 보도자료",
+   "lang": "ko",
    "title": "브리핑룸",
    "url": "https://www.korea.kr/main.do?pWise=widgetMain&WiseWid=moel",
    "published": "2026-12-05T19:49:00+00:00",
    "summary": "브리핑룸 대한민국 정책브리핑",
    "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzQTRaWjhCQ2h3NUMyOUdZTjV0OXp4cXh5RG9wdlRRVEVubEF1Mzk3N2EwdGg4V0ZtQ1J6Q1A3bkF2cGVub2V5WGwxaWVMbTllM1R2TXVrMm44TVdmaG5Nalpuc0FGTlBjdmc?oc=5"
+  },
+  {
+   "source": "문화체육관광부",
+   "kind": "정부 보도자료",
+   "lang": "ko",
+   "title": "대한민국 독립영화 즐겨찾기 EP.01",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148974719",
+   "published": "2026-12-05T19:07:30+00:00",
+   "summary": "대한민국 독립영화 즐겨찾기 EP.01 대한민국 정책브리핑",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sZkMzMVJnVWl2MEQ4LWJPRDRES24tVjQyRjNlVDlVRkY3dHd2RzhWNFdlSFRtVWcxejhCRFYwV1ZiU1o4b3VWcGtBdVcxczN6RmhPbTNhamE1R2J2MUtkMGc2bEoyNkxJMzltZg?oc=5"
   },
   {
    "source": "문화체육관광부",
@@ -5438,26 +5456,6 @@
    "published": "2026-12-05T07:03:05+00:00",
    "summary": "문서뷰어 대한민국 정책브리핑",
    "gnews_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU2FaN3c2QWNyOVhtYkVpS2FBTHVFN3l4dUItT3g1VHJVNmYzczdOajJGajh2VnIyODN3clJwZlNnVkNuS0YyYWpCWXBEYUQ0MTIzWFVSYkcwQmNiMmtLYm8tZUhiWFI5N0NHWTVxQ3h3c3k4RXFNNlNXdHBVSXM2S3pNLWVxYXBmMC1hRjkwOHBSR3VPNEVHS2tJaWcxRnFSRDBoZmI2NmxVczVSb1VMRmhGWXRpRVZwTXpwWVFjS1lySk5pd0V5R3ZSVFBNQTMxSWdtS1JZZmQtUlpqQTNnLVRmeGxfMWM?oc=5"
-  },
-  {
-   "source": "문화체육관광부",
-   "kind": "정부 보도자료",
-   "lang": "ko",
-   "title": "한-캐나다 시청각 공동제작 협정 발효",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792383",
-   "published": "2026-12-05T04:09:49+00:00",
-   "summary": "한-캐나다 시청각 공동제작 협정 발효 대한민국 정책브리핑",
-   "gnews_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CMVRveFRnZkY3QjBYLWwtQTd6NjRvX3o2RnhvRzlEd0dWeHRlOGhobUluWFBXWF9RVnJsOU5qSWR3ZXk4SGFoblkzZVdSWmNWRWJfYXFrREMyVFM5RWZTRnc1YnJqWGpZX3pJUzFmakdaYWMz?oc=5"
-  },
-  {
-   "source": "문화체육관광부",
-   "kind": "정부 보도자료",
-   "lang": "ko",
-   "title": "검증된 보건 데이터로 건강 상담해드려요!",
-   "url": "https://www.korea.kr/policy/civilView.do?newsId=148975151",
-   "published": "2026-12-04T23:47:54+00:00",
-   "summary": "검증된 보건 데이터로 건강 상담해드려요! 대한민국 정책브리핑",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZUEYxVGRIVjhubEhvV3ZnbjRoeno0YXoyVk0tTVh3bDBnS1U0dzdjVG43SUtKejc3cVZ5cC05UFZyTThIWHlSbGVHaDJjMmpkWTJXRi1YYkVGRU9DU1R1cG1BZWdxVEFS?oc=5"
   },
   {
    "source": "문화체육관광부",
@@ -5498,6 +5496,16 @@
    "published": "2026-12-04T21:05:37+00:00",
    "summary": "소수가 아닌 '모두의 성장'으로 대한민국 정책브리핑",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFUERGUW0yejF4bGsxbmFZY3lOTDAwSnJRdjlBLVlaTHBmRmpKcVR3c0ptSUZROW9mdnZPOVV4V3N3Wlc2S1JwNkVQdWxxZ3UzcENZcmI2R2t2a19EZXdBbkpxb3AwQjk0?oc=5"
+  },
+  {
+   "source": "문화체육관광부",
+   "kind": "정부 보도자료",
+   "lang": "ko",
+   "title": "똑똑하게 해외 취업하는 법",
+   "url": "https://www.korea.kr/policy/civilView.do?newsId=148937752",
+   "published": "2026-12-04T20:12:19+00:00",
+   "summary": "똑똑하게 해외 취업하는 법 대한민국 정책브리핑",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cbnh3X2lIY0NJU1ctZktkYmRadFJrU1NfbzlLT0lnd0xlV0lUaHRpOTVxWWNhdHRjZWNVN0pLM3dwZGhQRVQyWXhhc24wWENBbHBpcW90TmcxQVZvV3pMTEp1MGFLb3VQ?oc=5"
   },
   {
    "source": "문화체육관광부",
@@ -5573,6 +5581,16 @@
    "source": "문화체육관광부",
    "kind": "정부 보도자료",
    "lang": "ko",
+   "title": "우창훈 디지탈이미지테크 대표이사, 광고산업 발전 유공 은탑산업훈장 수훈",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792050&pWise=main&pWiseMain=L4",
+   "published": "2026-12-02T23:03:17+00:00",
+   "summary": "우창훈 디지탈이미지테크 대표이사, 광고산업 발전 유공 은탑산업훈장 수훈 대한민국 정책브리핑",
+   "gnews_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNFhxbjBDMDRHNlY5RlBRbHk1M1I4WktTM1JoR3dpdGwtaGVaakF4QksxU29mYjk1endPQWlYcDBaNVZXWU4wR3N4U2tic1hXX1hIY05pMFJiV0dlMl9MTG53WVR5aHQ4WVpBN1ZKQldsclVwSExVUEpqaU5TeEU5TWFUd0Rxd2tDdkw4ZW04c2cxMUZh?oc=5"
+  },
+  {
+   "source": "문화체육관광부",
+   "kind": "정부 보도자료",
+   "lang": "ko",
    "title": "불법사이트, AI로 추적하는 기술 개발 착수",
    "url": "https://www.korea.kr/policy/civilView.do?newsId=148977130",
    "published": "2026-12-02T08:00:00+00:00",
@@ -5588,16 +5606,6 @@
    "published": "2026-12-02T07:45:05+00:00",
    "summary": "재외공관을 문화 기업 활동의 전초기지로 - 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
    "gnews_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV1c4clc1UkNWVmRoZHY5U21oT0JobW00TDNXeHVlenJ2WVh5Y0lPUzEtS2p2RlIwRk1rSk9DazlkTVJCNjEySnh1Y1VlQXhrRGY3TDlvS0wwcy0zdk1zVTdGUGZYaFdrZGFmTUJ2eVJNLU9nU2RNaE0tMEdQV2JLejhiOEs0Q1VTWklJ?oc=5"
-  },
-  {
-   "source": "문화체육관광부",
-   "kind": "정부 보도자료",
-   "lang": "ko",
-   "title": "도심에서 최대 20년 합리적 임대료로 - 전체 | 카드/한컷 | 멀티미디어",
-   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977026&pWise=main&pWiseMain=L2",
-   "published": "2026-12-02T07:37:39+00:00",
-   "summary": "도심에서 최대 20년 합리적 임대료로 - 전체 | 카드/한컷 | 멀티미디어 대한민국 정책브리핑",
-   "gnews_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNEd6dXlxdE1xWGpuaUhRdy1OajJyWTBGTnh6Q1FreWpXS0FRQ2tYX2NoOE5sQW00VmVFMHVXUlNWeEFVYkpfdUktUWg5ZUJYYlQyMmZ1cTFUaWp3Y01OOXQtNUlibVVQNVJkSzJpSkxSOG9pVDBIWGZySGwzODNCMDNPdm10YUI3UzhINURB?oc=5"
   },
   {
    "source": "문화체육관광부",
@@ -5640,14 +5648,31 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQVdiZ2dPbGNKSWlvVjB2RjVHUHRuMk9qMkVObmJMdjlxTy1yUDNZT293WF83X19yazNCa3JoOWZ2MTh3S1RMaGctbmhQaXpIeUdwZ3FIUk13LUp4YXFRVUx5c2xuUGlodGRWeFNrYTJ6Z3JaQ21BS2R5cnBRVE4yeVJzYUowSUtLRjVsWkF0TGtoSkQ1OTRkNjFxWDdaYnAtMnMtcXktUHRPdVEtUGl1UVpmdEg0MzhIaFVnSmFTb3MwZUlMV1VSN2ZxQ1JKbHpTZzBFT0dDNUdianc1cVpwNkNBVXZEdmlCcjBMWTFkOEs0OTg2MWViVlV6QzFXWk5XUXhUV3dJRTNyTXEtWmhEcg?oc=5"
   },
   {
-   "source": "문화체육관광부",
-   "kind": "정부 보도자료",
-   "lang": "ko",
-   "title": "2027년 열두 달, 민화 속 호랑이가 떠난 한국 여행으로 채운다",
-   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791331&pWise=sub&pWiseSub=C3",
-   "published": "2026-11-29T23:02:10+00:00",
-   "summary": "2027년 열두 달, 민화 속 호랑이가 떠난 한국 여행으로 채운다 대한민국 정책브리핑",
-   "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNUhCaHVBazBRS1hRMkNUUVhlbmM1LUljU2drTzB4dTBvUVpQak1SN1JpM2pnSWZyYWlWZVpKYXBlb0JWeGZySG5QZzYxMnRZUlF5N1NkNzJIWjZuUHNTVllmLVBndGU0SVlGd0hvdGlmZEROVFllYVJUOV9MVDFUQS0yRU1rMU5CVEdONmppZElpZw?oc=5"
+   "source": "BBC",
+   "kind": "해외 언론",
+   "lang": "en",
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T12:17:02+00:00",
+   "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+  },
+  {
+   "source": "BBC",
+   "kind": "해외 언론",
+   "lang": "en",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T10:51:18+00:00",
+   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+  },
+  {
+   "source": "BBC",
+   "kind": "해외 언론",
+   "lang": "en",
+   "title": "Hits, misses and hidden gems - the games that made 2026",
+   "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-06T10:17:43+00:00",
+   "summary": "These are the games that caught our attention, and what they told us about the wider video game industry."
   },
   {
    "source": "BBC",
@@ -5662,28 +5687,10 @@
    "source": "BBC",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T09:12:23+00:00",
-   "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
-  },
-  {
-   "source": "BBC",
-   "kind": "해외 언론",
-   "lang": "en",
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T09:08:08+00:00",
-   "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
-  },
-  {
-   "source": "BBC",
-   "kind": "해외 언론",
-   "lang": "en",
-   "title": "'Cutting contact with my family was devastating, but I found peace'",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-06T08:58:29+00:00",
-   "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic."
+   "title": "The Pakistani dramas winning fans in India – despite the divide",
+   "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-05T23:02:49+00:00",
+   "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions."
   },
   {
    "source": "BBC",
@@ -5716,15 +5723,6 @@
    "source": "BBC",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-05T20:46:13+00:00",
-   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
-  },
-  {
-   "source": "BBC",
-   "kind": "해외 언론",
-   "lang": "en",
    "title": "Why are Cubans scavenging for goods on a beach?",
    "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-04T23:00:13+00:00",
@@ -5743,10 +5741,10 @@
    "source": "BBC",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T20:03:12+00:00",
-   "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
+   "title": "Welsh gender service review finds five patients unsuitable for surgery, with 21 to go ahead",
+   "url": "https://www.bbc.co.uk/news/articles/cq62pvplynedo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T19:24:07+00:00",
+   "summary": "A total of 59 surgeries were cancelled this year when NHS officials paused referrals."
   },
   {
    "source": "BBC",
@@ -5878,73 +5876,73 @@
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
-   "published": "2026-12-06T10:00:53+00:00",
-   "summary": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030 Four major trade union leaders are calling on all MPs to back plans that could reach £40"
+   "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+   "published": "2026-12-06T12:00:55+00:00",
+   "summary": "Striking detainees at Louisiana ICE facility face threats, violence and transfers, five women told the Guardian Family members of immigrants who recently participated in a mass hunger strike inside a "
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "published": "2026-12-06T09:43:22+00:00",
-   "summary": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or dail"
+   "title": "Mariella Frostrup denies racism claims after I’m A Celebrity row",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
+   "published": "2026-12-06T11:27:01+00:00",
+   "summary": "Broadcaster says anyone who thinks she is racist is very misguided after she called AJ Odudu aggressive Mariella Frostrup has said anyone who thinks she is a racist is very misguided after hundreds of"
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-   "published": "2026-12-06T09:33:29+00:00",
-   "summary": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Australia’s prim"
+   "title": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+   "published": "2026-12-06T11:20:17+00:00",
+   "summary": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator, Chuck Schumer, after fending off a bid to oust him as the Senate "
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-   "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-   "published": "2026-12-06T09:00:50+00:00",
-   "summary": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with wor"
+   "title": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
+   "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
+   "published": "2026-12-06T11:10:30+00:00",
+   "summary": "Speed and scale of migration crackdown heaps more pressure on an important sector already starved of adequate funding and now cutting jobs When the Chinese owners of British Steel in Scunthorpe threat"
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
-   "published": "2026-12-05T22:36:01+00:00",
-   "summary": "Lawmakers and relatives cross Brooklyn Bridge to demand justice for Liang Jie Cai, who died after subway attack New York City politicians, community leaders and others marched across the Brooklyn Brid"
+   "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "published": "2026-12-05T16:49:57+00:00",
+   "summary": "Police investigation has begun, officials say, into death of child who was Turkish national A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday th"
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Two men die during Channel crossing, taking toll to three in two days",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
-   "published": "2026-12-05T22:01:49+00:00",
-   "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during crossings in the Channel"
+   "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+   "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+   "published": "2026-12-05T16:23:16+00:00",
+   "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for th"
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "US executes Fort Hood shooter by military firing squad",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-   "published": "2026-12-05T21:03:56+00:00",
-   "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, put to death after bid for stay rejected by courts Nidal Hasan, the Fort Hood shooter who was convicted of killing 13 people and wou"
+   "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+   "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+   "published": "2026-12-05T15:56:01+00:00",
+   "summary": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo Russian drones have targeted people taking photographs of the Christmas tree in the Ukrainian "
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
-   "published": "2026-12-05T19:32:56+00:00",
-   "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got what he wanted. After"
+   "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+   "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+   "published": "2026-12-05T14:07:48+00:00",
+   "summary": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation The German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts ex"
   },
   {
    "source": "The Guardian",
@@ -6067,19 +6065,19 @@
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Will binning humanities for ‘AI, finance and fake news’ really prepare young people for real life? | Zoe Williams",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/30/humanities-studies-ai-finance-fake-news-education-schools",
-   "published": "2026-11-30T17:00:04+00:00",
-   "summary": "Lucy Powell’s curriculum overhaul might spark a revolution – but not the one she intended ‘I’ll be a tiger mum for the whole of the country,” Lucy Powell told the BBC , introducing her curriculum prop"
+   "title": "This toxin is the leading suspect in the rise of colorectal cancer among under 50s - video",
+   "url": "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video",
+   "published": "2026-11-30T14:36:56+00:00",
+   "summary": "Exposure to a bacterial toxin in early life has emerged as a leading suspect in the rise of bowel cancer among the under 50s. Cases of early-onset bowel cancer have doubled in many countries in the pa"
   },
   {
    "source": "The Guardian",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "This toxin is the leading suspect in the rise of colorectal cancer among under 50s - video",
-   "url": "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video",
-   "published": "2026-11-30T14:36:56+00:00",
-   "summary": "Exposure to a bacterial toxin in early life has emerged as a leading suspect in the rise of bowel cancer among the under 50s. Cases of early-onset bowel cancer have doubled in many countries in the pa"
+   "title": "‘I was considered a one-hit wonder’: Bruce Springsteen in the 70s – in pictures",
+   "url": "https://www.theguardian.com/music/gallery/2026/nov/30/bruce-springsteen-e-street-band-photo-book",
+   "published": "2026-11-30T11:00:58+00:00",
+   "summary": "In 1978, Bruce Springsteen was at a crossroads. While his Born to Run album had made him a star overnight, he spent years in a bitter legal dispute with Mike Appel, his ex-manager and producer. Photog"
   },
   {
    "source": "The Guardian",
@@ -6103,10 +6101,10 @@
    "source": "NPR",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-   "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-   "published": "2026-12-06T05:00:00-05:00",
-   "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
+   "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+   "published": "2026-12-06T07:00:00-05:00",
+   "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature."
   },
   {
    "source": "NPR",
@@ -6116,6 +6114,15 @@
    "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
    "published": "2026-12-06T05:00:00-05:00",
    "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not trilled."
+  },
+  {
+   "source": "NPR",
+   "kind": "해외 언론",
+   "lang": "en",
+   "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+   "published": "2026-12-06T05:00:00-05:00",
+   "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
   },
   {
    "source": "NPR",
@@ -6184,15 +6191,6 @@
    "source": "NPR",
    "kind": "해외 언론",
    "lang": "en",
-   "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-   "published": "2026-12-05T09:22:41-05:00",
-   "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
-  },
-  {
-   "source": "NPR",
-   "kind": "해외 언론",
-   "lang": "en",
    "title": "Washington law requiring biological sex certification for girls' sports takes effect",
    "url": "https://www.npr.org/2026/12/03/nx-s1-6060843/washington-law-requiring-biological-sex-certification-for-girls-sports-takes-effect",
    "published": "2026-12-03T04:43:47-05:00",
@@ -6256,6 +6254,26 @@
    "source": "AP",
    "kind": "해외 언론",
    "lang": "en",
+   "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
+   "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+   "published": "2026-12-06T12:08:10+00:00",
+   "summary": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu AP News",
+   "gnews_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
+  },
+  {
+   "source": "AP",
+   "kind": "해외 언론",
+   "lang": "en",
+   "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+   "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
+   "published": "2026-12-06T10:56:00+00:00",
+   "summary": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader AP News",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5"
+  },
+  {
+   "source": "AP",
+   "kind": "해외 언론",
+   "lang": "en",
    "title": "Israel says it killed a top Hamas militant in Gaza strike",
    "url": "https://apnews.com/article/israel-hamas-gaza-militants-ceasefire-sobaih-47441d4acef979e171e5b765d8ea0e25",
    "published": "2026-12-06T09:50:00+00:00",
@@ -6271,26 +6289,6 @@
    "published": "2026-12-06T08:01:00+00:00",
    "summary": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\" AP News",
    "gnews_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelFJZ01OUUFhZy16RGE2bmpvWGgzTkI1M2RhREUtdUFoMXQ4bHB4bDlranFhdmxDMDFDMkNVY0R0eWYybUNSdEZ4RThKaUx3aElTa2xMUWNPN1lqT0RXWHFCRVRlNmRuR3k2V0VNVEVzZFlXZHAwWkVTczNiUU80bVpNYllsdDRwM01rVk1IVFZoM2U1Z3U1U0dONkZpSDFYTTRMdFRUNA?oc=5"
-  },
-  {
-   "source": "AP",
-   "kind": "해외 언론",
-   "lang": "en",
-   "title": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship",
-   "url": "https://apnews.com/article/sec-championship-texas-georgia-score-cf61c123ad3f21e310a65c1e3bec700b",
-   "published": "2026-12-06T02:41:00+00:00",
-   "summary": "No. 1 Georgia beats No. 5 Texas 34-17 to close out SEC title game era with 3rd straight championship AP News",
-   "gnews_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZjZneUFTWllBNkQ5RlJyZE9tWHBEUk5UVHpTV3JqaUZsN2NRNTMxQmVqbjNocGloM25kSTZQaDNFV0I5WE9xcHMtRGYxbTRiLVJuN1RBYWJfeUs5THQ3UjZ3MThreHBIeWdiWVZwcUFZM0F4aF81Y05qREtmMzlBTG5rck5WdkZZbjZkUmkxWG5nR0hPTGY3aFpGYzQ?oc=5"
-  },
-  {
-   "source": "AP",
-   "kind": "해외 언론",
-   "lang": "en",
-   "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-   "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
-   "published": "2026-12-06T02:36:00+00:00",
-   "summary": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran AP News",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5"
   },
   {
    "source": "AP",
@@ -6328,19 +6326,9 @@
    "lang": "en",
    "title": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth",
    "url": "https://apnews.com/article/acc-championship-wake-forest-miami-51339d3ced81ca380292cc7e9ebb5285",
-   "published": "2026-12-05T22:06:00+00:00",
+   "published": "2026-12-05T20:34:05+00:00",
    "summary": "Gio Lopez and No. 7 Wake Forest battle back to beat No. 4 Miami 34-31 for ACC title, CFP berth AP News",
    "gnews_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUS0tVkI0NFdpWGt0TV9SMzhvYmVjVGRvOG9ZNkt6R0draUE1cC1WRGlvWkE3WG5uekN4RU5ISXV6cHAxbVMxMDM3bUplLVF4UVJoNDV2S0xWdkJ5UXl1V0VaVVUxMmRnbFZ3d2dBejh5cXJMWkRWcld4YjhETjRvYTRWMGZfVkVVUkt6eF9BLUsteTBsdXZZalJn?oc=5"
-  },
-  {
-   "source": "AP",
-   "kind": "해외 언론",
-   "lang": "en",
-   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
-   "url": "https://apnews.com/article/bitcoin-cryptocurrencies-cryptography-anthropic-nsa-openai-1e6abba3256a98cad39f81ef2f42677d",
-   "published": "2026-12-04T22:44:00+00:00",
-   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply AP News",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVy01SG1kUGJSN2xYYkt6bVN4bUdJWjJhM2x5bTMzeUlIN2VJSTQyM216UTRfTkNyUUFEc09oSW1hMFl0bDVSZUdINXM5dFJ1bVFkazRtMzdLaUdMbWk3N1BnRUNGYW9HSlU3ajlXMlJ4cDVIRDNkeGlPWmswU0xtVzFmQ09RcGsycUJYcXFqTkNTaXFNakEtN2c0dzdXUTNLOWh6WXA4SmY5MkQ4U3ZIUEZFNWd2MEZKYXc?oc=5"
   },
   {
    "source": "AP",
@@ -6358,7 +6346,7 @@
    "lang": "en",
    "title": "Top Rubio aide becomes the latest senior official to leave US State Department",
    "url": "https://apnews.com/article/state-department-rubio-dan-holler-0e321f30c9475d1b424b1f928dd02933",
-   "published": "2026-12-04T22:17:24+00:00",
+   "published": "2026-12-04T22:22:00+00:00",
    "summary": "Top Rubio aide becomes the latest senior official to leave US State Department AP News",
    "gnews_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJJMmpYT01OSEhhZE9zWllnSU1jSUZtbWRtb1EwRFhTLXpfS3NDS3Njb09RR2dUTk80QTVaNURrZTVFcjFYQzdxblZGVU5aQzhjTHJxb1l0UlkxU1ZTeHdzb0J5dEZFSHBfMFItWlQtMTJ3Wkd4aGdQc1AxQkM3MEF2TV90Mjh1ODBPMTlwWlJ6THlRTWpLYg?oc=5"
   },
@@ -6371,6 +6359,16 @@
    "published": "2026-12-04T21:53:00+00:00",
    "summary": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week AP News",
    "gnews_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5"
+  },
+  {
+   "source": "AP",
+   "kind": "해외 언론",
+   "lang": "en",
+   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+   "url": "https://apnews.com/article/bitcoin-cryptocurrencies-cryptography-anthropic-nsa-openai-1e6abba3256a98cad39f81ef2f42677d",
+   "published": "2026-12-04T21:24:04+00:00",
+   "summary": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply AP News",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVy01SG1kUGJSN2xYYkt6bVN4bUdJWjJhM2x5bTMzeUlIN2VJSTQyM216UTRfTkNyUUFEc09oSW1hMFl0bDVSZUdINXM5dFJ1bVFkazRtMzdLaUdMbWk3N1BnRUNGYW9HSlU3ajlXMlJ4cDVIRDNkeGlPWmswU0xtVzFmQ09RcGsycUJYcXFqTkNTaXFNakEtN2c0dzdXUTNLOWh6WXA4SmY5MkQ4U3ZIUEZFNWd2MEZKYXc?oc=5"
   },
   {
    "source": "AP",
@@ -7156,21 +7154,21 @@
    "source": "EurekAlert!",
    "kind": "과학 매체",
    "lang": "en",
-   "title": "Raw milk social media videos are often inaccurate, study finds",
-   "url": "https://www.eurekalert.org/news-releases/1153029",
-   "published": "2026-12-03T19:12:22+00:00",
-   "summary": "Raw milk social media videos are often inaccurate, study finds EurekAlert!",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wUjJBRGVrQlJ1N18xdHRTeHdGbFM5YWxGUUFUNnRrUmp1YmJTMFd2YUN2ZS12dUZ2bjdpWDZIVGtiN3FZZ1Jvd096ZjZGdGtidklaWTE3YWhvNk1M?oc=5"
+   "title": "Scientists discover a new organ that supports rapid brain growth in squid",
+   "url": "https://www.eurekalert.org/news-releases/1153064",
+   "published": "2026-12-03T19:44:26+00:00",
+   "summary": "Scientists discover a new organ that supports rapid brain growth in squid EurekAlert!",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEclloTXFfUnh2TjNuSHdmZ0hZaE1vdEh0N2xvS0dXWDNuSTNKVnl3WFY0RzhJZEo2OXlOYUNucDQzaERVeks3UWI1TTFwS05nQmcxUFRIbkx2QzhM?oc=5"
   },
   {
    "source": "EurekAlert!",
    "kind": "과학 매체",
    "lang": "en",
-   "title": "Herb extracts can assemble themselves into biomaterials",
-   "url": "https://www.eurekalert.org/news-releases/1154437",
-   "published": "2026-12-03T19:11:04+00:00",
-   "summary": "Herb extracts can assemble themselves into biomaterials EurekAlert!",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0ySmpLZTlFdHNoQTRxdWxhUWJZVlktTHJBUG9RelRtLTNUR1F1V1RleFdOWmVDcWtXV2RLNkpsRVZlV0ZYblUweHdWVEpwRUZjTjk0d1BGSUU3aUxR?oc=5"
+   "title": "Raw milk social media videos are often inaccurate, study finds",
+   "url": "https://www.eurekalert.org/news-releases/1153029",
+   "published": "2026-12-03T19:12:22+00:00",
+   "summary": "Raw milk social media videos are often inaccurate, study finds EurekAlert!",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wUjJBRGVrQlJ1N18xdHRTeHdGbFM5YWxGUUFUNnRrUmp1YmJTMFd2YUN2ZS12dUZ2bjdpWDZIVGtiN3FZZ1Jvd096ZjZGdGtidklaWTE3YWhvNk1M?oc=5"
   },
   {
    "source": "EurekAlert!",
@@ -7206,21 +7204,11 @@
    "source": "EurekAlert!",
    "kind": "과학 매체",
    "lang": "en",
-   "title": "Advancing dynamic algorithms: ISTA joins €5.2 million initiative",
-   "url": "https://www.eurekalert.org/news-releases/1154246",
-   "published": "2026-12-02T22:34:19+00:00",
-   "summary": "Advancing dynamic algorithms: ISTA joins €5.2 million initiative EurekAlert!",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxTjFHOHRlQzl3TlFRUXhMN18xMXlScjRkRnhkNmcyaEIwWEtKM0NjY0tKSm9PN2c0VXMydWR3MEFkX21zazdkLV9qaGJGeGtjelJORUNIMThxSDJI?oc=5"
-  },
-  {
-   "source": "EurekAlert!",
-   "kind": "과학 매체",
-   "lang": "en",
-   "title": "New “hippo-theses” to extinct pygmy hippos in Madagascar",
-   "url": "https://www.eurekalert.org/news-releases/1153970",
-   "published": "2026-12-01T22:10:31+00:00",
-   "summary": "New “hippo-theses” to extinct pygmy hippos in Madagascar EurekAlert!",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TQXJra24ySU1kb3RTclFaN1FXdXQtb1FPWkZQRWtPLWV4amVSRVJ0eGpUN3ljTjNRSndINnFRM2xQSVk4WmZxcmdwbktrZ2YtbVFWRzJjb3gtaDFl?oc=5"
+   "title": "AI tools accurately flag urgent portal messages from patients",
+   "url": "https://www.eurekalert.org/news-releases/1154289",
+   "published": "2026-12-02T22:34:22+00:00",
+   "summary": "AI tools accurately flag urgent portal messages from patients EurekAlert!",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCZGI3QUFpSG0xemFyblVxaVlRMGp6OFpxaDNHcUZGWkxnVmtWQ2FvdEdYWDBlbGdQbTY5VEM4S1pDUXBWY2l6Q25MdW1VTTRIYVRMMkVxZHc2MG43?oc=5"
   },
   {
    "source": "EurekAlert!",
@@ -7256,10 +7244,21 @@
    "source": "EurekAlert!",
    "kind": "과학 매체",
    "lang": "en",
+   "title": "Scientists use AI to make alcohol-free beer, wine, and gin taste more like the real thing",
+   "url": "https://www.eurekalert.org/news-releases/1153788",
+   "published": "2026-12-01T20:15:03+00:00",
+   "summary": "Scientists use AI to make alcohol-free beer, wine, and gin taste more like the real thing EurekAlert!",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtek9Kay1jSU9FQVJVTkxWaUpTX0VhN2pmRWhHOUpSYVhQSWxDT1BhZENNU0phSFQ3RjhWN0t2bllIV1hpUUJxcTUxcnVqTkk5ODJOZndNdEducjB1?oc=5"
+  },
+  {
+   "source": "EurekAlert!",
+   "kind": "과학 매체",
+   "lang": "en",
    "title": "Alcohol use has complex associations with mortality",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sTHRZS29jNTRMUGx0MWpOMmtPRGJPcjl0MUhjVXRUUXIzZ3pKX0FETndxYTRjNkZ3ZWhOUTR4MUZQU09hNldOV3p2V2ZSbzdNMmdJLWZnelJfTl9D?oc=5",
+   "url": "https://www.eurekalert.org/news-releases/1153257",
    "published": "2026-11-30T22:41:25+00:00",
-   "summary": "Alcohol use has complex associations with mortality EurekAlert!"
+   "summary": "Alcohol use has complex associations with mortality EurekAlert!",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sTHRZS29jNTRMUGx0MWpOMmtPRGJPcjl0MUhjVXRUUXIzZ3pKX0FETndxYTRjNkZ3ZWhOUTR4MUZQU09hNldOV3p2V2ZSbzdNMmdJLWZnelJfTl9D?oc=5"
   },
   {
    "source": "EurekAlert!",
@@ -7295,6 +7294,26 @@
    "source": "한국교육개발원(KEDI)",
    "kind": "연구기관",
    "lang": "ko",
+   "title": "4년제大 ‘삼수 이상’ 신입생 10년來 최다",
+   "url": "https://m.segye.com/ampView/20261206508574",
+   "published": "2026-12-06T09:47:28+00:00",
+   "summary": "4년제大 ‘삼수 이상’ 신입생 10년來 최다 세계일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ULWFteGNUWjM5VFc1SDBzdjdpcEp1VDczRklLU1FxbmdFSVJZUjZKbE9XOEFCcDdyZ1hiaS1zc01SVWlldkpaM2NYMnY3MVoxZGVRc9IBVEFVX3lxTE1ULWFteGNUWjM5VFc1SDBzdjdpcEp1VDczRklLU1FxbmdFSVJZUjZKbE9XOEFCcDdyZ1hiaS1zc01SVWlldkpaM2NYMnY3MVoxZGVRcw?oc=5"
+  },
+  {
+   "source": "한국교육개발원(KEDI)",
+   "kind": "연구기관",
+   "lang": "ko",
+   "title": "대구시교육청, ‘2026 대구미래교육 콘퍼런스’ 개최",
+   "url": "http://www.dgy.co.kr/news/view.php?idx=222683",
+   "published": "2026-12-06T08:36:31+00:00",
+   "summary": "대구시교육청, ‘2026 대구미래교육 콘퍼런스’ 개최 대구광역일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QMUo3UW5nSUY2UEFyVGptbkcxUXZkZUxHbjMxSU5FREE4eGlIbEhOcTlGcktpV1lZMlZUN2J5NmpLbW1TdUJjMFlWTHpRbWZNQ3d0RkZsaDY?oc=5"
+  },
+  {
+   "source": "한국교육개발원(KEDI)",
+   "kind": "연구기관",
+   "lang": "ko",
    "title": "의대 가려면 삼수는 기본…삼수 이상 신입생, 재수생 첫 추월",
    "url": "https://m.mk.co.kr/amp/12227113",
    "published": "2026-12-06T06:51:29+00:00",
@@ -7305,31 +7324,11 @@
    "source": "한국교육개발원(KEDI)",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "[슈코체크] 대학생 AI 공동구독에 200억…가격·교육 격차도 낮출까",
+   "title": "[슈코체크] 대학생 AI 공동구독에 200억…구독료 낮추고 교육 격차 좁힐까",
    "url": "https://www.issueedico.co.kr/news/article.html?no=39045",
    "published": "2026-12-06T05:53:36+00:00",
-   "summary": "[슈코체크] 대학생 AI 공동구독에 200억…가격·교육 격차도 낮출까 이슈에디코",
+   "summary": "[슈코체크] 대학생 AI 공동구독에 200억…구독료 낮추고 교육 격차 좁힐까 이슈에디코",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Eb1R0WUVBUGo0eVlDWDZ6WGRJUWhmX21ZRk14NU9tSnJvOGhtOFhOUFhZWUFsbzBkRnZMU3A5T3Q2WFRsUmwzUktzemtubm1KeTRucG5XaTkzc3BWeC0ybGRnd29PQQ?oc=5"
-  },
-  {
-   "source": "한국교육개발원(KEDI)",
-   "kind": "연구기관",
-   "lang": "ko",
-   "title": "‘삼수 이상’ 의대 신입생 10년새 최다…“취업난·전문직 선호 맞물린 결과”",
-   "url": "https://www.joongang.co.kr/article/25484959",
-   "published": "2026-12-06T03:07:30+00:00",
-   "summary": "‘삼수 이상’ 의대 신입생 10년새 최다…“취업난·전문직 선호 맞물린 결과” 중앙일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NGFoczB2Nmd0VlVWTUVSZzZWUGRoRXlBMnhZZ2ROam95TWkyWjNqTWYtSWtvMFlCdUhjZWM5d19EMXBXMldVZlBfbWhYSUJtSFNwT09R?oc=5"
-  },
-  {
-   "source": "한국교육개발원(KEDI)",
-   "kind": "연구기관",
-   "lang": "ko",
-   "title": "4년제 대학 신입생 6명 중 1명 삼수 이상 '장수생'",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=732445",
-   "published": "2026-12-06T02:54:00+00:00",
-   "summary": "4년제 대학 신입생 6명 중 1명 삼수 이상 '장수생' 경북도민일보",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hMzVwaVB1ODF2SkRQYU5qWDQ3T2VIZEs5cXhwN1JvWHJiaGhBSlB2RVpEc1JHUjBFdHNkNlJhdnZtS2ZxNVZBUU5LYTlVR3F4dEVDZnpoQnB0bUF3QWxTQ3FjVUFFck1nRVE?oc=5"
   },
   {
    "source": "한국교육개발원(KEDI)",
@@ -7345,10 +7344,10 @@
    "source": "한국교육개발원(KEDI)",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "\"취업난 탓에\"…‘삼수 이상’ 신입생, 10년 새 80%↑",
+   "title": "\"취업난 탓에\"…‘삼수 이상’ 신입생 10년래 최다…80%↑",
    "url": "https://www.edaily.co.kr/News/Read?newsId=01161126645675896&mediaCodeNo=257",
    "published": "2026-12-05T23:20:04+00:00",
-   "summary": "\"취업난 탓에\"…‘삼수 이상’ 신입생, 10년 새 80%↑ 이데일리",
+   "summary": "\"취업난 탓에\"…‘삼수 이상’ 신입생 10년래 최다…80%↑ 이데일리",
    "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSlF2QmM0UHhRWUFfY0lnTE1lS3IyTU5CX0dISXJCbHE3R2JPNWdoRV8tRDF3N2l6WnFmc3pvZndZM0ZMNVo5RHc3NVlGNHlZekNKNnhleTBxbDVVQVZ3OTN2ZTFnVmhFODNsRDdoOTV6WVdMbDFlVENRX2FPZWhRQw?oc=5"
   },
   {
@@ -7380,16 +7379,6 @@
    "published": "2026-12-04T14:00:05+00:00",
    "summary": "파주시청소년지원센터, 연말 대외 공모전·표창 연속 수상 웹이코노미",
    "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBheXljMUxfeDN4aFliZzU4ejJtN0o3WW4ySGZnY0V3b295cUdfYVF4WHZUSGhGRE9MdmxxS2NWREFsTDFRYnpFZVpHM2VScE9uV3llbW5GTGtvc2tnZkYxNk93dEhmRV9PYUN3b3ZyczlMUQ?oc=5"
-  },
-  {
-   "source": "한국교육개발원(KEDI)",
-   "kind": "연구기관",
-   "lang": "ko",
-   "title": "파주시청소년지원센터, 연말 대외 공모전·표창 연속 수상",
-   "url": "https://www.surprisenews.kr/news/articleView.html?idxno=736684",
-   "published": "2026-12-04T08:53:07+00:00",
-   "summary": "파주시청소년지원센터, 연말 대외 공모전·표창 연속 수상 서프라이즈뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hVV9wNFlHZ0dKZTB1YlhrZXdJN3JJS3NmWVFUT0VJX0paZ3IyNGVhNloxMFEwd2FQQlN4dnIzQUhKYlNQbUlQeF9NYTN2dEZ5YURVUk90NE5wQlA5MEFESG1wZ3hWUVJNc0F4UE9CRQ?oc=5"
   },
   {
    "source": "한국교육개발원(KEDI)",
@@ -7435,21 +7424,21 @@
    "source": "한국교육개발원(KEDI)",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "국교위·KEDI, 2026 교육정책 국제세미나 열어",
-   "url": "https://www.hangyo.com/news/article.html?no=110287",
-   "published": "2026-12-03T06:26:57+00:00",
-   "summary": "국교위·KEDI, 2026 교육정책 국제세미나 열어 한국교육신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uekZXOEVWN2VqTFZPOXZRcnpSRkJ4dEZ0cUJUOW9TTmc3NWZfaWFHb21EeXIxSW94UlhGeW9QSmRXb09UN19GZkhDQ0U2ck1HSjdIUkJCaHR4RFloWDZR?oc=5"
+   "title": "강은희 대구교육감 '직업계고 학생 많이 채용해 주세요'",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432063",
+   "published": "2026-12-03T08:46:38+00:00",
+   "summary": "강은희 대구교육감 '직업계고 학생 많이 채용해 주세요' 데일리한국",
+   "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RcFR5bTJLQVp2Y25MdjlpRGluaW9XY3JQNmNaelJSTU5qbUExMXcyVTRRUk5qZnp6MGtvWFladUdsZVJmZXZ2WEJUaU1zbzZPcC14d1I3MlJwalpYRDNYU210OEJ6NVctMUVRVXRCUdIBc0FVX3lxTFB1VXN0dFVaNFZqb0ZTQjNoLW1tS09LNFFkSng2WlViM3d1LVB5YV9XV2lBekFpNzVYREphOWN0UnVEOHFseDNmVjUtOWFDbWxmY0wyMndINW9ndm9MODZlUVdfNllwZjBXeGR4ZlpMVVdyd3c?oc=5"
   },
   {
    "source": "한국교육개발원(KEDI)",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "[김투PICK] 전국 중학생은 3만 명 줄었는데…김포 중학교 과밀, 어디가 심한가? : 네이버 블로그",
-   "url": "https://blog.naver.com/PostView.naver?blogId=gimpotoday&logNo=224502537270&redirect=Dlog",
-   "published": "2026-12-03T04:07:53+00:00",
-   "summary": "[김투PICK] 전국 중학생은 3만 명 줄었는데…김포 중학교 과밀, 어디가 심한가? : 네이버 블로그 Naver Blog",
-   "gnews_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYTBQVmVEWmI2RllsVkFuVE9XTFI3Z01hblVWa0x4SjNwdmg4SWFGeHNTZEJLa1F0MkJmd01tendqZ3RmWlNqTVdrSmtvQjFtNzNEbTRwNXRmaEtISjl2NGctaGp6MkxtNkg3empkZUx6SmhLcmJ6M3hqYjJGb0dpTkI3NTVRV1hwSnIxSVNjN2dVQQ?oc=5"
+   "title": "국교위·KEDI, 2026 교육정책 국제세미나 열어",
+   "url": "https://www.hangyo.com/news/article.html?no=110287",
+   "published": "2026-12-03T06:26:57+00:00",
+   "summary": "국교위·KEDI, 2026 교육정책 국제세미나 열어 한국교육신문",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uekZXOEVWN2VqTFZPOXZRcnpSRkJ4dEZ0cUJUOW9TTmc3NWZfaWFHb21EeXIxSW94UlhGeW9QSmRXb09UN19GZkhDQ0U2ck1HSjdIUkJCaHR4RFloWDZR?oc=5"
   },
   {
    "source": "한국교육개발원(KEDI)",
@@ -7480,6 +7469,16 @@
    "published": "2026-12-02T22:00:00+00:00",
    "summary": "학교 컴퓨터는 '1인 1대'…초·중학생 디지털 창작 역량은 40점대 뉴스1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ET0ktNXhBRUFJRm1hQVpQc3h4X0lLWmthZUdSU2tXeGREVTlWemp4VWZnWFpYV2hJWC12ZFh6Qm5Dc05rc3NFLThvX3BaYnpTVGkwdEdJSTFodw?oc=5"
+  },
+  {
+   "source": "한국교육개발원(KEDI)",
+   "kind": "연구기관",
+   "lang": "ko",
+   "title": "한국교육개발원 동문회 총회 개최",
+   "url": "http://www.silvernetnews.com/news/articleView.html?idxno=53948",
+   "published": "2026-12-02T13:18:53+00:00",
+   "summary": "한국교육개발원 동문회 총회 개최 실버넷뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fTTdyOTdHTENicHB2MkhaVXRINzdCZzRwNWlua2hucFJveGNmX1B0VVhlcVZYaGdRNDh1OUMzc2Iwcld6eGxUazRzcWt3Zk5La1dKZzBrMHpoYjdPRnNGTXN1SndYR3FVdlBzZmkzY9IBc0FVX3lxTE43ZEpydjZiN0VpcWtvZnBiclZyaU8yaDNMS1lyTjNNUkFpckNzRENhZTVuejdOQUVKSVRYWmctbUdGd3d1VFVEVUdlX21SOFhYc3VKaFAwelZ4SE1lc3ppQzRmcmFheFJRdmdja3hydkhsN0U?oc=5"
   },
   {
    "source": "한국교육개발원(KEDI)",
@@ -7525,21 +7524,31 @@
    "source": "한국교육개발원(KEDI)",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "제2차 공공기관 이전 앞두고 충북혁신도시 정착 매력 UP",
-   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114608",
-   "published": "2026-11-30T09:20:00+00:00",
-   "summary": "제2차 공공기관 이전 앞두고 충북혁신도시 정착 매력 UP 충청매일",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hLW92cHd3VnJmdFFuVGRtTEY5cEU5V09JVmI3TEtCNVpDR3JlY00tX2dJM0dWdzBrZ0FvMm9UTVBPRWJDOFR6elJyeTdUbFR5UUx3dHlEenQzRFQ3Ri1VX0E5Q0tvY2tUd3c?oc=5"
-  },
-  {
-   "source": "한국교육개발원(KEDI)",
-   "kind": "연구기관",
-   "lang": "ko",
    "title": "충북도, 2차 공공기관 이전 대비 충북혁신도시 정주여건 선제 점검",
    "url": "http://m.estimes.co.kr/news/articleView.html?idxno=34631",
    "published": "2026-11-30T08:21:44+00:00",
    "summary": "충북도, 2차 공공기관 이전 대비 충북혁신도시 정주여건 선제 점검 음성타임즈",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zckpFcjRDSjdvaEo2Mkpkc3Q3T2F0NGZGTHA2V3UyNEZlLTZKa3NlV3J6TGpuV1RmN3lLRldxZnA2N0xkT1hsYWNmZjlQdkJlY2R6UzBqMVNHYVJIZFVyNVB0XzZTMW8?oc=5"
+  },
+  {
+   "source": "한국교육개발원(KEDI)",
+   "kind": "연구기관",
+   "lang": "ko",
+   "title": "이주배경아동의 건강한 성장 돕는다…학교와 가정 잇는 통합지원",
+   "url": "https://www.hani.co.kr/arti/society/ngo/1289786.html",
+   "published": "2026-11-30T08:00:00+00:00",
+   "summary": "이주배경아동의 건강한 성장 돕는다…학교와 가정 잇는 통합지원 한겨레",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LdC0wTWhVZWRLbHlwMnlKdno3Mk5IaXdpMmRsNzdrVGV6STFxc0QwNkItQkl1azJQbVdwcWFnVktZQWtELVR1YlhLVzVXc2ZMcmNVUWxuSk5WUWNDZTlhVlV3?oc=5"
+  },
+  {
+   "source": "KISTEP",
+   "kind": "연구기관",
+   "lang": "ko",
+   "title": "韓 과학기술 논문 발표량 8.5만 편…세계 10위권 진입",
+   "url": "https://www.sedaily.com/article/20123331",
+   "published": "2026-12-06T09:13:25+00:00",
+   "summary": "韓 과학기술 논문 발표량 8.5만 편…세계 10위권 진입 서울경제",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1EVUpGc2VQbFdHYU9mS3JleXZQZWxZMWRSempoVlM4S2NVM3FlR05FM3NvQndTam9hVXBUeW1tUmQxSTh3MDBDX0kycEVfUndFZUHSAVNBVV95cUxPZGdQUXQwQTN4cFZIWGVKUUVaOUIwT2R4YUVTb3RwRm42WkZ2Qnk2ZEo0MVZ6ZlRWUDlEeXJ1bmU5N0hkREZsNUJqRTdSSG5HTkFmSQ?oc=5"
   },
   {
    "source": "KISTEP",
@@ -7556,20 +7565,19 @@
    "kind": "연구기관",
    "lang": "ko",
    "title": "韓 과기 논문 발표량 세계 9위…생산성은 43위",
-   "url": "https://www.etnews.com/20261206000025",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xY2l0TUFCb1QzR3djd1lDdVJMRm54dGNwaVpNaWlCR05mSFlPNDYya3RqMGwxNnh1Z0ZpcFU3TlR0VTA4d1JzWElDRG05QQ?oc=5",
    "published": "2026-12-06T01:44:25+00:00",
-   "summary": "韓 과기 논문 발표량 세계 9위…생산성은 43위 전자신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xY2l0TUFCb1QzR3djd1lDdVJMRm54dGNwaVpNaWlCR05mSFlPNDYya3RqMGwxNnh1Z0ZpcFU3TlR0VTA4d1JzWElDRG05QQ?oc=5"
+   "summary": "韓 과기 논문 발표량 세계 9위…생산성은 43위 전자신문"
   },
   {
    "source": "KISTEP",
    "kind": "연구기관",
    "lang": "ko",
    "title": "韓논문 발표량 세계 9위로 '톱10' 진입…연구원당 생산성은 43위",
-   "url": "https://stock.mk.co.kr/news/view/1212048",
+   "url": "https://www.yna.co.kr/amp/view/AKR20261204146300017",
    "published": "2026-12-05T22:15:01+00:00",
-   "summary": "韓논문 발표량 세계 9위로 '톱10' 진입…연구원당 생산성은 43위 매일경제 마켓",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qbTVfSXBnMnlxUHp2U1I1N3kwaVJXLXFQMl83Y1ZzTnV5elZ6YlhHMTRTRWJpaEhiS0JVaGRwMzFQQl9OYkZrajYwSWdjZTI4Znc?oc=5"
+   "summary": "韓논문 발표량 세계 9위로 '톱10' 진입…연구원당 생산성은 43위 연합뉴스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EWUZ2NzItUm5GeExBODU4OVJrUEVtSnRENTgxMjdaVXB5OU1qblhlOGxPdFVxRFFvSDZDZzNlanlIV2p3ZGpWMVpDclVPak0ySHNRdjA4TUJBRzB2YzB3ctIBYEFVX3lxTE9EWUZ2NzItUm5GeExBODU4OVJrUEVtSnRENTgxMjdaVXB5OU1qblhlOGxPdFVxRFFvSDZDZzNlanlIV2p3ZGpWMVpDclVPak0ySHNRdjA4TUJBRzB2YzB3cg?oc=5"
   },
   {
    "source": "KISTEP",
@@ -7625,6 +7633,16 @@
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
+   "title": "부모가 자식들에 재산 물려줬는데 ‘치매 요양 비용’ 내기를 거부하면…",
+   "url": "https://www.khan.co.kr/article/202612062053035",
+   "published": "2026-12-06T11:53:00+00:00",
+   "summary": "부모가 자식들에 재산 물려줬는데 ‘치매 요양 비용’ 내기를 거부하면… 경향신문",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YM1RPWVRYMUpMZVh2bUV0eFMyQ1pTdmNWVHJvTWtWY2JyOGxNUjZMS01qU2RVMkJkVzFma0sxcmxVWXhnU21IbV93bWExNmI4akw1Q1cwWDlOQdIBX0FVX3lxTE9VZ0NBVkNrNEVMaWhHNHhyV0ItcnV3ZTQ2Sm9SWU93aUpDbV85S3E2cUFEOXE1d2ZpcVowYmR5d0V6cTBQWEFqR1p0dGF3WFY4VmFVM3RPOUhkLVR2aWg0?oc=5"
+  },
+  {
+   "source": "한국보건사회연구원",
+   "kind": "연구기관",
+   "lang": "ko",
    "title": "치매 부모 돈, 한집에선 요양비로 다른 집에선 자식 몫으로···무엇이 두 집을 갈랐나",
    "url": "https://www.khan.co.kr/article/202612061625001/amp",
    "published": "2026-12-06T07:25:00+00:00",
@@ -7675,6 +7693,15 @@
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
+   "title": "비만주사·식욕억제제 병용, DUR 주의정보 12월 고시 전망",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQWZhWGE5LUd4ZGdCMWtxbHB3NzNycVhZYmdzeF9DampEMkFTTTQ4c3hST3RFRWIzLXpBaTRJLXZDS3BEWnV6NmUtSEROS2xpc3A4RGxtcVUtOU1ac2JaRHJCaGQtWlBBZHRtdw?oc=5",
+   "published": "2026-12-04T20:51:00+00:00",
+   "summary": "비만주사·식욕억제제 병용, DUR 주의정보 12월 고시 전망 약사공론"
+  },
+  {
+   "source": "한국보건사회연구원",
+   "kind": "연구기관",
+   "lang": "ko",
    "title": "보육원 출신 대표가 만든 AI 에이전트 스타트업 4242Lab, 사회서비스 AX 표준 연다",
    "url": "https://www.startupdaily.kr/news/articleView.html?idxno=11351",
    "published": "2026-12-04T09:22:51+00:00",
@@ -7695,21 +7722,10 @@
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "韓·中·日 보건당국 국장급 회의…치매 돌봄·의료 AI 의제로",
-   "url": "https://www.nursenews.co.kr/news/articleView.html?idxno=48086",
-   "published": "2026-12-04T02:04:47+00:00",
-   "summary": "韓·中·日 보건당국 국장급 회의…치매 돌봄·의료 AI 의제로 간호사신문",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MVjlUYTRUeXBfV3FlX1JYektDUC13NUNnZFlGTVk1NnYtc0lsS1lBaHlEWGdxbXFFMkFTdEJ6VUF5cmc3UkJIN1hQQTVJLUUzeEVhYUI0bVFHWkhvSW9GRXd1ZzhHd2JpcF9JdVV3?oc=5"
-  },
-  {
-   "source": "한국보건사회연구원",
-   "kind": "연구기관",
-   "lang": "ko",
    "title": "화성특례시, 100만 도시 맞춤형 정신건강 정책 최종보고회 개최",
-   "url": "https://www.ndnnews.co.kr/news/articleViewAmp.html?idxno=1144678",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSlVwaW5KbW1JMFp5aTVuZXM3VTAwZ09zalZQc2dDQi1OQUEzQUZhRlZ2T29KYnFwTXpBYk9XOEZaUVJ1Z3dZWDlJR3d3VlJubndxQkoyQmNtTnhXejNXclJPamdUcDYtejhKSFpFMkxaZ9IBckFVX3lxTE9VSlVwaW5KbW1JMFp5aTVuZXM3VTAwZ09zalZQc2dDQi1OQUEzQUZhRlZ2T29KYnFwTXpBYk9XOEZaUVJ1Z3dZWDlJR3d3VlJubndxQkoyQmNtTnhXejNXclJPamdUcDYtejhKSFpFMkxaZw?oc=5",
    "published": "2026-12-03T23:29:33+00:00",
-   "summary": "화성특례시, 100만 도시 맞춤형 정신건강 정책 최종보고회 개최 엔디엔뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VSlVwaW5KbW1JMFp5aTVuZXM3VTAwZ09zalZQc2dDQi1OQUEzQUZhRlZ2T29KYnFwTXpBYk9XOEZaUVJ1Z3dZWDlJR3d3VlJubndxQkoyQmNtTnhXejNXclJPamdUcDYtejhKSFpFMkxaZ9IBckFVX3lxTE9VSlVwaW5KbW1JMFp5aTVuZXM3VTAwZ09zalZQc2dDQi1OQUEzQUZhRlZ2T29KYnFwTXpBYk9XOEZaUVJ1Z3dZWDlJR3d3VlJubndxQkoyQmNtTnhXejNXclJPamdUcDYtejhKSFpFMkxaZw?oc=5"
+   "summary": "화성특례시, 100만 도시 맞춤형 정신건강 정책 최종보고회 개최 엔디엔뉴스"
   },
   {
    "source": "한국보건사회연구원",
@@ -7776,10 +7792,9 @@
    "kind": "연구기관",
    "lang": "ko",
    "title": "정년 늘려도…국민연금 의무가입은 60세 미만까지?",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=01184086645674912&mediaCodeNo=257",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM21QQV9uZ1NWd3ZWUi02YzZfM19lMjhvTlpzNi0tNXNFR2c0WXRUM0dyaF96RVFkNEl1MUFwUTJWd1RCbHBoRG0xa0FObjg2TVhGNl9QdDRuUlowX3EwbnVEcFoyZWR4QVNrcTRxRTNHVUROb3dsSEdlOV9XMjN6Tg?oc=5",
    "published": "2026-12-02T19:10:03+00:00",
-   "summary": "정년 늘려도…국민연금 의무가입은 60세 미만까지? 이데일리",
-   "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM21QQV9uZ1NWd3ZWUi02YzZfM19lMjhvTlpzNi0tNXNFR2c0WXRUM0dyaF96RVFkNEl1MUFwUTJWd1RCbHBoRG0xa0FObjg2TVhGNl9QdDRuUlowX3EwbnVEcFoyZWR4QVNrcTRxRTNHVUROb3dsSEdlOV9XMjN6Tg?oc=5"
+   "summary": "정년 늘려도…국민연금 의무가입은 60세 미만까지? 이데일리"
   },
   {
    "source": "한국보건사회연구원",
@@ -7790,16 +7805,6 @@
    "published": "2026-12-01T20:10:49+00:00",
    "summary": "AI와 기술로 대한민국 돌봄의 미래를 그리다 서울Pn",
    "gnews_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVU03VzVJczQ0UzNpMUk2NF9HTDY0Uk9fMFRWcVItc1ZuUnU4b3lQanpLS2FPRjJieUJMaHpFcDNnSGx6aXh1dTJTaEF3RVRFQ2pkWVZ6MmgyVTB3SV9NNzhmODhrcXNJaTdJX2xkVEJqbDRqeWJ1emx2aTlHMnRFamRWZjRJZEJ1bkN3?oc=5"
-  },
-  {
-   "source": "한국보건사회연구원",
-   "kind": "연구기관",
-   "lang": "ko",
-   "title": "[보도자료] 사회대개혁위원회 '대한민국 대전환 국민토론회 1-강원' 개최(9.17) 결과",
-   "url": "https://go.seoul.co.kr/news/prnewsView.php?id=448434&section=success_story&page=198",
-   "published": "2026-12-01T14:50:38+00:00",
-   "summary": "[보도자료] 사회대개혁위원회 '대한민국 대전환 국민토론회 1-강원' 개최(9.17) 결과 서울Pn",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQmNacnhzNEF0T3FpU0l4QnVaM0tzX3dZeGRWRU1vOHBqWFpDZ3h0ZWpPLURWZGctU1FOS3pqSC1CUGc3OHRkRlhUaHJ6Vzh5Q0dTNnJ3Q3VyTmtTQU4xRURvZVJpTEg5LVJRb3RULTBiNWtaeGRrNEJrbjRXSTYwQWw1WmdPZ2dfRkJN?oc=5"
   },
   {
    "source": "한국보건사회연구원",
@@ -7825,51 +7830,48 @@
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
+   "title": "대전시, “지역 현실에 맞는 인구정책, 중앙․지방 협력해야”",
+   "url": "https://nuriilbo.com/news/article.html?no=953649",
+   "published": "2026-12-01T10:10:14+00:00",
+   "summary": "대전시, “지역 현실에 맞는 인구정책, 중앙․지방 협력해야” 누리일보",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRHlJVnlFaFpyZWtFaEo3aGtUek9UYzBNUFBRU3dnZzBqNW9pZ1pVZnZ0c3JIQmVhQy0xc0Z3aU40akk1end4VEp0d3A3MS03Tm93b0Q4d2VKcExh?oc=5"
+  },
+  {
+   "source": "한국보건사회연구원",
+   "kind": "연구기관",
+   "lang": "ko",
    "title": "경북도, 청년 정착·돌봄에서 인구 대전환 해법 찾는다",
-   "url": "https://www.dailydgnews.com/news/article.html?no=270853",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMY0Mzdl83cmtxNjNYOEhYNGFmSldJVWFCcVJxRmRhUEpGbjNyQzZNRlFIblFNemtUTzhMckFXU3g3azAydWpNejJMZmxqTVk3YmxieDlac2ZmVUp5cEpoWFRGRTFOZw?oc=5",
    "published": "2026-11-30T23:47:16+00:00",
-   "summary": "경북도, 청년 정착·돌봄에서 인구 대전환 해법 찾는다 데일리대구경북뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMY0Mzdl83cmtxNjNYOEhYNGFmSldJVWFCcVJxRmRhUEpGbjNyQzZNRlFIblFNemtUTzhMckFXU3g3azAydWpNejJMZmxqTVk3YmxieDlac2ZmVUp5cEpoWFRGRTFOZw?oc=5"
+   "summary": "경북도, 청년 정착·돌봄에서 인구 대전환 해법 찾는다 데일리대구경북뉴스"
   },
   {
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
    "title": "[2027 시니어산업 초고령사회의 주거·돌봄·금융·법제를 묻는다 16.]",
-   "url": "http://www.kueherald.co.kr/news/articleView.html?idxno=60332",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzencxT295LTJpTE82OGxYLXNzcHdTRzdOYkdvRUNBenI0aWE4UmdJN2JCOVFudkd3ekpvT2ZHSE1oSkZXQ2ZVeGdBY2xNbE50N0tkUXhXZjJ1eDlDZDZnbU43Rm9lZi1yVVVwNtIBcEFVX3lxTE5XSXg0Uk4tVmJkSWVzQnVhUmtoZjVBS0FjSjBYUU0zNEtLOTFTZUFQamNGTVh4NThtRDZaTHVCUUdvQnByekUzT3I3Z3dNYWJRamxVbXRKQVZ6dmpRSjNyanFIZl9kWThQUTVRS1U0SzE?oc=5",
    "published": "2026-11-30T22:00:00+00:00",
-   "summary": "[2027 시니어산업 초고령사회의 주거·돌봄·금융·법제를 묻는다 16.] 한국도시환경헤럴드",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzencxT295LTJpTE82OGxYLXNzcHdTRzdOYkdvRUNBenI0aWE4UmdJN2JCOVFudkd3ekpvT2ZHSE1oSkZXQ2ZVeGdBY2xNbE50N0tkUXhXZjJ1eDlDZDZnbU43Rm9lZi1yVVVwNtIBcEFVX3lxTE5XSXg0Uk4tVmJkSWVzQnVhUmtoZjVBS0FjSjBYUU0zNEtLOTFTZUFQamNGTVh4NThtRDZaTHVCUUdvQnByekUzT3I3Z3dNYWJRamxVbXRKQVZ6dmpRSjNyanFIZl9kWThQUTVRS1U0SzE?oc=5"
+   "summary": "[2027 시니어산업 초고령사회의 주거·돌봄·금융·법제를 묻는다 16.] 한국도시환경헤럴드"
   },
   {
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
    "title": "\"좋은 돌봄은 좋은 일자리에서\"...사회연대경제로 돌봄의 지속가능성 모색",
-   "url": "https://www.lifein.news/news/articleView.html?idxno=20591",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6N1ZWR0l6cXpvX0p6aUtzTDJYNHZXek5HSjZvRDcxZ2kyeWE5Y25qRk9ybVRwZWVLOHk0aUEwdjFTdWU3ZTVUMGVUU3JXVy1BQWduMjRyZ19Db2VSeE1uREwyQmY2NUZR?oc=5",
    "published": "2026-11-30T14:50:00+00:00",
-   "summary": "\"좋은 돌봄은 좋은 일자리에서\"...사회연대경제로 돌봄의 지속가능성 모색 라이프인",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6N1ZWR0l6cXpvX0p6aUtzTDJYNHZXek5HSjZvRDcxZ2kyeWE5Y25qRk9ybVRwZWVLOHk0aUEwdjFTdWU3ZTVUMGVUU3JXVy1BQWduMjRyZ19Db2VSeE1uREwyQmY2NUZR?oc=5"
+   "summary": "\"좋은 돌봄은 좋은 일자리에서\"...사회연대경제로 돌봄의 지속가능성 모색 라이프인"
   },
   {
    "source": "한국보건사회연구원",
    "kind": "연구기관",
    "lang": "ko",
-   "title": "경북도, 청년 정착·돌봄 연계로 인구위기 극복 해법 모색",
-   "url": "http://www.webplusnews.kr/news/articleView.html?idxno=45940",
-   "published": "2026-11-30T09:15:00+00:00",
-   "summary": "경북도, 청년 정착·돌봄 연계로 인구위기 극복 해법 모색 웹플러스뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5ampEdTVSMWVsaDlZOEtNYjNRbUUwejlhU0QzSFVhSm4yLWxPZUpFQmExemVCcTdPZ0d0T2E4SjEtc1NMNWhJMTlmWUJNOEluN3FXWTRTVUtPcjBPdmk0VDdtZXk5RmtTUVA0?oc=5"
-  },
-  {
-   "source": "한국보건사회연구원",
-   "kind": "연구기관",
-   "lang": "ko",
-   "title": "한국보건복지인재원, ‘2026 사회정책연합 공동학술대회’ 공동주최",
-   "url": "http://www.kmkj.kr/news/articleView.html?idxno=147531",
-   "published": "2026-11-29T12:00:00+00:00",
-   "summary": "한국보건복지인재원, ‘2026 사회정책연합 공동학술대회’ 공동주최 국민기자뉴스",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGUDdKRjdDUHh1cG5vUDRIT1ZVVGc1cnBUaFE3YkFNZnl5TlgyWC1VTm1IbENUVHB1TFlsMkhSZDg2bEZuZjVyem1XMG94Tm0yWEhpc3B3TnVpY2kyMTM2bUJaVdIBZ0FVX3lxTFBfa2tTajdvQXNvV1hwNjVqQUpoeVJQTDM5Y3NJd1BWM0JYSzFVX3ZVS1RpMnVzbXhLcmFOS3lxOTlkWnFBVEJfX1lpTW9OSG44S3ZSZmpRTGJXUXluRjE2RXh4QlVBUGM?oc=5"
+   "title": "'결혼·자녀 필요' 인식 반등…20대·미혼이 이끌었다",
+   "url": "https://www.newsis.com/view/NISX20261130_0003889176",
+   "published": "2026-11-30T09:17:42+00:00",
+   "summary": "'결혼·자녀 필요' 인식 반등…20대·미혼이 이끌었다 뉴시스",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JZkVCczN1YW9UdXlnUC1IanBMaEpBcTBwUGZzejdtTUU1MDR5Uzg3MVE1Z3BQZkdUX0QxRy04QTNqODBhekxqUmpQbEtzWS1vVVNyekhvRmN4aFRQMHBLTNIBeEFVX3lxTFBFNm9kaUpHa0tmMTBUU1ZQVDRfd2lING9VUFdydUlBZ1NDaXRBWkRvTVV0UHM3X3o1Sk9kbXdrSk8zMVNxcUpvX2MwbXRDYzN3YnZ3TVN2dHcyZ3dhRURTVjhOWkdvQ193U2FsLWwtSmkzcXVwa0NhNQ?oc=5"
   },
   {
    "source": "Pew Research Center",
