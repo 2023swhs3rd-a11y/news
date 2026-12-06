@@ -206,7 +206,12 @@
       ],
       "image": {
         "file": "File:Desks in an open office space (Unsplash).jpg",
-        "alt": "노트북으로 일하는 사람이 있는 사무 공간"
+        "alt": "노트북으로 일하는 사람이 있는 사무 공간",
+        "src": "assets/img/2026-12-07/biz-ai-entry-hiring.jpg",
+        "credit": "Crew crew",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg"
       },
       "curriculum": [
         {
