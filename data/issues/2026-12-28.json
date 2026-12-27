@@ -369,7 +369,12 @@
       ],
       "image": {
         "file": "File:Glass of water with sunlight reflection - 2021 - 001.jpg",
-        "alt": "햇빛이 비치는 물 한 잔"
+        "alt": "햇빛이 비치는 물 한 잔",
+        "src": "assets/img/2026-12-28/sci-thirst-swallow.jpg",
+        "credit": "Adam S. Keck",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_water_with_sunlight_reflection_-_2021_-_001.jpg"
       },
       "curriculum": [
         {
